@@ -1,0 +1,58 @@
+name: Auto Update AI Research Agent Stack
+
+on:
+  # 定时触发：每天 UTC 02:00 (北京时间 10:00)
+  schedule:
+    - cron: '0 2 * * *'
+  
+  # 手动触发
+  workflow_dispatch:
+    inputs:
+      update_type:
+        description: '更新类型'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - stars-only
+          - discover-only
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Configure Git
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+      
+      - name: Run update script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.update_type }}" == "stars-only" ]; then
+            python3 update_stack.py --update-stars --commit
+          elif [ "${{ github.event.inputs.update_type }}" == "discover-only" ]; then
+            python3 update_stack.py --check-new --commit
+          else
+            python3 update_stack.py --all --commit
+          fi
+      
+      - name: Check if changes were pushed
+        run: |
+          echo "Update completed. Check the commit history for details."

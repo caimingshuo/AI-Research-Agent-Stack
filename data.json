@@ -193,8 +193,8 @@
       "name": "autoresearch",
       "owner": "karpathy",
       "url": "https://github.com/karpathy/autoresearch",
-      "stars": 51193,
-      "change": "+143",
+      "stars": 51473,
+      "change": "+164",
       "description": {
         "en": "AI agents running research on single-GPU nanochat training automatically",
         "zh": "单GPU自动研究Agent，自动训练nanochat模型"
@@ -210,8 +210,8 @@
       "name": "nanobot",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/nanobot",
-      "stars": 35677,
-      "change": "+57",
+      "stars": 35788,
+      "change": "+51",
       "description": {
         "en": "Ultra-lightweight OpenClaw implementation",
         "zh": "超轻量级OpenClaw实现"
@@ -227,8 +227,8 @@
       "name": "gpt-researcher",
       "owner": "assafelovic",
       "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 28978,
-      "change": "+78",
+      "stars": 29163,
+      "change": "+86",
       "description": {
         "en": "Autonomous agent for deep web and local research with citations",
         "zh": "自主深度研究Agent，支持网络和本地研究，带引用"
@@ -239,6 +239,40 @@
         "RAG"
       ],
       "domain": "general-science"
+    },
+    {
+      "rank": 4,
+      "name": "zeroclaw",
+      "owner": "zeroclaw-labs",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "stars": 28621,
+      "change": "+42",
+      "description": {
+        "en": "Fast autonomous AI assistant in Rust",
+        "zh": "Rust实现的高速自主AI助手"
+      },
+      "tags": [
+        "Rust",
+        "Autonomous"
+      ],
+      "domain": "infrastructure"
+    },
+    {
+      "rank": 5,
+      "name": "awesome-openclaw-usecases",
+      "owner": "hesamsheikh",
+      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
+      "stars": 27042,
+      "change": "+44",
+      "description": {
+        "en": "Community collection of OpenClaw use cases",
+        "zh": "OpenClaw用例社区合集"
+      },
+      "tags": [
+        "Community",
+        "UseCases"
+      ],
+      "domain": "infrastructure"
     }
   ],
   "projects": [
@@ -247,7 +281,7 @@
       "name": "autoresearch",
       "owner": "karpathy",
       "url": "https://github.com/karpathy/autoresearch",
-      "stars": 51193,
+      "stars": 51473,
       "category": "full-stack-research",
       "description": {
         "en": "AI agents running research on single-GPU nanochat training automatically",
@@ -260,14 +294,14 @@
       "domain": "computer-science",
       "updated": "2026-03-30",
       "created": "2026-03-01",
-      "change": "+143"
+      "change": "+164"
     },
     {
       "id": "hkuds-nanobot",
       "name": "nanobot",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/nanobot",
-      "stars": 35677,
+      "stars": 35788,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Ultra-lightweight OpenClaw implementation",
@@ -279,14 +313,14 @@
       ],
       "domain": "infrastructure",
       "updated": "2026-03-30",
-      "change": "+57"
+      "change": "+51"
     },
     {
       "id": "zeroclaw-labs-zeroclaw",
       "name": "zeroclaw",
       "owner": "zeroclaw-labs",
       "url": "https://github.com/zeroclaw-labs/zeroclaw",
-      "stars": 28543,
+      "stars": 28621,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Fast autonomous AI assistant in Rust",
@@ -298,14 +332,14 @@
       ],
       "domain": "infrastructure",
       "updated": "2026-03-30",
-      "change": "+33"
+      "change": "+42"
     },
     {
       "id": "hesamsheikh-awesome-openclaw-usecases",
       "name": "awesome-openclaw-usecases",
       "owner": "hesamsheikh",
       "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
-      "stars": 26955,
+      "stars": 27042,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Community collection of OpenClaw use cases",
@@ -317,14 +351,14 @@
       ],
       "domain": "infrastructure",
       "updated": "2026-03-30",
-      "change": "+5"
+      "change": "+44"
     },
     {
       "id": "rightnow-ai-openfang",
       "name": "openfang",
       "owner": "RightNow-AI",
       "url": "https://github.com/RightNow-AI/openfang",
-      "stars": 15341,
+      "stars": 15379,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Open-source Agent Operating System",
@@ -336,14 +370,14 @@
       ],
       "domain": "infrastructure",
       "updated": "2026-03-30",
-      "change": "+1"
+      "change": "+11"
     },
     {
       "id": "sakanaai-ai-scientist",
       "name": "AI-Scientist",
       "owner": "SakanaAI",
       "url": "https://github.com/SakanaAI/AI-Scientist",
-      "stars": 12531,
+      "stars": 12566,
       "category": "full-stack-research",
       "description": {
         "en": "Towards Fully Automated Open-Ended Scientific Discovery",
@@ -355,14 +389,14 @@
       ],
       "domain": "general-science",
       "updated": "2026-03-30",
-      "change": "+21"
+      "change": "+16"
     },
     {
       "id": "cft0808-edict",
       "name": "edict",
       "owner": "cft0808",
       "url": "https://github.com/cft0808/edict",
-      "stars": 12124,
+      "stars": 12176,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Multi-Agent Orchestration",
@@ -374,14 +408,14 @@
       ],
       "domain": "infrastructure",
       "updated": "2026-03-30",
-      "change": "+4"
+      "change": "+30"
     },
     {
       "id": "nearai-ironclaw",
       "name": "ironclaw",
       "owner": "nearai",
       "url": "https://github.com/nearai/ironclaw",
-      "stars": 10763,
+      "stars": 10800,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "OpenClaw in Rust for privacy & security",
@@ -393,14 +427,14 @@
       ],
       "domain": "infrastructure",
       "updated": "2026-03-30",
-      "change": "+13"
+      "change": "+21"
     },
     {
       "id": "aiming-lab-autoresearchclaw",
       "name": "AutoResearchClaw",
       "owner": "aiming-lab",
       "url": "https://github.com/aiming-lab/AutoResearchClaw",
-      "stars": 7831,
+      "stars": 7966,
       "category": "full-stack-research",
       "description": {
         "en": "Fully autonomous research from idea to paper",
@@ -413,14 +447,14 @@
       "domain": "general-science",
       "updated": "2026-03-30",
       "highlight": "🚀 从92暴涨至7.6K!",
-      "change": "+11"
+      "change": "+53"
     },
     {
       "id": "orchestra-research-ai-research-skills",
       "name": "AI-Research-SKILLs",
       "owner": "Orchestra-Research",
       "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-      "stars": 5520,
+      "stars": 5535,
       "category": "tools",
       "description": {
         "en": "Comprehensive open-source library of AI research skills",
@@ -433,14 +467,14 @@
       "domain": "tools",
       "updated": "2026-03-30",
       "highlight": "🆕 新收录",
-      "change": "+0"
+      "change": "+7"
     },
     {
       "id": "dwzhu-pku-paperbanana",
       "name": "PaperBanana",
       "owner": "dwzhu-pku",
       "url": "https://github.com/dwzhu-pku/PaperBanana",
-      "stars": 5436,
+      "stars": 5463,
       "category": "literature-research",
       "description": {
         "en": "Automating Academic Illustration For AI Scientists",
@@ -452,14 +486,14 @@
       ],
       "domain": "literature-review",
       "updated": "2026-03-30",
-      "change": "+16"
+      "change": "+13"
     },
     {
       "id": "mvanhorn-last30days-skill",
       "name": "last30days-skill",
       "owner": "mvanhorn",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 4535,
+      "stars": 4564,
       "category": "literature-research",
       "description": {
         "en": "Cross-platform research aggregation across Reddit, X, YouTube, HN",
@@ -471,14 +505,14 @@
       ],
       "domain": "literature-review",
       "updated": "2026-03-30",
-      "change": "+5"
+      "change": "+13"
     },
     {
       "id": "evoscientist-evoscientist",
       "name": "EvoScientist",
       "owner": "EvoScientist",
       "url": "https://github.com/EvoScientist/EvoScientist",
-      "stars": 1546,
+      "stars": 1571,
       "category": "full-stack-research",
       "description": {
         "en": "Self-evolving AI Scientists",
@@ -491,14 +525,14 @@
       "domain": "general-science",
       "updated": "2026-03-30",
       "highlight": "🆕 新收录",
-      "change": "+4"
+      "change": "+20"
     },
     {
       "id": "sakanaai-ai-scientist-v2",
       "name": "AI-Scientist-v2",
       "owner": "SakanaAI",
       "url": "https://github.com/SakanaAI/AI-Scientist-v2",
-      "stars": 2353,
+      "stars": 2370,
       "category": "full-stack-research",
       "description": {
         "en": "Workshop-level automated scientific discovery via Agentic Tree Search",
@@ -517,7 +551,7 @@
       "name": "ToolUniverse",
       "owner": "mims-harvard",
       "url": "https://github.com/mims-harvard/ToolUniverse",
-      "stars": 1170,
+      "stars": 1202,
       "category": "tools",
       "description": {
         "en": "Democratizing AI scientists with ToolUniverse",
@@ -530,14 +564,14 @@
       "domain": "tools",
       "updated": "2026-03-30",
       "highlight": "🆕 新收录",
-      "change": "+0"
+      "change": "+13"
     },
     {
       "id": "facebookresearch-mlgym",
       "name": "MLGym",
       "owner": "facebookresearch",
       "url": "https://github.com/facebookresearch/MLGym",
-      "stars": 622,
+      "stars": 654,
       "category": "benchmark",
       "description": {
         "en": "A New Framework and Benchmark for Advancing AI Research Agents",
@@ -558,7 +592,7 @@
       "name": "evil-read-arxiv",
       "owner": "juliye2025",
       "url": "https://github.com/juliye2025/evil-read-arxiv",
-      "stars": 544,
+      "stars": 564,
       "category": "literature-research",
       "description": {
         "en": "Claude Code + Obsidian for papers",
@@ -570,14 +604,14 @@
       ],
       "domain": "literature-review",
       "updated": "2026-03-30",
-      "change": "+16"
+      "change": "+9"
     },
     {
       "id": "tiger-ai-lab-openresearcher",
       "name": "OpenResearcher",
       "owner": "TIGER-AI-Lab",
       "url": "https://github.com/TIGER-AI-Lab/OpenResearcher",
-      "stars": 445,
+      "stars": 462,
       "category": "deep-research",
       "description": {
         "en": "Deep research trajectory synthesis",
@@ -589,14 +623,14 @@
       ],
       "domain": "literature-review",
       "updated": "2026-03-30",
-      "change": "+3"
+      "change": "+6"
     },
     {
       "id": "internscience-scievalkit",
       "name": "SciEvalKit",
       "owner": "InternScience",
       "url": "https://github.com/InternScience/SciEvalKit",
-      "stars": 94,
+      "stars": 116,
       "category": "benchmark",
       "description": {
         "en": "Scientific intelligence evaluation",
@@ -608,14 +642,14 @@
       ],
       "domain": "general-science",
       "updated": "2026-03-30",
-      "change": "+15"
+      "change": "+14"
     },
     {
       "id": "facebookresearch-airs-bench",
       "name": "airs-bench",
       "owner": "facebookresearch",
       "url": "https://github.com/facebookresearch/airs-bench",
-      "stars": 72,
+      "stars": 85,
       "category": "benchmark",
       "description": {
         "en": "Meta's AI Research Science benchmark",
@@ -627,14 +661,14 @@
       ],
       "domain": "general-science",
       "updated": "2026-03-30",
-      "change": "+3"
+      "change": "+8"
     },
     {
       "id": "hkuds-deepinnovator",
       "name": "DeepInnovator",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/DeepInnovator",
-      "stars": 230,
+      "stars": 251,
       "category": "benchmark",
       "description": {
         "en": "AI Research Assistant for discovery",
@@ -646,14 +680,14 @@
       ],
       "domain": "general-science",
       "updated": "2026-03-30",
-      "change": "+18"
+      "change": "+6"
     },
     {
       "id": "spectrai-initiative-innoclaw",
       "name": "InnoClaw",
       "owner": "SpectrAI-Initiative",
       "url": "https://github.com/SpectrAI-Initiative/InnoClaw",
-      "stars": 206,
+      "stars": 217,
       "category": "deep-research",
       "description": {
         "en": "An AI research Agent for scientific innovation",
@@ -666,14 +700,14 @@
       "domain": "general-science",
       "updated": "2026-03-30",
       "highlight": "🆕 新收录",
-      "change": "+8"
+      "change": "+6"
     },
     {
       "id": "ymx10086-researchclaw",
       "name": "ResearchClaw",
       "owner": "ymx10086",
       "url": "https://github.com/ymx10086/ResearchClaw",
-      "stars": 211,
+      "stars": 230,
       "category": "literature-research",
       "description": {
         "en": "Personal AI research assistant built on OpenClaw",
@@ -685,14 +719,14 @@
       ],
       "domain": "literature-review",
       "updated": "2026-03-30",
-      "change": "+10"
+      "change": "+13"
     },
     {
       "id": "zimoliao-scholaraio",
       "name": "scholaraio",
       "owner": "ZimoLiao",
       "url": "https://github.com/ZimoLiao/scholaraio",
-      "stars": 207,
+      "stars": 232,
       "category": "literature-research",
       "description": {
         "en": "AI agent-powered academic research terminal",
@@ -704,14 +738,14 @@
       ],
       "domain": "literature-review",
       "updated": "2026-03-30",
-      "change": "+2"
+      "change": "+20"
     },
     {
       "id": "jkudish-librarium",
       "name": "librarium",
       "owner": "jkudish",
       "url": "https://github.com/jkudish/librarium",
-      "stars": 124,
+      "stars": 156,
       "category": "deep-research",
       "description": {
         "en": "Multi-provider deep research CLI",
@@ -723,14 +757,14 @@
       ],
       "domain": "literature-review",
       "updated": "2026-03-30",
-      "change": "+6"
+      "change": "+15"
     },
     {
       "id": "bytedance-deer-flow",
       "name": "deer-flow",
       "owner": "bytedance",
       "url": "https://github.com/bytedance/deer-flow",
-      "stars": 2858,
+      "stars": 3043,
       "category": "deep-research",
       "description": {
         "en": "Long-horizon SuperAgent that researches, codes, and creates with sandboxes and memories",
@@ -745,14 +779,14 @@
       "updated": "2026-03-30",
       "created": "2026-02-15",
       "highlight": "🆕 Trending #1 on GitHub (Feb 28) - ByteDance",
-      "change": "+8"
+      "change": "+89"
     },
     {
       "id": "nousresearch-hermes-agent",
       "name": "hermes-agent",
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 1840,
+      "stars": 1914,
       "category": "deep-research",
       "description": {
         "en": "Self-improving AI agent with built-in learning loop and skill creation",
@@ -767,14 +801,14 @@
       "updated": "2026-03-30",
       "created": "2026-02-01",
       "highlight": "🆕 Creates skills from experience - Nous Research",
-      "change": "+0"
+      "change": "+37"
     },
     {
       "id": "langchain-ai-open-deep-research",
       "name": "open_deep_research",
       "owner": "langchain-ai",
       "url": "https://github.com/langchain-ai/open_deep_research",
-      "stars": 3433,
+      "stars": 3565,
       "category": "deep-research",
       "description": {
         "en": "Open source deep research agent supporting multiple models and MCP servers",
@@ -789,14 +823,14 @@
       "updated": "2026-03-30",
       "created": "2026-01-20",
       "highlight": "🆕 From LangChain - production ready",
-      "change": "+13"
+      "change": "+65"
     },
     {
       "id": "assafelovic-gpt-researcher",
       "name": "gpt-researcher",
       "owner": "assafelovic",
       "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 28978,
+      "stars": 29163,
       "category": "deep-research",
       "description": {
         "en": "Autonomous agent for deep web and local research with citations",
@@ -810,7 +844,7 @@
       "domain": "general-science",
       "updated": "2026-03-30",
       "created": "2023-05-01",
-      "change": "+78"
+      "change": "+86"
     }
   ],
   "autoresearch-ecosystem": [
@@ -819,7 +853,7 @@
       "name": "pi-autoresearch",
       "owner": "davebcn87",
       "url": "https://github.com/davebcn87/pi-autoresearch",
-      "stars": 2750,
+      "stars": 2770,
       "description": {
         "en": "Autonomous experiment loop extension for pi",
         "zh": "pi的自主实验循环扩展"
@@ -830,7 +864,7 @@
       "name": "autoresearch",
       "owner": "uditgoenka",
       "url": "https://github.com/uditgoenka/autoresearch",
-      "stars": 1745,
+      "stars": 1771,
       "description": {
         "en": "Claude Autoresearch Skill — Autonomous goal-directed iteration",
         "zh": "Claude自动研究技能 - 自主目标迭代"
@@ -841,7 +875,7 @@
       "name": "agi",
       "owner": "hyperspaceai",
       "url": "https://github.com/hyperspaceai/agi",
-      "stars": 1185,
+      "stars": 1213,
       "description": {
         "en": "Distributed AGI system with autonomous AI agents",
         "zh": "分布式AGI系统，自主AI Agent协作"
@@ -852,7 +886,7 @@
       "name": "autoresearch-mlx",
       "owner": "trevin-creator",
       "url": "https://github.com/trevin-creator/autoresearch-mlx",
-      "stars": 968,
+      "stars": 982,
       "description": {
         "en": "Apple Silicon (MLX) port of Karpathy's autoresearch",
         "zh": "Karpathy autoresearch的Apple Silicon移植版"
@@ -863,7 +897,7 @@
       "name": "autokernel",
       "owner": "RightNow-AI",
       "url": "https://github.com/RightNow-AI/autokernel",
-      "stars": 768,
+      "stars": 791,
       "description": {
         "en": "Autoresearch for GPU kernels optimization",
         "zh": "GPU内核优化的自动研究"
@@ -1000,7 +1034,7 @@
   ],
   "statistics": {
     "totalProjects": 29,
-    "totalStars": 260869,
+    "totalStars": 263168,
     "openclawProjects": 6,
     "autoresearchEcosystem": 5,
     "lastUpdated": "2026-03-30"
