@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "3.0.0",
-    "lastUpdated": "2026-12-24T12:34:56+00:00",
+    "lastUpdated": "2026-12-24T12:38:28+00:00",
     "slogan": {
       "en": "Looking Forward to the True Realization of AI Research Automation",
       "zh": "期待 AI 科研自动化的真正实现"
@@ -51,7 +51,7 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 275867,
+      "stars": 275868,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "A personal agent that learns reusable skills across sessions.",
@@ -158,7 +158,7 @@
       "name": "scientific-agent-skills",
       "owner": "K-Dense-AI",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "stars": 61612,
+      "stars": 61613,
       "category": "tools",
       "description": {
         "en": "A collection of reusable skills for scientific analysis and computing.",
@@ -1550,7 +1550,7 @@
   "statistics": {
     "totalProjects": 55,
     "totalPapers": 19,
-    "totalStars": 1086414,
+    "totalStars": 1086416,
     "archived": 4,
     "lastUpdated": "2026-12-24"
   }

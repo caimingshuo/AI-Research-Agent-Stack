@@ -6,7 +6,7 @@
 
 从检索文献、运行实验到撰写论文，按任务查找科研智能体、工具与评测。
 
-**2026-12-24 UTC** · 55 个仓库 · 1,086,414 个星标 · 19 篇论文
+**2026-12-24 UTC** · 55 个仓库 · 1,086,416 个星标 · 19 篇论文
 
 统计包含 4 个已归档仓库。星标反映 GitHub 关注度，科研质量需要单独评估。
 
@@ -88,7 +88,7 @@
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,612 | 2026-12-21 | 科学分析与计算任务的可复用技能集合。 |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,613 | 2026-12-21 | 科学分析与计算任务的可复用技能集合。 |
 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,281 | 2026-12-24 | 用 ARIS 技能探索选题、开展实验并交叉审阅。 |
 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,427 | 2026-10-11 | 覆盖机器学习实验与工程任务的技能库。 |
 | [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5,689 | 2026-12-21 | 为社会科学实证研究提供可复现的分析流程。 |
@@ -99,7 +99,7 @@
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,867 | 2026-12-24 | 从多次任务中提炼可复用技能的个人智能体。 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,868 | 2026-12-24 | 从多次任务中提炼可复用技能的个人智能体。 |
 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,971 | 2026-12-24 | 轻量个人助手，可连接聊天平台与外部工具。 |
 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,901 | 2026-12-24 | Rust实现的高速自主AI助手 |
 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,619 | 2026-03-24 | OpenClaw用例社区合集 |

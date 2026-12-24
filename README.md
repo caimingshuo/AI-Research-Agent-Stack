@@ -6,7 +6,7 @@
 
 A curated directory of research agents, experiment tools and evaluation papers.
 
-**2026-12-24 UTC** · 55 repositories · 1,086,414 stars · 19 papers
+**2026-12-24 UTC** · 55 repositories · 1,086,416 stars · 19 papers
 
 Counts include 4 archived repositories. Stars measure GitHub popularity, not research quality.
 
@@ -88,7 +88,7 @@ Counts include 4 archived repositories. Stars measure GitHub popularity, not res
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,612 | 2026-12-21 | A collection of reusable skills for scientific analysis and computing. |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,613 | 2026-12-21 | A collection of reusable skills for scientific analysis and computing. |
 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,281 | 2026-12-24 | Use ARIS skills for idea discovery, experiments and cross-model review. |
 | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,427 | 2026-10-11 | Reusable skills for machine learning research and engineering. |
 | [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5,689 | 2026-12-21 | Support reproducible empirical work in the social sciences. |
@@ -99,7 +99,7 @@ Counts include 4 archived repositories. Stars measure GitHub popularity, not res
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,867 | 2026-12-24 | A personal agent that learns reusable skills across sessions. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,868 | 2026-12-24 | A personal agent that learns reusable skills across sessions. |
 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,971 | 2026-12-24 | Lightweight personal agent with chat and tool integrations. |
 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,901 | 2026-12-24 | Fast autonomous AI assistant in Rust |
 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,619 | 2026-03-24 | Community collection of OpenClaw use cases |
