@@ -1,224 +1,139 @@
-<div align="center">
-  <img src="logo.svg" alt="AI Research Agent Stack" width="120" height="120">
+<img src="logo.svg" alt="" width="72">
 
-  # AI Research Agent Stack
+# AI Research Agent Stack
 
-  > 🌟 **Looking Forward to the True Realization of AI Research Automation**
-</div>
+[Dashboard](https://caimingshuo.github.io/AI-Research-Agent-Stack/?lang=en) · [中文](README_CN.md) · [Data](data.json)
 
----
+A curated directory of research agents, experiment tools and evaluation papers.
 
-## 🌐 [👉 Live Dashboard](https://caimingshuo.github.io/AI-Research-Agent-Stack/) | [中文版](./README_CN.md)
+**2026-12-24 UTC** · 55 repositories · 1,086,414 stars · 19 papers
 
----
+Counts include 4 archived repositories. Stars measure GitHub popularity, not research quality.
 
-[![Last Updated](https://img.shields.io/badge/Updated-2026-03-30-brightgreen)](./trends)
-[![Projects](https://img.shields.io/badge/Projects-29+-blue)](#-project-index)
-[![Papers](https://img.shields.io/badge/Papers-2+-orange)](#-featured-papers)
-[![Total Stars](https://img.shields.io/badge/Stars-263.2K+-yellow)](#-statistics)
+## Project directory
 
----
+### Research systems (14)
 
-## 🚀 What's New
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 102,862 | 2026-03-26 | Run and evaluate changes to nanochat training on a single GPU. |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,174 | 2026-12-09 | Generate hypotheses, run code and write up the results. |
+| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,112 | 2026-08-19 | Fully autonomous research from idea to paper |
+| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 7,659 | 2026-12-09 | Explore experiment branches with agentic tree search. |
+| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,070 | 2026-12-24 | Use previous experiments to guide a team of research agents. |
+| [OpenNSWM-Lab/FAROS](https://github.com/OpenNSWM-Lab/FAROS) | 2,998 | 2026-10-21 | Plan research workflows around explicit steps and supporting evidence. |
+| [InternScience/SageAgent](https://github.com/InternScience/SageAgent) | 1,481 | 2026-07-29 | Plan and execute long scientific investigations with InternAgent. |
+| [Muuuun/luxas](https://github.com/Muuuun/luxas) | 1,176 | 2026-11-08 | Work from a research question to a compiled manuscript. |
+| [RUC-NLPIR/Arbor](https://github.com/RUC-NLPIR/Arbor) | 1,175 | 2026-11-03 | Refine a tree of hypotheses as experimental evidence accumulates. |
+| [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) | 907 | 2026-12-10 | Coordinate coding agents to run experiments, ablations and draft a paper. |
+| [SpectrAI-Initiative/InnoScale](https://github.com/SpectrAI-Initiative/InnoScale) | 400 | 2026-12-24 | Organize scientific research with the agent formerly called InnoClaw. |
+| [HKUDS/DeepInnovator](https://github.com/HKUDS/DeepInnovator) | 294 | 2026-03-06 | AI Research Assistant for discovery |
+| [wanshuiyin/SuperARIS](https://github.com/wanshuiyin/SuperARIS) | 279 | 2026-12-15 | Assign research work to a team of agents using ARIS skills. |
+| [jataware/open-coscientist](https://github.com/jataware/open-coscientist) | 74 | 2026-02-25 | An independent implementation inspired by Google's AI co-scientist. |
 
-> **2026-03-30**: Updated project data and star counts! 🎉
->
-> - Total stars now **263.2K**
-> - 29+ projects tracked
-> - Last updated: 2026-03-30
+### Deep research (7)
 
----
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 87,251 | 2026-12-24 | Cross-platform research aggregation across Reddit, X, YouTube, HN |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 86,755 | 2026-12-24 | Run long research and coding tasks with sandboxed tools and memory. |
+| [stanford-oval/storm](https://github.com/stanford-oval/storm) | 32,088 | 2025-09-30 | Research a topic from multiple perspectives and draft a sourced article. |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,315 | 2026-12-19 | Investigate web or local sources and produce a report with citations. |
+| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · Archived | 12,668 | 2026-08-10 | Open source deep research agent supporting multiple models and MCP servers |
+| [TIGER-AI-Lab/OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher) | 1,304 | 2026-06-10 | Deep research trajectory synthesis |
+| [jkudish/librarium](https://github.com/jkudish/librarium) | 137 | 2026-12-21 | Compare answers and sources across research providers. |
 
-## 📑 Table of Contents
+### Literature (6)
 
-- [🔥 Hot Projects](#-hot-projects)
-- [📦 Project Index](#-project-index)
-- [🔄 AutoResearch Ecosystem](#-autoresearch-ecosystem)
-- [📄 Featured Papers](#-featured-papers)
-- [🎓 Domain Classification](#-domain-classification)
-- [📰 Industry News](#-industry-news)
-- [📊 Statistics](#-statistics)
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 9,820 | 2026-12-14 | Answer questions over scientific documents with supporting citations. |
+| [juliye2025/evil-read-arxiv](https://github.com/juliye2025/evil-read-arxiv) | 1,852 | 2026-09-15 | Claude Code + Obsidian for papers |
+| [ZimoLiao/scholaraio](https://github.com/ZimoLiao/scholaraio) | 592 | 2026-11-16 | AI agent-powered academic research terminal |
+| [chutingyean/Agent-Cockpit](https://github.com/chutingyean/Agent-Cockpit) | 527 | 2026-11-06 | Trace a research claim to its source on a shared evidence board. |
+| [ymx10086/ResearchClaw](https://github.com/ymx10086/ResearchClaw) | 312 | 2026-04-04 | Personal AI research assistant built on OpenClaw |
+| [ZakeryZhu/Agent-for-Research](https://github.com/ZakeryZhu/Agent-for-Research) | 96 | 2026-12-24 | Search a Zotero library, ask questions about PDFs and check sources. |
 
----
+### Writing & figures (4)
 
-## 🔥 Hot Projects
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 61,691 | 2026-12-24 | Take a manuscript through drafting, review and revision in Claude Code. |
+| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 16,088 | 2026-12-22 | Run research and manuscript workflows with human review in Codex. |
+| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 8,244 | 2026-12-21 | Coordinate agents to turn research materials into a paper draft. |
+| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 8,118 | 2026-12-10 | Automating Academic Illustration For AI Scientists |
 
-| Rank | Project | Stars | Change | Description |
-|:----:|---------|:-----:|:------:|-------------|
-| 🥇 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | ⭐ 51.5K | +164 | AI agents running research on single-GPU nanochat training automatically |
-| 🥈 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | ⭐ 35.8K | +51 | Ultra-lightweight OpenClaw implementation |
-| 🥉 | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ⭐ 29.2K | +86 | Autonomous agent for deep web and local research with citations |
-| 4 | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | ⭐ 28.6K | +42 | Fast autonomous AI assistant in Rust |
-| 5 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | ⭐ 27.0K | +44 | Community collection of OpenClaw use cases |
-| 6 | [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) | ⭐ 15.4K | +11 | Open-source Agent Operating System |
-| 7 | [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ⭐ 12.6K | +16 | Towards Fully Automated Open-Ended Scientific Discovery |
-| 8 | [cft0808/edict](https://github.com/cft0808/edict) | ⭐ 12.2K | +30 | Multi-Agent Orchestration |
+### Experiments (7)
 
----
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | 8,586 | 2026-12-04 | Autonomous experiment loop extension for pi |
+| [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) | 6,993 | 2026-12-01 | Claude Autoresearch Skill — Autonomous goal-directed iteration |
+| [sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST) | 3,646 | 2026-09-23 | Compare parallel experiments and trace a solution through successive revisions. |
+| [hyperspaceai/agi](https://github.com/hyperspaceai/agi) | 2,104 | 2026-10-17 | Distributed AGI system with autonomous AI agents |
+| [trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) | 1,922 | 2026-07-02 | Apple Silicon (MLX) port of Karpathy's autoresearch |
+| [RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel) · Archived | 1,652 | 2026-12-22 | Autoresearch for GPU kernels optimization |
+| [lisresearchgroup/math-rsi](https://github.com/lisresearchgroup/math-rsi) | 82 | 2026-12-24 | Iterate on mathematical ideas with workspace memory and verifiable proofs. |
 
-## 📦 Project Index
+### Benchmarks (4)
 
-### Full-Stack Research Automation
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [facebookresearch/MLGym](https://github.com/facebookresearch/MLGym) · Archived | 624 | 2025-08-10 | A New Framework and Benchmark for Advancing AI Research Agents |
+| [facebookresearch/Mini-Frontier-Lab](https://github.com/facebookresearch/Mini-Frontier-Lab) | 150 | 2026-12-06 | Test agents on language model training tasks from pretraining to serving. |
+| [facebookresearch/airs-bench](https://github.com/facebookresearch/airs-bench) | 128 | 2026-10-10 | Meta's AI Research Science benchmark |
+| [InternScience/SciEvalKit](https://github.com/InternScience/SciEvalKit) | 88 | 2026-08-30 | Scientific intelligence evaluation |
 
-| Project | Stars | Description | Tags |
-|---------|:-----:|-------------|------|
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | ⭐ 51.5K | AI agents running research on single-GPU nanochat training automatically | `#AutoML` `#SingleGPU` |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | ⭐ 12.6K | Towards Fully Automated Open-Ended Scientific Discovery | `#Multi-Agent` `#End-to-End` |
-| [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | ⭐ 8.0K | Fully autonomous research from idea to paper 🚀 从92暴涨至7.6K! | `#AutoResearch` `#OpenClaw` |
-| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | ⭐ 2.4K | Workshop-level automated scientific discovery via Agentic Tree Search | `#Multi-Agent` `#End-to-End` |
-| [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | ⭐ 1.6K | Self-evolving AI Scientists 🆕 新收录 | `#SelfEvolution` `#Research` |
+### Tools & skills (6)
 
-### Deep Research Agents
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 61,612 | 2026-12-21 | A collection of reusable skills for scientific analysis and computing. |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,281 | 2026-12-24 | Use ARIS skills for idea discovery, experiments and cross-model review. |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,427 | 2026-10-11 | Reusable skills for machine learning research and engineering. |
+| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5,689 | 2026-12-21 | Support reproducible empirical work in the social sciences. |
+| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | 1,961 | 2026-12-24 | Connect agents to a searchable collection of scientific tools. |
+| [K-Dense-AI/science-superpowers](https://github.com/K-Dense-AI/science-superpowers) | 391 | 2026-09-13 | Build computational research workflows from reusable methodology skills. |
 
-| Project | Stars | Description | Tags |
-|---------|:-----:|-------------|------|
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ⭐ 29.2K | Autonomous agent for deep web and local research with citations | `#DeepResearch` `#Citations` `#RAG` |
-| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) | ⭐ 3.6K | Open source deep research agent supporting multiple models and MCP servers 🆕 From LangChain - production ready | `#DeepResearch` `#MCP` `#OpenSource` |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ⭐ 3.0K | Long-horizon SuperAgent that researches, codes, and creates with sandboxes and memories 🆕 Trending #1 on GitHub (Feb 28) - ByteDance | `#SuperAgent` `#Multi-Agent` `#Sandbox` |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ 1.9K | Self-improving AI agent with built-in learning loop and skill creation 🆕 Creates skills from experience - Nous Research | `#SelfImproving` `#MultiPlatform` `#Learning` |
-| [TIGER-AI-Lab/OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher) | ⭐ 462 | Deep research trajectory synthesis | `#DeepResearch` `#OpenSource` |
-| [SpectrAI-Initiative/InnoClaw](https://github.com/SpectrAI-Initiative/InnoClaw) | ⭐ 217 | An AI research Agent for scientific innovation 🆕 新收录 | `#Innovation` `#OpenClaw` |
-| [jkudish/librarium](https://github.com/jkudish/librarium) | ⭐ 156 | Multi-provider deep research CLI | `#CLI` `#MultiProvider` |
+### Agent infrastructure (7)
 
-### Literature Research
+| Repository | Stars | Last push | Use case |
+| --- | ---: | --- | --- |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,867 | 2026-12-24 | A personal agent that learns reusable skills across sessions. |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,971 | 2026-12-24 | Lightweight personal agent with chat and tool integrations. |
+| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,901 | 2026-12-24 | Fast autonomous AI assistant in Rust |
+| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,619 | 2026-03-24 | Community collection of OpenClaw use cases |
+| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) · Archived | 18,295 | 2026-12-22 | Open-source Agent Operating System |
+| [cft0808/edict](https://github.com/cft0808/edict) | 17,179 | 2026-09-28 | Multi-Agent Orchestration |
+| [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12,727 | 2026-11-09 | A Rust agent runtime with isolated tools and private credentials. |
 
-| Project | Stars | Description | Tags |
-|---------|:-----:|-------------|------|
-| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | ⭐ 5.5K | Automating Academic Illustration For AI Scientists | `#Visualization` `#Academic` |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ 4.6K | Cross-platform research aggregation across Reddit, X, YouTube, HN | `#Multi-Source` `#RAG` |
-| [juliye2025/evil-read-arxiv](https://github.com/juliye2025/evil-read-arxiv) | ⭐ 564 | Claude Code + Obsidian for papers | `#Obsidian` `#PaperReading` |
-| [ZimoLiao/scholaraio](https://github.com/ZimoLiao/scholaraio) | ⭐ 232 | AI agent-powered academic research terminal | `#Terminal` `#Research` |
-| [ymx10086/ResearchClaw](https://github.com/ymx10086/ResearchClaw) | ⭐ 230 | Personal AI research assistant built on OpenClaw | `#OpenClaw` `#Assistant` |
+## Selected papers
 
-### OpenClaw Ecosystem
+- 2026-12-15 · [An AI scientist for verifiable wireless communications research](https://arxiv.org/abs/2612.23943) — Trace a wireless research result back to its code, data and verification record.
+- 2026-12-10 · [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](https://arxiv.org/abs/2612.17333) — Tests whether agents can carry one language model across a sequence of training tasks.
+- 2026-12-06 · [ResearchWorld: Evaluating and Improving AI Research Agents](https://arxiv.org/abs/2612.09905) — Separates persistent project state from replaceable coding agents for evaluation.
+- 2026-10-13 · [The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery](https://arxiv.org/abs/2610.18933) — Studies how coding agents divide experiments and paper writing.
+- 2026-08-31 · [PaperBanana-Interact: Scientific Diagram Refinement with Multi-Turn Human Feedback](https://arxiv.org/abs/2608.30241) — Uses multiple rounds of author feedback to revise scientific diagrams.
+- 2026-08-26 · [Praxist: From Experimental Artifacts to Solution Lineages](https://arxiv.org/abs/2608.25955) — Tracks how solutions evolve across related experiments.
+- 2026-06-30 · [FARS: A Fully Automated Research System Deployed at Scale](https://arxiv.org/abs/2606.31651) — Examines research automation across many topics using a shared workspace.
+- 2026-06-10 · [Toward Generalist Autonomous Research via Hypothesis-Tree Refinement](https://arxiv.org/abs/2606.11926) — Tests how hypothesis trees guide the choice of the next experiment.
+- 2026-04-06 · [PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing](https://arxiv.org/abs/2604.05018) — Divides paper writing into tasks for collaborating agents.
+- 2026-03-12 · [TopoBench: Benchmarking LLMs on Hard Topological Reasoning](https://arxiv.org/abs/2603.12133) — Tests how language models solve topology problems.
+- 2026-03-11 · [Nurture-First Agent Development: Building Domain-Expert AI Agents Through Conversational Knowledge Crystallization](https://arxiv.org/abs/2603.10808) — Builds domain-specific agents from accumulated conversations.
+- 2026-03-11 · [Emulating Clinician Cognition via Self-Evolving Deep Clinical Research](https://arxiv.org/abs/2603.10677) — Studies iterative evidence gathering for clinical reasoning.
+- 2026-03-09 · [EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery](https://arxiv.org/abs/2603.08127) — Studies how research agents reuse lessons from previous tasks.
+- 2026-02-09 · [InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery](https://arxiv.org/abs/2602.08990) — Presents a framework for long investigations across scientific domains.
+- 2026-02-06 · [AIRS-Bench: a Suite of Tasks for Frontier AI Research Science Agents](https://arxiv.org/abs/2602.06855) — Evaluates agents on end-to-end research tasks.
+- 2026-01-30 · [PaperBanana: Automating Academic Illustration for AI Scientists](https://arxiv.org/abs/2601.23265) — Studies automatic creation of academic figures.
+- 2025-04-10 · [The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search](https://arxiv.org/abs/2504.08066) — Uses tree search to explore research directions.
+- 2025-02-26 · [Accelerating scientific discovery with Co-Scientist](https://arxiv.org/abs/2502.18864) — Generates and critiques scientific hypotheses with multiple agents.
+- 2024-08-12 · [The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery](https://arxiv.org/abs/2408.06292) — Connects idea generation to code execution and manuscript preparation.
 
-| Project | Stars | Description | Tags |
-|---------|:-----:|-------------|------|
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | ⭐ 35.8K | Ultra-lightweight OpenClaw implementation | `#Lightweight` `#OpenClaw` |
-| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | ⭐ 28.6K | Fast autonomous AI assistant in Rust | `#Rust` `#Autonomous` |
-| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | ⭐ 27.0K | Community collection of OpenClaw use cases | `#Community` `#UseCases` |
-| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) | ⭐ 15.4K | Open-source Agent Operating System | `#OS` `#Agent` |
-| [cft0808/edict](https://github.com/cft0808/edict) | ⭐ 12.2K | Multi-Agent Orchestration | `#MultiAgent` `#Chinese` |
-| [nearai/ironclaw](https://github.com/nearai/ironclaw) | ⭐ 10.8K | OpenClaw in Rust for privacy & security | `#Rust` `#Privacy` |
+## Research systems
 
-### Tools & Skills
+- [AI co-scientist](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/) · Google Research
+- [FARS](https://arxiv.org/abs/2606.31651) · Analemma
 
-| Project | Stars | Description | Tags |
-|---------|:-----:|-------------|------|
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | ⭐ 5.5K | Comprehensive open-source library of AI research skills 🆕 新收录 | `#Skills` `#Library` |
-| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | ⭐ 1.2K | Democratizing AI scientists with ToolUniverse 🆕 新收录 | `#Tools` `#Democratization` |
+## Maintenance
 
-### Benchmarks & Frameworks
-
-| Project | Stars | Description | Tags |
-|---------|:-----:|-------------|------|
-| [facebookresearch/MLGym](https://github.com/facebookresearch/MLGym) | ⭐ 654 | A New Framework and Benchmark for Advancing AI Research Agents 🆕 新收录 | `#Meta` `#Benchmark` `#Framework` |
-| [HKUDS/DeepInnovator](https://github.com/HKUDS/DeepInnovator) | ⭐ 251 | AI Research Assistant for discovery | `#Innovation` `#IdeaGeneration` |
-| [InternScience/SciEvalKit](https://github.com/InternScience/SciEvalKit) | ⭐ 116 | Scientific intelligence evaluation | `#Benchmark` `#Leaderboard` |
-| [facebookresearch/airs-bench](https://github.com/facebookresearch/airs-bench) | ⭐ 85 | Meta's AI Research Science benchmark | `#Meta` `#Benchmark` |
-
----
-
-## 🔄 AutoResearch Ecosystem
-
-Projects inspired by or extending Karpathy's autoresearch:
-
-| Project | Stars | Description |
-|---------|:-----:|-------------|
-| [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | ⭐ 2.8K | Autonomous experiment loop extension for pi |
-| [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) | ⭐ 1.8K | Claude Autoresearch Skill — Autonomous goal-directed iteration |
-| [hyperspaceai/agi](https://github.com/hyperspaceai/agi) | ⭐ 1.2K | Distributed AGI system with autonomous AI agents |
-| [trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) | ⭐ 982 | Apple Silicon (MLX) port of Karpathy's autoresearch |
-| [RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel) | ⭐ 791 | Autoresearch for GPU kernels optimization |
-
----
-
-## 📄 Featured Papers
-
-### ⭐⭐⭐⭐⭐ Highly Recommended
-
-| Paper | Key Insight |
-|-------|-------------|
-| [Nurture-First Agent Development: Building Domain-Expert AI Agents...](https://arxiv.org/abs/2603.10808) | Saves 60% Agent development time |
-| [Emulating Clinician Cognition via Self-Evolving Deep Clinical Res...](https://arxiv.org/abs/2603.10677) | Improves diagnostic accuracy by 11.2% |
-
-### ⭐⭐⭐⭐ Recommended
-
-| Paper | Key Insight |
-|-------|-------------|
-
----
-
-## 🎓 Domain Classification
-
-| Domain | Icon | Projects | Key Tools |
-|--------|:----:|:--------:|-----------|
-| Biology & Medicine | 🧬 | 0 | - |
-| Computer Science | 💻 | 1 | autoresearch |
-| Data Science | 📊 | 2 | scholaraio, ResearchClaw |
-| Literature Review | 📚 | 3 | last30days-skill, PaperBanana, OpenResearcher |
-| General Science | 🔬 | 5 | AI-Scientist, AI-Scientist-v2, AutoResearchClaw |
-| Infrastructure | 🏗️ | 4 | nanobot, zeroclaw, openfang |
-
----
-
-## 📰 Industry News
-
-### 🔥 Top Systems to Watch
-
-| System | Company | Status | Description |
-|--------|---------|:------:|-------------|
-| **AI Co-Scientist** | Google DeepMind | 🔒 | Multi-agent system for hypothesis generation and experiment design |
-| **FARS** | FutureHouse | 🔒 | Full-stack autonomous research system |
-| **AI Scientist v2** | SakanaAI | ✅ | End-to-end automated scientific discovery |
-| **AutoResearch** | Karpathy | ✅ | Single-GPU research agent |
-| **Coscientist** | Multiple Labs | ✅ | Autonomous chemistry and materials research |
-
-### 📊 Timeline (March 2026)
-
-| Date | Event |
-|------|-------|
-| 2026-03-26 | Added 4 new projects: deer-flow (ByteDance), hermes-agent, open_deep_research (LangChain), gpt-researcher |
-| 2026-03-26 | AutoResearchClaw hits 7.8K stars; autoresearch continues growth to 51K |
-| 2026-03-25 | AI-Research-SKILLs reaches 5.5K stars; edict growth accelerates |
-| 2026-03-24 | EvoScientist passes 1.5K stars milestone; nanobot ecosystem expands |
-| 2026-03-23 | autoresearch hits 50K stars; EvoScientist grows 58 stars to 1.5K |
-| 2026-03-22 | autoresearch ecosystem explodes: AutoResearchClaw 7.5K, AI-Research-SKILLs 5.4K |
-| 2026-03-12 | AI-Research-Agent-Stack launched |
-| 2026-03-11 | AI-Scientist-v2 released by SakanaAI |
-| 2026-03-10 | Google DeepMind announces AI Co-Scientist |
-| 2026-03-08 | Karpathy autoresearch goes viral |
-
----
-
-## 📊 Statistics
-
-| Metric | Value |
-|--------|:-----:|
-| Total Projects | 29+ |
-| Featured Papers | 2 |
-| Total Stars | 263.2K+ |
-| OpenClaw Ecosystem | 4+ projects |
-| AutoResearch Ecosystem | 5+ projects |
-| Last Updated | 2026-03-30 |
-
----
-
-## 🤝 Contributing
-
-Maintained by **OpenClaw**
-
-- Submit Issues to recommend new projects
-- Submit PRs to improve content
-- Star ⭐ to support
-
----
-
-## 🔗 Links
-
-- **Live Dashboard**: [caimingshuo.github.io/AI-Research-Agent-Stack](https://caimingshuo.github.io/AI-Research-Agent-Stack/)
-- **GitHub**: [github.com/caimingshuo/AI-Research-Agent-Stack](https://github.com/caimingshuo/AI-Research-Agent-Stack)
-
----
-
-*Last updated: 2026-03-30*
+GitHub metadata refreshes daily. Projects and papers are reviewed manually. [Workflow](AUTO_UPDATE.md) · [Guide](MAINTAIN.md) · [Archive](trends/)

@@ -1,326 +1,206 @@
 {
   "metadata": {
-    "version": "2.2.0",
-    "lastUpdated": "2026-03-30T10:00:00+08:00",
+    "version": "3.0.0",
+    "lastUpdated": "2026-12-24T12:34:56+00:00",
     "slogan": {
       "en": "Looking Forward to the True Realization of AI Research Automation",
       "zh": "期待 AI 科研自动化的真正实现"
     },
     "criteria": {
-      "year": "2026",
       "minStars": 50
     }
   },
-  "media": {
-    "systems": [
-      {
-        "name": "AI Co-Scientist",
-        "company": "Google DeepMind",
-        "status": "closed",
-        "url": "https://deepmind.google",
-        "description": {
-          "en": "Multi-agent system for hypothesis generation and experiment design",
-          "zh": "多Agent系统，自动生成假设和实验设计"
-        },
-        "lastUpdate": "2026-03-10"
-      },
-      {
-        "name": "FARS",
-        "company": "FutureHouse",
-        "status": "closed",
-        "url": "https://futurehouse.org",
-        "description": {
-          "en": "Full-stack autonomous research system",
-          "zh": "全栈自主科研系统"
-        },
-        "lastUpdate": "2026-02-15"
-      },
-      {
-        "name": "AI Scientist v2",
-        "company": "SakanaAI",
-        "status": "open",
-        "url": "https://github.com/SakanaAI/AI-Scientist-v2",
-        "description": {
-          "en": "End-to-end automated scientific discovery",
-          "zh": "端到端自动化科学发现"
-        },
-        "lastUpdate": "2026-03-11"
-      },
-      {
-        "name": "AutoResearch",
-        "company": "Karpathy",
-        "status": "open",
-        "url": "https://github.com/karpathy/autoresearch",
-        "description": {
-          "en": "Single-GPU research agent",
-          "zh": "单GPU研究Agent"
-        },
-        "lastUpdate": "2026-03-08"
-      },
-      {
-        "name": "Coscientist",
-        "company": "Multiple Labs",
-        "status": "open",
-        "url": "https://github.com/jataware/open-coscientist",
-        "description": {
-          "en": "Autonomous chemistry and materials research",
-          "zh": "自主化学和材料研究"
-        },
-        "lastUpdate": "2026-03-09"
-      }
-    ],
-    "timeline": [
-      {
-        "date": "2026-03-26",
-        "event": {
-          "en": "Added 4 new projects: deer-flow (ByteDance), hermes-agent, open_deep_research (LangChain), gpt-researcher",
-          "zh": "新增4个项目：deer-flow（字节跳动）、hermes-agent、open_deep_research（LangChain）、gpt-researcher"
-        },
-        "source": "Discovery"
-      },
-      {
-        "date": "2026-03-26",
-        "event": {
-          "en": "AutoResearchClaw hits 7.8K stars; autoresearch continues growth to 51K",
-          "zh": "AutoResearchClaw突破7.8K星标; autoresearch持续增长至51K"
-        },
-        "source": "GitHub"
-      },
-      {
-        "date": "2026-03-25",
-        "event": {
-          "en": "AI-Research-SKILLs reaches 5.5K stars; edict growth accelerates",
-          "zh": "AI-Research-SKILLs达到5.5K星标; edict增长加速"
-        },
-        "source": "GitHub"
-      },
-      {
-        "date": "2026-03-24",
-        "event": {
-          "en": "EvoScientist passes 1.5K stars milestone; nanobot ecosystem expands",
-          "zh": "EvoScientist突破1.5K星标; nanobot生态扩展"
-        },
-        "source": "GitHub"
-      },
-      {
-        "date": "2026-03-23",
-        "event": {
-          "en": "autoresearch hits 50K stars; EvoScientist grows 58 stars to 1.5K",
-          "zh": "autoresearch突破50K星标; EvoScientist增长58星至1.5K"
-        },
-        "source": "GitHub"
-      },
-      {
-        "date": "2026-03-22",
-        "event": {
-          "en": "autoresearch ecosystem explodes: AutoResearchClaw 7.5K, AI-Research-SKILLs 5.4K",
-          "zh": "autoresearch生态爆发：AutoResearchClaw 7.5K, AI-Research-SKILLs 5.4K"
-        },
-        "source": "GitHub"
-      },
-      {
-        "date": "2026-03-12",
-        "event": {
-          "en": "AI-Research-Agent-Stack launched",
-          "zh": "AI-Research-Agent-Stack 发布"
-        },
-        "source": "GitHub"
-      },
-      {
-        "date": "2026-03-11",
-        "event": {
-          "en": "AI-Scientist-v2 released by SakanaAI",
-          "zh": "SakanaAI 发布 AI-Scientist-v2"
-        },
-        "source": "SakanaAI"
-      },
-      {
-        "date": "2026-03-10",
-        "event": {
-          "en": "Google DeepMind announces AI Co-Scientist",
-          "zh": "Google DeepMind 发布 AI Co-Scientist"
-        },
-        "source": "DeepMind Blog"
-      },
-      {
-        "date": "2026-03-08",
-        "event": {
-          "en": "Karpathy autoresearch goes viral",
-          "zh": "Karpathy autoresearch 爆火"
-        },
-        "source": "Twitter/X"
-      },
-      {
-        "date": "2026-02-15",
-        "event": {
-          "en": "FARS system demonstration by FutureHouse",
-          "zh": "FutureHouse 演示 FARS 系统"
-        },
-        "source": "FutureHouse"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Google DeepMind Blog",
-        "url": "https://deepmind.google/discover/blog/",
-        "type": "official"
-      },
-      {
-        "name": "OpenAI Blog",
-        "url": "https://openai.com/blog/",
-        "type": "official"
-      },
-      {
-        "name": "Twitter/X #AIResearch",
-        "url": "https://twitter.com/search?q=%23AIResearch",
-        "type": "social"
-      },
-      {
-        "name": "Reddit r/MachineLearning",
-        "url": "https://reddit.com/r/MachineLearning",
-        "type": "social"
-      },
-      {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com",
-        "type": "social"
-      }
-    ]
-  },
-  "highlights": [
-    {
-      "rank": 1,
-      "name": "autoresearch",
-      "owner": "karpathy",
-      "url": "https://github.com/karpathy/autoresearch",
-      "stars": 51473,
-      "change": "+164",
-      "description": {
-        "en": "AI agents running research on single-GPU nanochat training automatically",
-        "zh": "单GPU自动研究Agent，自动训练nanochat模型"
-      },
-      "tags": [
-        "AutoML",
-        "SingleGPU"
-      ],
-      "domain": "computer-science"
+  "categories": {
+    "full-stack-research": {
+      "en": "Research systems",
+      "zh": "科研系统"
     },
-    {
-      "rank": 2,
-      "name": "nanobot",
-      "owner": "HKUDS",
-      "url": "https://github.com/HKUDS/nanobot",
-      "stars": 35788,
-      "change": "+51",
-      "description": {
-        "en": "Ultra-lightweight OpenClaw implementation",
-        "zh": "超轻量级OpenClaw实现"
-      },
-      "tags": [
-        "Lightweight",
-        "OpenClaw"
-      ],
-      "domain": "infrastructure"
+    "deep-research": {
+      "en": "Deep research",
+      "zh": "深度研究"
     },
-    {
-      "rank": 3,
-      "name": "gpt-researcher",
-      "owner": "assafelovic",
-      "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 29163,
-      "change": "+86",
-      "description": {
-        "en": "Autonomous agent for deep web and local research with citations",
-        "zh": "自主深度研究Agent，支持网络和本地研究，带引用"
-      },
-      "tags": [
-        "DeepResearch",
-        "Citations",
-        "RAG"
-      ],
-      "domain": "general-science"
+    "literature-research": {
+      "en": "Literature",
+      "zh": "文献检索"
     },
-    {
-      "rank": 4,
-      "name": "zeroclaw",
-      "owner": "zeroclaw-labs",
-      "url": "https://github.com/zeroclaw-labs/zeroclaw",
-      "stars": 28621,
-      "change": "+42",
-      "description": {
-        "en": "Fast autonomous AI assistant in Rust",
-        "zh": "Rust实现的高速自主AI助手"
-      },
-      "tags": [
-        "Rust",
-        "Autonomous"
-      ],
-      "domain": "infrastructure"
+    "writing": {
+      "en": "Writing & figures",
+      "zh": "写作与配图"
     },
-    {
-      "rank": 5,
-      "name": "awesome-openclaw-usecases",
-      "owner": "hesamsheikh",
-      "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
-      "stars": 27042,
-      "change": "+44",
-      "description": {
-        "en": "Community collection of OpenClaw use cases",
-        "zh": "OpenClaw用例社区合集"
-      },
-      "tags": [
-        "Community",
-        "UseCases"
-      ],
-      "domain": "infrastructure"
+    "experiments": {
+      "en": "Experiments",
+      "zh": "实验自动化"
+    },
+    "benchmark": {
+      "en": "Benchmarks",
+      "zh": "评测基准"
+    },
+    "tools": {
+      "en": "Tools & skills",
+      "zh": "工具与技能"
+    },
+    "openclaw-ecosystem": {
+      "en": "Agent infrastructure",
+      "zh": "智能体基础设施"
     }
-  ],
+  },
   "projects": [
     {
+      "id": "nousresearch-hermes-agent",
+      "githubId": 1024554267,
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 275867,
+      "category": "openclaw-ecosystem",
+      "description": {
+        "en": "A personal agent that learns reusable skills across sessions.",
+        "zh": "从多次任务中提炼可复用技能的个人智能体。"
+      },
+      "tags": [
+        "SelfImproving",
+        "MultiPlatform",
+        "Learning"
+      ],
+      "domain": "infrastructure",
+      "updated": "2026-12-24",
+      "created": "2025-07-22",
+      "archived": false
+    },
+    {
       "id": "karpathy-autoresearch",
+      "githubId": 1174820787,
       "name": "autoresearch",
       "owner": "karpathy",
       "url": "https://github.com/karpathy/autoresearch",
-      "stars": 51473,
+      "stars": 102862,
       "category": "full-stack-research",
       "description": {
-        "en": "AI agents running research on single-GPU nanochat training automatically",
-        "zh": "单GPU自动研究Agent，自动训练nanochat模型"
+        "en": "Run and evaluate changes to nanochat training on a single GPU.",
+        "zh": "在单张 GPU 上修改 nanochat 训练代码，用实验结果筛选改进。"
       },
       "tags": [
         "AutoML",
         "SingleGPU"
       ],
       "domain": "computer-science",
-      "updated": "2026-03-30",
-      "created": "2026-03-01",
-      "change": "+164"
+      "updated": "2026-03-26",
+      "created": "2026-03-06",
+      "archived": false
+    },
+    {
+      "id": "mvanhorn-last30days-skill",
+      "githubId": 1140843380,
+      "name": "last30days-skill",
+      "owner": "mvanhorn",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "stars": 87251,
+      "category": "deep-research",
+      "description": {
+        "en": "Cross-platform research aggregation across Reddit, X, YouTube, HN",
+        "zh": "跨平台研究聚合，覆盖Reddit/X/YouTube/HN"
+      },
+      "tags": [
+        "Multi-Source",
+        "RAG"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-12-24",
+      "created": "2026-01-23",
+      "archived": false
+    },
+    {
+      "id": "bytedance-deer-flow",
+      "githubId": 979115477,
+      "name": "deer-flow",
+      "owner": "bytedance",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars": 86755,
+      "category": "deep-research",
+      "description": {
+        "en": "Run long research and coding tasks with sandboxed tools and memory.",
+        "zh": "通过沙盒工具和记忆管理长时间的检索与编程任务。"
+      },
+      "tags": [
+        "SuperAgent",
+        "Multi-Agent",
+        "Sandbox"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-24",
+      "created": "2025-05-07",
+      "archived": false
+    },
+    {
+      "id": "Imbad0202-academic-research-skills",
+      "githubId": 1167300963,
+      "name": "academic-research-skills",
+      "owner": "Imbad0202",
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "stars": 61691,
+      "category": "writing",
+      "description": {
+        "en": "Take a manuscript through drafting, review and revision in Claude Code.",
+        "zh": "在 Claude Code 中组织论文起草、审阅与修改。"
+      },
+      "tags": [
+        "Claude Code",
+        "Review"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-12-24",
+      "created": "2026-02-26",
+      "archived": false
+    },
+    {
+      "id": "K-Dense-AI-scientific-agent-skills",
+      "githubId": 1079456184,
+      "name": "scientific-agent-skills",
+      "owner": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "stars": 61612,
+      "category": "tools",
+      "description": {
+        "en": "A collection of reusable skills for scientific analysis and computing.",
+        "zh": "科学分析与计算任务的可复用技能集合。"
+      },
+      "tags": [
+        "Science",
+        "Skills"
+      ],
+      "domain": "tools",
+      "updated": "2026-12-21",
+      "created": "2025-10-19",
+      "archived": false
     },
     {
       "id": "hkuds-nanobot",
+      "githubId": 1147094660,
       "name": "nanobot",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/nanobot",
-      "stars": 35788,
+      "stars": 50971,
       "category": "openclaw-ecosystem",
       "description": {
-        "en": "Ultra-lightweight OpenClaw implementation",
-        "zh": "超轻量级OpenClaw实现"
+        "en": "Lightweight personal agent with chat and tool integrations.",
+        "zh": "轻量个人助手，可连接聊天平台与外部工具。"
       },
       "tags": [
         "Lightweight",
         "OpenClaw"
       ],
       "domain": "infrastructure",
-      "updated": "2026-03-30",
-      "change": "+51"
+      "updated": "2026-12-24",
+      "created": "2026-02-01",
+      "archived": false
     },
     {
       "id": "zeroclaw-labs-zeroclaw",
+      "githubId": 1156956890,
       "name": "zeroclaw",
       "owner": "zeroclaw-labs",
       "url": "https://github.com/zeroclaw-labs/zeroclaw",
-      "stars": 28621,
+      "stars": 33901,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Fast autonomous AI assistant in Rust",
@@ -331,15 +211,38 @@
         "Autonomous"
       ],
       "domain": "infrastructure",
-      "updated": "2026-03-30",
-      "change": "+42"
+      "updated": "2026-12-24",
+      "created": "2026-02-13",
+      "archived": false
+    },
+    {
+      "id": "stanford-oval-storm",
+      "githubId": 776854298,
+      "name": "storm",
+      "owner": "stanford-oval",
+      "url": "https://github.com/stanford-oval/storm",
+      "stars": 32088,
+      "category": "deep-research",
+      "description": {
+        "en": "Research a topic from multiple perspectives and draft a sourced article.",
+        "zh": "从多个视角调查主题，撰写带出处的文章。"
+      },
+      "tags": [
+        "Synthesis",
+        "Citations"
+      ],
+      "domain": "general-science",
+      "updated": "2025-09-30",
+      "created": "2024-03-24",
+      "archived": false
     },
     {
       "id": "hesamsheikh-awesome-openclaw-usecases",
+      "githubId": 1153093670,
       "name": "awesome-openclaw-usecases",
       "owner": "hesamsheikh",
       "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
-      "stars": 27042,
+      "stars": 31619,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Community collection of OpenClaw use cases",
@@ -350,15 +253,60 @@
         "UseCases"
       ],
       "domain": "infrastructure",
-      "updated": "2026-03-30",
-      "change": "+44"
+      "updated": "2026-03-24",
+      "created": "2026-02-08",
+      "archived": false
+    },
+    {
+      "id": "assafelovic-gpt-researcher",
+      "githubId": 639835356,
+      "name": "gpt-researcher",
+      "owner": "assafelovic",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "stars": 31315,
+      "category": "deep-research",
+      "description": {
+        "en": "Investigate web or local sources and produce a report with citations.",
+        "zh": "检索网页或本地材料，形成带引用的报告。"
+      },
+      "tags": [
+        "DeepResearch",
+        "Citations",
+        "RAG"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-19",
+      "created": "2023-05-12",
+      "archived": false
+    },
+    {
+      "id": "wanshuiyin-Auto-claude-code-research-in-sleep",
+      "githubId": 1177608268,
+      "name": "Auto-claude-code-research-in-sleep",
+      "owner": "wanshuiyin",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "stars": 21281,
+      "category": "tools",
+      "description": {
+        "en": "Use ARIS skills for idea discovery, experiments and cross-model review.",
+        "zh": "用 ARIS 技能探索选题、开展实验并交叉审阅。"
+      },
+      "tags": [
+        "ARIS",
+        "Review"
+      ],
+      "domain": "tools",
+      "updated": "2026-12-24",
+      "created": "2026-03-10",
+      "archived": false
     },
     {
       "id": "rightnow-ai-openfang",
+      "githubId": 1166139870,
       "name": "openfang",
       "owner": "RightNow-AI",
       "url": "https://github.com/RightNow-AI/openfang",
-      "stars": 15379,
+      "stars": 18295,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Open-source Agent Operating System",
@@ -369,34 +317,17 @@
         "Agent"
       ],
       "domain": "infrastructure",
-      "updated": "2026-03-30",
-      "change": "+11"
-    },
-    {
-      "id": "sakanaai-ai-scientist",
-      "name": "AI-Scientist",
-      "owner": "SakanaAI",
-      "url": "https://github.com/SakanaAI/AI-Scientist",
-      "stars": 12566,
-      "category": "full-stack-research",
-      "description": {
-        "en": "Towards Fully Automated Open-Ended Scientific Discovery",
-        "zh": "迈向全自动化开放式科学发现"
-      },
-      "tags": [
-        "Multi-Agent",
-        "End-to-End"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "change": "+16"
+      "updated": "2026-12-22",
+      "created": "2026-02-24",
+      "archived": true
     },
     {
       "id": "cft0808-edict",
+      "githubId": 1164832776,
       "name": "edict",
       "owner": "cft0808",
       "url": "https://github.com/cft0808/edict",
-      "stars": 12176,
+      "stars": 17179,
       "category": "openclaw-ecosystem",
       "description": {
         "en": "Multi-Agent Orchestration",
@@ -407,34 +338,80 @@
         "Chinese"
       ],
       "domain": "infrastructure",
-      "updated": "2026-03-30",
-      "change": "+30"
+      "updated": "2026-09-28",
+      "created": "2026-02-23",
+      "archived": false
     },
     {
-      "id": "nearai-ironclaw",
-      "name": "ironclaw",
-      "owner": "nearai",
-      "url": "https://github.com/nearai/ironclaw",
-      "stars": 10800,
-      "category": "openclaw-ecosystem",
+      "id": "Imbad0202-academic-research-skills-codex",
+      "githubId": 1220899692,
+      "name": "academic-research-skills-codex",
+      "owner": "Imbad0202",
+      "url": "https://github.com/Imbad0202/academic-research-skills-codex",
+      "stars": 16088,
+      "category": "writing",
       "description": {
-        "en": "OpenClaw in Rust for privacy & security",
-        "zh": "Rust版OpenClaw，注重隐私安全"
+        "en": "Run research and manuscript workflows with human review in Codex.",
+        "zh": "在 Codex 中完成研究和写作任务，保留人工审阅环节。"
       },
       "tags": [
-        "Rust",
-        "Privacy"
+        "Codex",
+        "Review"
       ],
-      "domain": "infrastructure",
-      "updated": "2026-03-30",
-      "change": "+21"
+      "domain": "literature-review",
+      "updated": "2026-12-22",
+      "created": "2026-04-25",
+      "archived": false
+    },
+    {
+      "id": "orchestra-research-ai-research-skills",
+      "githubId": 1088558237,
+      "name": "AI-Research-SKILLs",
+      "owner": "Orchestra-Research",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "stars": 15427,
+      "category": "tools",
+      "description": {
+        "en": "Reusable skills for machine learning research and engineering.",
+        "zh": "覆盖机器学习实验与工程任务的技能库。"
+      },
+      "tags": [
+        "Skills",
+        "Library"
+      ],
+      "domain": "tools",
+      "updated": "2026-10-11",
+      "created": "2025-11-03",
+      "archived": false
+    },
+    {
+      "id": "sakanaai-ai-scientist",
+      "githubId": 841376583,
+      "name": "AI-Scientist",
+      "owner": "SakanaAI",
+      "url": "https://github.com/SakanaAI/AI-Scientist",
+      "stars": 15174,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Generate hypotheses, run code and write up the results.",
+        "zh": "提出假设、运行代码并整理研究结果。"
+      },
+      "tags": [
+        "Multi-Agent",
+        "End-to-End"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-09",
+      "created": "2024-08-12",
+      "archived": false
     },
     {
       "id": "aiming-lab-autoresearchclaw",
+      "githubId": 1182108611,
       "name": "AutoResearchClaw",
       "owner": "aiming-lab",
       "url": "https://github.com/aiming-lab/AutoResearchClaw",
-      "stars": 7966,
+      "stars": 15112,
       "category": "full-stack-research",
       "description": {
         "en": "Fully autonomous research from idea to paper",
@@ -445,370 +422,38 @@
         "OpenClaw"
       ],
       "domain": "general-science",
-      "updated": "2026-03-30",
-      "highlight": "🚀 从92暴涨至7.6K!",
-      "change": "+53"
+      "updated": "2026-08-19",
+      "created": "2026-03-15",
+      "archived": false
     },
     {
-      "id": "orchestra-research-ai-research-skills",
-      "name": "AI-Research-SKILLs",
-      "owner": "Orchestra-Research",
-      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-      "stars": 5535,
-      "category": "tools",
+      "id": "nearai-ironclaw",
+      "githubId": 1148615527,
+      "name": "ironclaw",
+      "owner": "nearai",
+      "url": "https://github.com/nearai/ironclaw",
+      "stars": 12727,
+      "category": "openclaw-ecosystem",
       "description": {
-        "en": "Comprehensive open-source library of AI research skills",
-        "zh": "全面的AI研究技能开源库"
+        "en": "A Rust agent runtime with isolated tools and private credentials.",
+        "zh": "用 Rust 构建的智能体运行环境，提供工具隔离和凭据管理。"
       },
       "tags": [
-        "Skills",
-        "Library"
+        "Rust",
+        "Privacy"
       ],
-      "domain": "tools",
-      "updated": "2026-03-30",
-      "highlight": "🆕 新收录",
-      "change": "+7"
-    },
-    {
-      "id": "dwzhu-pku-paperbanana",
-      "name": "PaperBanana",
-      "owner": "dwzhu-pku",
-      "url": "https://github.com/dwzhu-pku/PaperBanana",
-      "stars": 5463,
-      "category": "literature-research",
-      "description": {
-        "en": "Automating Academic Illustration For AI Scientists",
-        "zh": "AI科学家学术图表自动化"
-      },
-      "tags": [
-        "Visualization",
-        "Academic"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-03-30",
-      "change": "+13"
-    },
-    {
-      "id": "mvanhorn-last30days-skill",
-      "name": "last30days-skill",
-      "owner": "mvanhorn",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 4564,
-      "category": "literature-research",
-      "description": {
-        "en": "Cross-platform research aggregation across Reddit, X, YouTube, HN",
-        "zh": "跨平台研究聚合，覆盖Reddit/X/YouTube/HN"
-      },
-      "tags": [
-        "Multi-Source",
-        "RAG"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-03-30",
-      "change": "+13"
-    },
-    {
-      "id": "evoscientist-evoscientist",
-      "name": "EvoScientist",
-      "owner": "EvoScientist",
-      "url": "https://github.com/EvoScientist/EvoScientist",
-      "stars": 1571,
-      "category": "full-stack-research",
-      "description": {
-        "en": "Self-evolving AI Scientists",
-        "zh": "自进化AI科学家"
-      },
-      "tags": [
-        "SelfEvolution",
-        "Research"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "highlight": "🆕 新收录",
-      "change": "+20"
-    },
-    {
-      "id": "sakanaai-ai-scientist-v2",
-      "name": "AI-Scientist-v2",
-      "owner": "SakanaAI",
-      "url": "https://github.com/SakanaAI/AI-Scientist-v2",
-      "stars": 2370,
-      "category": "full-stack-research",
-      "description": {
-        "en": "Workshop-level automated scientific discovery via Agentic Tree Search",
-        "zh": "Workshop级别自动化科学发现"
-      },
-      "tags": [
-        "Multi-Agent",
-        "End-to-End"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "change": "+8"
-    },
-    {
-      "id": "mims-harvard-tooluniverse",
-      "name": "ToolUniverse",
-      "owner": "mims-harvard",
-      "url": "https://github.com/mims-harvard/ToolUniverse",
-      "stars": 1202,
-      "category": "tools",
-      "description": {
-        "en": "Democratizing AI scientists with ToolUniverse",
-        "zh": "用ToolUniverse民主化AI科学家"
-      },
-      "tags": [
-        "Tools",
-        "Democratization"
-      ],
-      "domain": "tools",
-      "updated": "2026-03-30",
-      "highlight": "🆕 新收录",
-      "change": "+13"
-    },
-    {
-      "id": "facebookresearch-mlgym",
-      "name": "MLGym",
-      "owner": "facebookresearch",
-      "url": "https://github.com/facebookresearch/MLGym",
-      "stars": 654,
-      "category": "benchmark",
-      "description": {
-        "en": "A New Framework and Benchmark for Advancing AI Research Agents",
-        "zh": "AI研究Agent新框架和基准"
-      },
-      "tags": [
-        "Meta",
-        "Benchmark",
-        "Framework"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "highlight": "🆕 新收录",
-      "change": "+12"
-    },
-    {
-      "id": "juliye2025-evil-read-arxiv",
-      "name": "evil-read-arxiv",
-      "owner": "juliye2025",
-      "url": "https://github.com/juliye2025/evil-read-arxiv",
-      "stars": 564,
-      "category": "literature-research",
-      "description": {
-        "en": "Claude Code + Obsidian for papers",
-        "zh": "Claude Code + Obsidian 论文阅读"
-      },
-      "tags": [
-        "Obsidian",
-        "PaperReading"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-03-30",
-      "change": "+9"
-    },
-    {
-      "id": "tiger-ai-lab-openresearcher",
-      "name": "OpenResearcher",
-      "owner": "TIGER-AI-Lab",
-      "url": "https://github.com/TIGER-AI-Lab/OpenResearcher",
-      "stars": 462,
-      "category": "deep-research",
-      "description": {
-        "en": "Deep research trajectory synthesis",
-        "zh": "深度研究轨迹合成"
-      },
-      "tags": [
-        "DeepResearch",
-        "OpenSource"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-03-30",
-      "change": "+6"
-    },
-    {
-      "id": "internscience-scievalkit",
-      "name": "SciEvalKit",
-      "owner": "InternScience",
-      "url": "https://github.com/InternScience/SciEvalKit",
-      "stars": 116,
-      "category": "benchmark",
-      "description": {
-        "en": "Scientific intelligence evaluation",
-        "zh": "科学智能评估工具"
-      },
-      "tags": [
-        "Benchmark",
-        "Leaderboard"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "change": "+14"
-    },
-    {
-      "id": "facebookresearch-airs-bench",
-      "name": "airs-bench",
-      "owner": "facebookresearch",
-      "url": "https://github.com/facebookresearch/airs-bench",
-      "stars": 85,
-      "category": "benchmark",
-      "description": {
-        "en": "Meta's AI Research Science benchmark",
-        "zh": "Meta的AI研究科学基准测试"
-      },
-      "tags": [
-        "Meta",
-        "Benchmark"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "change": "+8"
-    },
-    {
-      "id": "hkuds-deepinnovator",
-      "name": "DeepInnovator",
-      "owner": "HKUDS",
-      "url": "https://github.com/HKUDS/DeepInnovator",
-      "stars": 251,
-      "category": "benchmark",
-      "description": {
-        "en": "AI Research Assistant for discovery",
-        "zh": "AI研究助手助力创新发现"
-      },
-      "tags": [
-        "Innovation",
-        "IdeaGeneration"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "change": "+6"
-    },
-    {
-      "id": "spectrai-initiative-innoclaw",
-      "name": "InnoClaw",
-      "owner": "SpectrAI-Initiative",
-      "url": "https://github.com/SpectrAI-Initiative/InnoClaw",
-      "stars": 217,
-      "category": "deep-research",
-      "description": {
-        "en": "An AI research Agent for scientific innovation",
-        "zh": "AI科研Agent助力科学创新"
-      },
-      "tags": [
-        "Innovation",
-        "OpenClaw"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "highlight": "🆕 新收录",
-      "change": "+6"
-    },
-    {
-      "id": "ymx10086-researchclaw",
-      "name": "ResearchClaw",
-      "owner": "ymx10086",
-      "url": "https://github.com/ymx10086/ResearchClaw",
-      "stars": 230,
-      "category": "literature-research",
-      "description": {
-        "en": "Personal AI research assistant built on OpenClaw",
-        "zh": "基于OpenClaw的个人研究助手"
-      },
-      "tags": [
-        "OpenClaw",
-        "Assistant"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-03-30",
-      "change": "+13"
-    },
-    {
-      "id": "zimoliao-scholaraio",
-      "name": "scholaraio",
-      "owner": "ZimoLiao",
-      "url": "https://github.com/ZimoLiao/scholaraio",
-      "stars": 232,
-      "category": "literature-research",
-      "description": {
-        "en": "AI agent-powered academic research terminal",
-        "zh": "AI驱动的学术研究终端"
-      },
-      "tags": [
-        "Terminal",
-        "Research"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-03-30",
-      "change": "+20"
-    },
-    {
-      "id": "jkudish-librarium",
-      "name": "librarium",
-      "owner": "jkudish",
-      "url": "https://github.com/jkudish/librarium",
-      "stars": 156,
-      "category": "deep-research",
-      "description": {
-        "en": "Multi-provider deep research CLI",
-        "zh": "多提供商深度研究CLI"
-      },
-      "tags": [
-        "CLI",
-        "MultiProvider"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-03-30",
-      "change": "+15"
-    },
-    {
-      "id": "bytedance-deer-flow",
-      "name": "deer-flow",
-      "owner": "bytedance",
-      "url": "https://github.com/bytedance/deer-flow",
-      "stars": 3043,
-      "category": "deep-research",
-      "description": {
-        "en": "Long-horizon SuperAgent that researches, codes, and creates with sandboxes and memories",
-        "zh": "长时程SuperAgent，具备研究、编码和创作能力，支持沙盒和记忆"
-      },
-      "tags": [
-        "SuperAgent",
-        "Multi-Agent",
-        "Sandbox"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "created": "2026-02-15",
-      "highlight": "🆕 Trending #1 on GitHub (Feb 28) - ByteDance",
-      "change": "+89"
-    },
-    {
-      "id": "nousresearch-hermes-agent",
-      "name": "hermes-agent",
-      "owner": "NousResearch",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 1914,
-      "category": "deep-research",
-      "description": {
-        "en": "Self-improving AI agent with built-in learning loop and skill creation",
-        "zh": "自我改进的AI Agent，具备内置学习循环和技能创建能力"
-      },
-      "tags": [
-        "SelfImproving",
-        "MultiPlatform",
-        "Learning"
-      ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "created": "2026-02-01",
-      "highlight": "🆕 Creates skills from experience - Nous Research",
-      "change": "+37"
+      "domain": "infrastructure",
+      "updated": "2026-11-09",
+      "created": "2026-02-03",
+      "archived": false
     },
     {
       "id": "langchain-ai-open-deep-research",
+      "githubId": 891642747,
       "name": "open_deep_research",
       "owner": "langchain-ai",
       "url": "https://github.com/langchain-ai/open_deep_research",
-      "stars": 3565,
+      "stars": 12668,
       "category": "deep-research",
       "description": {
         "en": "Open source deep research agent supporting multiple models and MCP servers",
@@ -820,134 +465,760 @@
         "OpenSource"
       ],
       "domain": "general-science",
-      "updated": "2026-03-30",
-      "created": "2026-01-20",
-      "highlight": "🆕 From LangChain - production ready",
-      "change": "+65"
+      "updated": "2026-08-10",
+      "created": "2024-11-20",
+      "archived": true
     },
     {
-      "id": "assafelovic-gpt-researcher",
-      "name": "gpt-researcher",
-      "owner": "assafelovic",
-      "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 29163,
-      "category": "deep-research",
+      "id": "Future-House-paper-qa",
+      "githubId": 597583114,
+      "name": "paper-qa",
+      "owner": "Future-House",
+      "url": "https://github.com/Future-House/paper-qa",
+      "stars": 9820,
+      "category": "literature-research",
       "description": {
-        "en": "Autonomous agent for deep web and local research with citations",
-        "zh": "自主深度研究Agent，支持网络和本地研究，带引用"
+        "en": "Answer questions over scientific documents with supporting citations.",
+        "zh": "基于科学文献问答，并给出支持答案的引用。"
       },
       "tags": [
-        "DeepResearch",
-        "Citations",
-        "RAG"
+        "RAG",
+        "Citations"
       ],
-      "domain": "general-science",
-      "updated": "2026-03-30",
-      "created": "2023-05-01",
-      "change": "+86"
-    }
-  ],
-  "autoresearch-ecosystem": [
+      "domain": "literature-review",
+      "updated": "2026-12-14",
+      "created": "2023-02-05",
+      "archived": false
+    },
     {
       "id": "davebcn87-pi-autoresearch",
+      "githubId": 1179229480,
       "name": "pi-autoresearch",
       "owner": "davebcn87",
       "url": "https://github.com/davebcn87/pi-autoresearch",
-      "stars": 2770,
+      "stars": 8586,
+      "category": "experiments",
       "description": {
         "en": "Autonomous experiment loop extension for pi",
         "zh": "pi的自主实验循环扩展"
-      }
+      },
+      "tags": [
+        "AutoResearch"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-12-04",
+      "created": "2026-03-11",
+      "archived": false
+    },
+    {
+      "id": "google-research-paper-orchestra",
+      "githubId": 1226691771,
+      "name": "paper-orchestra",
+      "owner": "google-research",
+      "url": "https://github.com/google-research/paper-orchestra",
+      "stars": 8244,
+      "category": "writing",
+      "description": {
+        "en": "Coordinate agents to turn research materials into a paper draft.",
+        "zh": "协调多个智能体，将研究材料整理成论文初稿。"
+      },
+      "tags": [
+        "Manuscripts",
+        "Multi-Agent"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-12-21",
+      "created": "2026-05-01",
+      "archived": false
+    },
+    {
+      "id": "dwzhu-pku-paperbanana",
+      "githubId": 1145749657,
+      "name": "PaperBanana",
+      "owner": "dwzhu-pku",
+      "url": "https://github.com/dwzhu-pku/PaperBanana",
+      "stars": 8118,
+      "category": "writing",
+      "description": {
+        "en": "Automating Academic Illustration For AI Scientists",
+        "zh": "AI科学家学术图表自动化"
+      },
+      "tags": [
+        "Visualization",
+        "Academic"
+      ],
+      "domain": "tools",
+      "updated": "2026-12-10",
+      "created": "2026-01-30",
+      "archived": false
+    },
+    {
+      "id": "sakanaai-ai-scientist-v2",
+      "githubId": 962431643,
+      "name": "AI-Scientist-v2",
+      "owner": "SakanaAI",
+      "url": "https://github.com/SakanaAI/AI-Scientist-v2",
+      "stars": 7659,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Explore experiment branches with agentic tree search.",
+        "zh": "通过树搜索探索不同的实验方案。"
+      },
+      "tags": [
+        "Multi-Agent",
+        "End-to-End"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-09",
+      "created": "2025-04-08",
+      "archived": false
     },
     {
       "id": "uditgoenka-autoresearch",
+      "githubId": 1180917769,
       "name": "autoresearch",
       "owner": "uditgoenka",
       "url": "https://github.com/uditgoenka/autoresearch",
-      "stars": 1771,
+      "stars": 6993,
+      "category": "experiments",
       "description": {
         "en": "Claude Autoresearch Skill — Autonomous goal-directed iteration",
         "zh": "Claude自动研究技能 - 自主目标迭代"
-      }
+      },
+      "tags": [
+        "AutoResearch"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-12-01",
+      "created": "2026-03-13",
+      "archived": false
+    },
+    {
+      "id": "brycewang-stanford-Auto-Empirical-Research-Skills",
+      "githubId": 1200204014,
+      "name": "Auto-Empirical-Research-Skills",
+      "owner": "brycewang-stanford",
+      "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
+      "stars": 5689,
+      "category": "tools",
+      "description": {
+        "en": "Support reproducible empirical work in the social sciences.",
+        "zh": "为社会科学实证研究提供可复现的分析流程。"
+      },
+      "tags": [
+        "Social Science",
+        "Replication"
+      ],
+      "domain": "tools",
+      "updated": "2026-12-21",
+      "created": "2026-04-03",
+      "archived": false
+    },
+    {
+      "id": "evoscientist-evoscientist",
+      "githubId": 1142406715,
+      "name": "EvoScientist",
+      "owner": "EvoScientist",
+      "url": "https://github.com/EvoScientist/EvoScientist",
+      "stars": 5070,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Use previous experiments to guide a team of research agents.",
+        "zh": "用历史实验记录指导多个智能体开展后续研究。"
+      },
+      "tags": [
+        "SelfEvolution",
+        "Research"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-24",
+      "created": "2026-01-26",
+      "archived": false
+    },
+    {
+      "id": "sapientinc-PRAXIST",
+      "githubId": 1348577064,
+      "name": "PRAXIST",
+      "owner": "sapientinc",
+      "url": "https://github.com/sapientinc/PRAXIST",
+      "stars": 3646,
+      "category": "experiments",
+      "description": {
+        "en": "Compare parallel experiments and trace a solution through successive revisions.",
+        "zh": "并行比较实验，追踪方案的历次改进及其证据。"
+      },
+      "tags": [
+        "Evaluation",
+        "Reproducibility"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-09-23",
+      "created": "2026-08-27",
+      "archived": false
+    },
+    {
+      "id": "OpenNSWM-Lab-FAROS",
+      "githubId": 1237570742,
+      "name": "FAROS",
+      "owner": "OpenNSWM-Lab",
+      "url": "https://github.com/OpenNSWM-Lab/FAROS",
+      "stars": 2998,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Plan research workflows around explicit steps and supporting evidence.",
+        "zh": "按研究计划组织任务步骤与证据。"
+      },
+      "tags": [
+        "Workflow",
+        "Evidence"
+      ],
+      "domain": "general-science",
+      "updated": "2026-10-21",
+      "created": "2026-05-13",
+      "archived": false
     },
     {
       "id": "hyperspaceai-agi",
+      "githubId": 1176335208,
       "name": "agi",
       "owner": "hyperspaceai",
       "url": "https://github.com/hyperspaceai/agi",
-      "stars": 1213,
+      "stars": 2104,
+      "category": "experiments",
       "description": {
         "en": "Distributed AGI system with autonomous AI agents",
         "zh": "分布式AGI系统，自主AI Agent协作"
-      }
+      },
+      "tags": [
+        "AutoResearch"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-10-17",
+      "created": "2026-03-08",
+      "archived": false
+    },
+    {
+      "id": "mims-harvard-tooluniverse",
+      "githubId": 942272855,
+      "name": "ToolUniverse",
+      "owner": "mims-harvard",
+      "url": "https://github.com/mims-harvard/ToolUniverse",
+      "stars": 1961,
+      "category": "tools",
+      "description": {
+        "en": "Connect agents to a searchable collection of scientific tools.",
+        "zh": "让智能体检索和调用科学计算与查询工具。"
+      },
+      "tags": [
+        "Tools",
+        "Democratization"
+      ],
+      "domain": "tools",
+      "updated": "2026-12-24",
+      "created": "2025-03-03",
+      "archived": false
     },
     {
       "id": "trevin-creator-autoresearch-mlx",
+      "githubId": 1175937361,
       "name": "autoresearch-mlx",
       "owner": "trevin-creator",
       "url": "https://github.com/trevin-creator/autoresearch-mlx",
-      "stars": 982,
+      "stars": 1922,
+      "category": "experiments",
       "description": {
         "en": "Apple Silicon (MLX) port of Karpathy's autoresearch",
         "zh": "Karpathy autoresearch的Apple Silicon移植版"
-      }
+      },
+      "tags": [
+        "AutoResearch"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-07-02",
+      "created": "2026-03-08",
+      "archived": false
+    },
+    {
+      "id": "juliye2025-evil-read-arxiv",
+      "githubId": 1171481382,
+      "name": "evil-read-arxiv",
+      "owner": "juliye2025",
+      "url": "https://github.com/juliye2025/evil-read-arxiv",
+      "stars": 1852,
+      "category": "literature-research",
+      "description": {
+        "en": "Claude Code + Obsidian for papers",
+        "zh": "Claude Code + Obsidian 论文阅读"
+      },
+      "tags": [
+        "Obsidian",
+        "PaperReading"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-09-15",
+      "created": "2026-03-03",
+      "archived": false
     },
     {
       "id": "rightnow-ai-autokernel",
+      "githubId": 1178353904,
       "name": "autokernel",
       "owner": "RightNow-AI",
       "url": "https://github.com/RightNow-AI/autokernel",
-      "stars": 791,
+      "stars": 1652,
+      "category": "experiments",
       "description": {
         "en": "Autoresearch for GPU kernels optimization",
         "zh": "GPU内核优化的自动研究"
-      }
+      },
+      "tags": [
+        "AutoResearch"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-12-22",
+      "created": "2026-03-11",
+      "archived": true
+    },
+    {
+      "id": "InternScience-SageAgent",
+      "githubId": 984654077,
+      "name": "SageAgent",
+      "owner": "InternScience",
+      "url": "https://github.com/InternScience/SageAgent",
+      "stars": 1481,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Plan and execute long scientific investigations with InternAgent.",
+        "zh": "使用 InternAgent 规划并执行长周期科研任务。"
+      },
+      "tags": [
+        "InternAgent",
+        "Discovery"
+      ],
+      "domain": "general-science",
+      "updated": "2026-07-29",
+      "created": "2025-05-16",
+      "archived": false
+    },
+    {
+      "id": "tiger-ai-lab-openresearcher",
+      "githubId": 1148429262,
+      "name": "OpenResearcher",
+      "owner": "TIGER-AI-Lab",
+      "url": "https://github.com/TIGER-AI-Lab/OpenResearcher",
+      "stars": 1304,
+      "category": "deep-research",
+      "description": {
+        "en": "Deep research trajectory synthesis",
+        "zh": "深度研究轨迹合成"
+      },
+      "tags": [
+        "DeepResearch",
+        "OpenSource"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-06-10",
+      "created": "2026-02-03",
+      "archived": false
+    },
+    {
+      "id": "Muuuun-luxas",
+      "githubId": 1208616942,
+      "name": "luxas",
+      "owner": "Muuuun",
+      "url": "https://github.com/Muuuun/luxas",
+      "stars": 1176,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Work from a research question to a compiled manuscript.",
+        "zh": "从研究问题出发，组织材料并编译论文。"
+      },
+      "tags": [
+        "Manuscripts",
+        "Workflow"
+      ],
+      "domain": "general-science",
+      "updated": "2026-11-08",
+      "created": "2026-04-12",
+      "archived": false
+    },
+    {
+      "id": "RUC-NLPIR-Arbor",
+      "githubId": 1255291036,
+      "name": "Arbor",
+      "owner": "RUC-NLPIR",
+      "url": "https://github.com/RUC-NLPIR/Arbor",
+      "stars": 1175,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Refine a tree of hypotheses as experimental evidence accumulates.",
+        "zh": "用实验结果逐步修正假设树。"
+      },
+      "tags": [
+        "Hypotheses",
+        "Search"
+      ],
+      "domain": "general-science",
+      "updated": "2026-11-03",
+      "created": "2026-05-31",
+      "archived": false
+    },
+    {
+      "id": "SakanaAI-AI-Scientist-v3",
+      "githubId": 1414362482,
+      "name": "AI-Scientist-v3",
+      "owner": "SakanaAI",
+      "url": "https://github.com/SakanaAI/AI-Scientist-v3",
+      "stars": 907,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Coordinate coding agents to run experiments, ablations and draft a paper.",
+        "zh": "协调编程智能体运行实验、做消融并起草论文。"
+      },
+      "tags": [
+        "Coding",
+        "Experiments"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-10",
+      "created": "2026-10-11",
+      "archived": false
+    },
+    {
+      "id": "facebookresearch-mlgym",
+      "githubId": 934994891,
+      "name": "MLGym",
+      "owner": "facebookresearch",
+      "url": "https://github.com/facebookresearch/MLGym",
+      "stars": 624,
+      "category": "benchmark",
+      "description": {
+        "en": "A New Framework and Benchmark for Advancing AI Research Agents",
+        "zh": "AI研究Agent新框架和基准"
+      },
+      "tags": [
+        "Meta",
+        "Benchmark",
+        "Framework"
+      ],
+      "domain": "general-science",
+      "updated": "2025-08-10",
+      "created": "2025-02-18",
+      "archived": true
+    },
+    {
+      "id": "zimoliao-scholaraio",
+      "githubId": 1177129875,
+      "name": "scholaraio",
+      "owner": "ZimoLiao",
+      "url": "https://github.com/ZimoLiao/scholaraio",
+      "stars": 592,
+      "category": "literature-research",
+      "description": {
+        "en": "AI agent-powered academic research terminal",
+        "zh": "AI驱动的学术研究终端"
+      },
+      "tags": [
+        "Terminal",
+        "Research"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-11-16",
+      "created": "2026-03-09",
+      "archived": false
+    },
+    {
+      "id": "chutingyean-Agent-Cockpit",
+      "githubId": 1434795869,
+      "name": "Agent-Cockpit",
+      "owner": "chutingyean",
+      "url": "https://github.com/chutingyean/Agent-Cockpit",
+      "stars": 527,
+      "category": "literature-research",
+      "description": {
+        "en": "Trace a research claim to its source on a shared evidence board.",
+        "zh": "用证据白板追溯科研论断的来源。"
+      },
+      "tags": [
+        "Evidence",
+        "MCP"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-11-06",
+      "created": "2026-10-26",
+      "archived": false
+    },
+    {
+      "id": "spectrai-initiative-innoclaw",
+      "githubId": 1176662590,
+      "name": "InnoScale",
+      "owner": "SpectrAI-Initiative",
+      "url": "https://github.com/SpectrAI-Initiative/InnoScale",
+      "stars": 400,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Organize scientific research with the agent formerly called InnoClaw.",
+        "zh": "原名 InnoClaw，提供科研任务组织与协作工具。"
+      },
+      "tags": [
+        "Innovation",
+        "OpenClaw"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-24",
+      "created": "2026-03-09",
+      "archived": false
+    },
+    {
+      "id": "K-Dense-AI-science-superpowers",
+      "githubId": 1252814323,
+      "name": "science-superpowers",
+      "owner": "K-Dense-AI",
+      "url": "https://github.com/K-Dense-AI/science-superpowers",
+      "stars": 391,
+      "category": "tools",
+      "description": {
+        "en": "Build computational research workflows from reusable methodology skills.",
+        "zh": "用可组合的方法技能组织计算研究流程。"
+      },
+      "tags": [
+        "Methods",
+        "Reproducibility"
+      ],
+      "domain": "tools",
+      "updated": "2026-09-13",
+      "created": "2026-05-28",
+      "archived": false
+    },
+    {
+      "id": "ymx10086-researchclaw",
+      "githubId": 1171660818,
+      "name": "ResearchClaw",
+      "owner": "ymx10086",
+      "url": "https://github.com/ymx10086/ResearchClaw",
+      "stars": 312,
+      "category": "literature-research",
+      "description": {
+        "en": "Personal AI research assistant built on OpenClaw",
+        "zh": "基于OpenClaw的个人研究助手"
+      },
+      "tags": [
+        "OpenClaw",
+        "Assistant"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-04-04",
+      "created": "2026-03-03",
+      "archived": false
+    },
+    {
+      "id": "hkuds-deepinnovator",
+      "githubId": 1168640696,
+      "name": "DeepInnovator",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/DeepInnovator",
+      "stars": 294,
+      "category": "full-stack-research",
+      "description": {
+        "en": "AI Research Assistant for discovery",
+        "zh": "AI研究助手助力创新发现"
+      },
+      "tags": [
+        "Innovation",
+        "IdeaGeneration"
+      ],
+      "domain": "general-science",
+      "updated": "2026-03-06",
+      "created": "2026-02-27",
+      "archived": false
+    },
+    {
+      "id": "wanshuiyin-SuperARIS",
+      "githubId": 1449993524,
+      "name": "SuperARIS",
+      "owner": "wanshuiyin",
+      "url": "https://github.com/wanshuiyin/SuperARIS",
+      "stars": 279,
+      "category": "full-stack-research",
+      "description": {
+        "en": "Assign research work to a team of agents using ARIS skills.",
+        "zh": "用 ARIS 技能协调多个智能体分工完成科研任务。"
+      },
+      "tags": [
+        "ARIS",
+        "Multi-Agent"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-15",
+      "created": "2026-11-08",
+      "archived": false
+    },
+    {
+      "id": "facebookresearch-Mini-Frontier-Lab",
+      "githubId": 1485339881,
+      "name": "Mini-Frontier-Lab",
+      "owner": "facebookresearch",
+      "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+      "stars": 150,
+      "category": "benchmark",
+      "description": {
+        "en": "Test agents on language model training tasks from pretraining to serving.",
+        "zh": "评测智能体完成从预训练到模型服务各环节任务的能力。"
+      },
+      "tags": [
+        "Training",
+        "Evaluation"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-12-06",
+      "created": "2026-12-06",
+      "archived": false
+    },
+    {
+      "id": "jkudish-librarium",
+      "githubId": 1162817286,
+      "name": "librarium",
+      "owner": "jkudish",
+      "url": "https://github.com/jkudish/librarium",
+      "stars": 137,
+      "category": "deep-research",
+      "description": {
+        "en": "Compare answers and sources across research providers.",
+        "zh": "对照多个检索与问答服务的答案和来源。"
+      },
+      "tags": [
+        "CLI",
+        "MultiProvider"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-12-21",
+      "created": "2026-02-20",
+      "archived": false
+    },
+    {
+      "id": "facebookresearch-airs-bench",
+      "githubId": 1133654031,
+      "name": "airs-bench",
+      "owner": "facebookresearch",
+      "url": "https://github.com/facebookresearch/airs-bench",
+      "stars": 128,
+      "category": "benchmark",
+      "description": {
+        "en": "Meta's AI Research Science benchmark",
+        "zh": "Meta的AI研究科学基准测试"
+      },
+      "tags": [
+        "Meta",
+        "Benchmark"
+      ],
+      "domain": "general-science",
+      "updated": "2026-10-10",
+      "created": "2026-01-13",
+      "archived": false
+    },
+    {
+      "id": "ZakeryZhu-Agent-for-Research",
+      "githubId": 1476852922,
+      "name": "Agent-for-Research",
+      "owner": "ZakeryZhu",
+      "url": "https://github.com/ZakeryZhu/Agent-for-Research",
+      "stars": 96,
+      "category": "literature-research",
+      "description": {
+        "en": "Search a Zotero library, ask questions about PDFs and check sources.",
+        "zh": "检索 Zotero 文献库，阅读 PDF 并核查来源。"
+      },
+      "tags": [
+        "Zotero",
+        "PDF"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-12-24",
+      "created": "2026-11-29",
+      "archived": false
+    },
+    {
+      "id": "internscience-scievalkit",
+      "githubId": 1108941331,
+      "name": "SciEvalKit",
+      "owner": "InternScience",
+      "url": "https://github.com/InternScience/SciEvalKit",
+      "stars": 88,
+      "category": "benchmark",
+      "description": {
+        "en": "Scientific intelligence evaluation",
+        "zh": "科学智能评估工具"
+      },
+      "tags": [
+        "Benchmark",
+        "Leaderboard"
+      ],
+      "domain": "general-science",
+      "updated": "2026-08-30",
+      "created": "2025-12-03",
+      "archived": false
+    },
+    {
+      "id": "lisresearchgroup-math-rsi",
+      "githubId": 1442529147,
+      "name": "math-rsi",
+      "owner": "lisresearchgroup",
+      "url": "https://github.com/lisresearchgroup/math-rsi",
+      "stars": 82,
+      "category": "experiments",
+      "description": {
+        "en": "Iterate on mathematical ideas with workspace memory and verifiable proofs.",
+        "zh": "记录数学探索过程，迭代验证证明。"
+      },
+      "tags": [
+        "Lean",
+        "Mathematics"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-12-24",
+      "created": "2026-11-02",
+      "archived": false
+    },
+    {
+      "id": "jataware-open-coscientist",
+      "githubId": 1135099607,
+      "name": "open-coscientist",
+      "owner": "jataware",
+      "url": "https://github.com/jataware/open-coscientist",
+      "stars": 74,
+      "category": "full-stack-research",
+      "description": {
+        "en": "An independent implementation inspired by Google's AI co-scientist.",
+        "zh": "受 Google AI co-scientist 启发的独立开源实现。"
+      },
+      "tags": [
+        "Hypotheses",
+        "Multi-Agent"
+      ],
+      "domain": "general-science",
+      "updated": "2026-02-25",
+      "created": "2026-01-15",
+      "archived": false
     }
   ],
   "domains": [
-    {
-      "id": "biology-medicine",
-      "name": {
-        "en": "Biology & Medicine",
-        "zh": "生物医学"
-      },
-      "icon": "🧬",
-      "projects": [],
-      "description": {
-        "en": "Clinical diagnosis, drug discovery",
-        "zh": "临床诊断、药物发现"
-      }
-    },
     {
       "id": "computer-science",
       "name": {
         "en": "Computer Science",
         "zh": "计算机科学"
       },
-      "icon": "💻",
       "projects": [
-        "autoresearch"
-      ],
-      "description": {
-        "en": "Code generation, experiment automation",
-        "zh": "代码生成、实验自动化"
-      }
-    },
-    {
-      "id": "data-science",
-      "name": {
-        "en": "Data Science",
-        "zh": "数据科学"
-      },
-      "icon": "📊",
-      "projects": [
-        "scholaraio",
-        "ResearchClaw"
-      ],
-      "description": {
-        "en": "Data analysis, visualization",
-        "zh": "数据分析、可视化"
-      }
+        "karpathy-autoresearch",
+        "davebcn87-pi-autoresearch",
+        "uditgoenka-autoresearch",
+        "sapientinc-PRAXIST",
+        "hyperspaceai-agi",
+        "trevin-creator-autoresearch-mlx",
+        "rightnow-ai-autokernel",
+        "facebookresearch-Mini-Frontier-Lab",
+        "lisresearchgroup-math-rsi"
+      ]
     },
     {
       "id": "literature-review",
@@ -955,16 +1226,20 @@
         "en": "Literature Review",
         "zh": "文献综述"
       },
-      "icon": "📚",
       "projects": [
-        "last30days-skill",
-        "PaperBanana",
-        "OpenResearcher"
-      ],
-      "description": {
-        "en": "Paper search, summarization",
-        "zh": "论文搜索、摘要生成"
-      }
+        "mvanhorn-last30days-skill",
+        "Imbad0202-academic-research-skills",
+        "Imbad0202-academic-research-skills-codex",
+        "Future-House-paper-qa",
+        "google-research-paper-orchestra",
+        "juliye2025-evil-read-arxiv",
+        "tiger-ai-lab-openresearcher",
+        "zimoliao-scholaraio",
+        "chutingyean-Agent-Cockpit",
+        "ymx10086-researchclaw",
+        "jkudish-librarium",
+        "ZakeryZhu-Agent-for-Research"
+      ]
     },
     {
       "id": "general-science",
@@ -972,18 +1247,28 @@
         "en": "General Science",
         "zh": "通用科研"
       },
-      "icon": "🔬",
       "projects": [
-        "AI-Scientist",
-        "AI-Scientist-v2",
-        "AutoResearchClaw",
-        "EvoScientist",
-        "InnoClaw"
-      ],
-      "description": {
-        "en": "Hypothesis generation, experiment design",
-        "zh": "假设生成、实验设计"
-      }
+        "bytedance-deer-flow",
+        "stanford-oval-storm",
+        "assafelovic-gpt-researcher",
+        "sakanaai-ai-scientist",
+        "aiming-lab-autoresearchclaw",
+        "langchain-ai-open-deep-research",
+        "sakanaai-ai-scientist-v2",
+        "evoscientist-evoscientist",
+        "OpenNSWM-Lab-FAROS",
+        "InternScience-SageAgent",
+        "Muuuun-luxas",
+        "RUC-NLPIR-Arbor",
+        "SakanaAI-AI-Scientist-v3",
+        "facebookresearch-mlgym",
+        "spectrai-initiative-innoclaw",
+        "hkuds-deepinnovator",
+        "wanshuiyin-SuperARIS",
+        "facebookresearch-airs-bench",
+        "internscience-scievalkit",
+        "jataware-open-coscientist"
+      ]
     },
     {
       "id": "infrastructure",
@@ -991,52 +1276,282 @@
         "en": "Infrastructure",
         "zh": "基础设施"
       },
-      "icon": "🏗️",
       "projects": [
-        "nanobot",
-        "zeroclaw",
-        "openfang",
-        "ironclaw"
-      ],
-      "description": {
-        "en": "Agent frameworks, platforms",
-        "zh": "Agent框架、平台"
-      }
+        "nousresearch-hermes-agent",
+        "hkuds-nanobot",
+        "zeroclaw-labs-zeroclaw",
+        "hesamsheikh-awesome-openclaw-usecases",
+        "rightnow-ai-openfang",
+        "cft0808-edict",
+        "nearai-ironclaw"
+      ]
+    },
+    {
+      "id": "tools",
+      "name": {
+        "en": "Tools & skills",
+        "zh": "工具与技能"
+      },
+      "projects": [
+        "K-Dense-AI-scientific-agent-skills",
+        "wanshuiyin-Auto-claude-code-research-in-sleep",
+        "orchestra-research-ai-research-skills",
+        "dwzhu-pku-paperbanana",
+        "brycewang-stanford-Auto-Empirical-Research-Skills",
+        "mims-harvard-tooluniverse",
+        "K-Dense-AI-science-superpowers"
+      ]
     }
   ],
   "papers": [
     {
+      "id": "arxiv-2612-23943",
+      "arxivId": "2612.23943",
+      "short": "WiScientist",
+      "title": "An AI scientist for verifiable wireless communications research",
+      "published": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.23943",
+      "description": {
+        "en": "Trace a wireless research result back to its code, data and verification record.",
+        "zh": "检查无线通信研究结果能否追溯到代码、数据和验证记录。"
+      }
+    },
+    {
+      "id": "arxiv-2612-17333",
+      "arxivId": "2612.17333",
+      "short": "Mini-Frontier-Lab",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "published": "2026-12-10",
+      "url": "https://arxiv.org/abs/2612.17333",
+      "description": {
+        "en": "Tests whether agents can carry one language model across a sequence of training tasks.",
+        "zh": "测试智能体能否接续使用同一个语言模型，完成多个训练阶段。"
+      }
+    },
+    {
+      "id": "arxiv-2612-09905",
+      "arxivId": "2612.09905",
+      "short": "ResearchWorld",
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "published": "2026-12-06",
+      "url": "https://arxiv.org/abs/2612.09905",
+      "description": {
+        "en": "Separates persistent project state from replaceable coding agents for evaluation.",
+        "zh": "将项目状态与可替换的编程智能体分开，评测长期科研任务。"
+      }
+    },
+    {
+      "id": "arxiv-2610-18933",
+      "arxivId": "2610.18933",
+      "short": "AI-Scientist-v3",
+      "title": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery",
+      "published": "2026-10-13",
+      "url": "https://arxiv.org/abs/2610.18933",
+      "description": {
+        "en": "Studies how coding agents divide experiments and paper writing.",
+        "zh": "研究编程智能体如何分工开展实验和论文写作。"
+      }
+    },
+    {
+      "id": "arxiv-2608-30241",
+      "arxivId": "2608.30241",
+      "short": "PaperBanana",
+      "title": "PaperBanana-Interact: Scientific Diagram Refinement with Multi-Turn Human Feedback",
+      "published": "2026-08-31",
+      "url": "https://arxiv.org/abs/2608.30241",
+      "description": {
+        "en": "Uses multiple rounds of author feedback to revise scientific diagrams.",
+        "zh": "利用多轮作者反馈修改科研示意图。"
+      }
+    },
+    {
+      "id": "arxiv-2608-25955",
+      "arxivId": "2608.25955",
+      "short": "PRAXIST",
+      "title": "Praxist: From Experimental Artifacts to Solution Lineages",
+      "published": "2026-08-26",
+      "url": "https://arxiv.org/abs/2608.25955",
+      "description": {
+        "en": "Tracks how solutions evolve across related experiments.",
+        "zh": "追踪方案在多轮相关实验中的演变。"
+      }
+    },
+    {
+      "id": "arxiv-2606-31651",
+      "arxivId": "2606.31651",
+      "short": "FARS",
+      "title": "FARS: A Fully Automated Research System Deployed at Scale",
+      "published": "2026-06-30",
+      "url": "https://arxiv.org/abs/2606.31651",
+      "description": {
+        "en": "Examines research automation across many topics using a shared workspace.",
+        "zh": "在共享工作区中考察多课题科研自动化。"
+      }
+    },
+    {
+      "id": "arxiv-2606-11926",
+      "arxivId": "2606.11926",
+      "short": "Arbor",
+      "title": "Toward Generalist Autonomous Research via Hypothesis-Tree Refinement",
+      "published": "2026-06-10",
+      "url": "https://arxiv.org/abs/2606.11926",
+      "description": {
+        "en": "Tests how hypothesis trees guide the choice of the next experiment.",
+        "zh": "研究假设树如何指导下一轮实验选择。"
+      }
+    },
+    {
+      "id": "arxiv-2604-05018",
+      "arxivId": "2604.05018",
+      "short": "paper-orchestra",
+      "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+      "published": "2026-04-06",
+      "url": "https://arxiv.org/abs/2604.05018",
+      "description": {
+        "en": "Divides paper writing into tasks for collaborating agents.",
+        "zh": "将论文写作拆分成多个智能体协作完成的任务。"
+      }
+    },
+    {
+      "id": "arxiv-2603-12133",
+      "arxivId": "2603.12133",
+      "short": "TopoBench",
+      "title": "TopoBench: Benchmarking LLMs on Hard Topological Reasoning",
+      "published": "2026-03-12",
+      "url": "https://arxiv.org/abs/2603.12133",
+      "description": {
+        "en": "Tests how language models solve topology problems.",
+        "zh": "评估语言模型解决拓扑推理问题的能力。"
+      }
+    },
+    {
       "id": "arxiv-2603-10808",
       "arxivId": "2603.10808",
+      "short": "Nurture-First",
       "title": "Nurture-First Agent Development: Building Domain-Expert AI Agents Through Conversational Knowledge Crystallization",
+      "published": "2026-03-11",
       "url": "https://arxiv.org/abs/2603.10808",
-      "rating": 5,
-      "domain": "computer-science",
       "description": {
-        "en": "Saves 60% Agent development time",
-        "zh": "节省60%的Agent开发时间"
-      },
-      "published": "2026-03-11"
+        "en": "Builds domain-specific agents from accumulated conversations.",
+        "zh": "将对话中积累的知识用于构建专业智能体。"
+      }
     },
     {
       "id": "arxiv-2603-10677",
       "arxivId": "2603.10677",
+      "short": "Clinical research",
       "title": "Emulating Clinician Cognition via Self-Evolving Deep Clinical Research",
+      "published": "2026-03-11",
       "url": "https://arxiv.org/abs/2603.10677",
-      "rating": 5,
-      "domain": "biology-medicine",
       "description": {
-        "en": "Improves diagnostic accuracy by 11.2%",
-        "zh": "诊断准确率提升11.2%"
-      },
-      "published": "2026-03-11"
+        "en": "Studies iterative evidence gathering for clinical reasoning.",
+        "zh": "研究临床推理中的多轮证据检索。"
+      }
+    },
+    {
+      "id": "arxiv-2603-08127",
+      "arxivId": "2603.08127",
+      "short": "EvoScientist",
+      "title": "EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery",
+      "published": "2026-03-09",
+      "url": "https://arxiv.org/abs/2603.08127",
+      "description": {
+        "en": "Studies how research agents reuse lessons from previous tasks.",
+        "zh": "研究科研智能体如何复用过去任务的经验。"
+      }
+    },
+    {
+      "id": "arxiv-2602-08990",
+      "arxivId": "2602.08990",
+      "short": "SageAgent",
+      "title": "InternAgent-1.5: A Unified Agentic Framework for Long-Horizon Autonomous Scientific Discovery",
+      "published": "2026-02-09",
+      "url": "https://arxiv.org/abs/2602.08990",
+      "description": {
+        "en": "Presents a framework for long investigations across scientific domains.",
+        "zh": "介绍跨学科长周期科研任务的智能体框架。"
+      }
+    },
+    {
+      "id": "arxiv-2602-06855",
+      "arxivId": "2602.06855",
+      "short": "airs-bench",
+      "title": "AIRS-Bench: a Suite of Tasks for Frontier AI Research Science Agents",
+      "published": "2026-02-06",
+      "url": "https://arxiv.org/abs/2602.06855",
+      "description": {
+        "en": "Evaluates agents on end-to-end research tasks.",
+        "zh": "用完整科研任务评估智能体的表现。"
+      }
+    },
+    {
+      "id": "arxiv-2601-23265",
+      "arxivId": "2601.23265",
+      "short": "PaperBanana",
+      "title": "PaperBanana: Automating Academic Illustration for AI Scientists",
+      "published": "2026-01-30",
+      "url": "https://arxiv.org/abs/2601.23265",
+      "description": {
+        "en": "Studies automatic creation of academic figures.",
+        "zh": "研究如何自动生成学术插图。"
+      }
+    },
+    {
+      "id": "arxiv-2504-08066",
+      "arxivId": "2504.08066",
+      "short": "AI-Scientist-v2",
+      "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "published": "2025-04-10",
+      "url": "https://arxiv.org/abs/2504.08066",
+      "description": {
+        "en": "Uses tree search to explore research directions.",
+        "zh": "用树搜索探索多个实验方向。"
+      }
+    },
+    {
+      "id": "arxiv-2502-18864",
+      "arxivId": "2502.18864",
+      "short": "AI co-scientist",
+      "title": "Accelerating scientific discovery with Co-Scientist",
+      "published": "2025-02-26",
+      "url": "https://arxiv.org/abs/2502.18864",
+      "description": {
+        "en": "Generates and critiques scientific hypotheses with multiple agents.",
+        "zh": "由多个智能体提出和评议科学假设。"
+      }
+    },
+    {
+      "id": "arxiv-2408-06292",
+      "arxivId": "2408.06292",
+      "short": "AI-Scientist",
+      "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+      "published": "2024-08-12",
+      "url": "https://arxiv.org/abs/2408.06292",
+      "description": {
+        "en": "Connects idea generation to code execution and manuscript preparation.",
+        "zh": "串联选题、代码执行和论文撰写。"
+      }
     }
   ],
+  "media": {
+    "systems": [
+      {
+        "name": "AI co-scientist",
+        "company": "Google Research",
+        "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+      },
+      {
+        "name": "FARS",
+        "company": "Analemma",
+        "url": "https://arxiv.org/abs/2606.31651"
+      }
+    ]
+  },
   "statistics": {
-    "totalProjects": 29,
-    "totalStars": 263168,
-    "openclawProjects": 6,
-    "autoresearchEcosystem": 5,
-    "lastUpdated": "2026-03-30"
+    "totalProjects": 55,
+    "totalPapers": 19,
+    "totalStars": 1086414,
+    "archived": 4,
+    "lastUpdated": "2026-12-24"
   }
 }
