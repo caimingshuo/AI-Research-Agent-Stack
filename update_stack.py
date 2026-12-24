@@ -58,7 +58,19 @@ def compile_data(data):
     for rows, key in [(projects, "githubId"), (projects, "id"), (papers, "arxivId")]:
         if len({p[key] for p in rows}) != len(rows):
             raise ValueError(f"Duplicate {key}")
+    paper_ids = {p["arxivId"] for p in papers}
+    project_topics = {p["id"]: p["category"] for p in projects}
+    for key, info in data["categories"].items():
+        if project_topics.get(info["featured"]) != key:
+            raise ValueError(f"Missing or mismatched featured repository for {key}")
+        if not info["refs"] or not set(info["refs"]).issubset(paper_ids):
+            raise ValueError(f"Unknown paper in chapter {key}")
+        for field in ["question", "overview", "check", "gap"]:
+            if not all(info[field][lang].strip() for lang in ("zh", "en")):
+                raise ValueError(f"Missing chapter field: {key}/{field}")
     for p in projects:
+        if p["kind"] not in {"system", "tool", "eval"}:
+            raise ValueError(f"Unknown resource type: {p['id']}")
         slug = f"{p['owner']}/{p['name']}"
         if (not re.fullmatch(r'[\w.-]+/[\w.-]+', slug)
                 or p['url'] != "https://github.com/" + slug
@@ -66,7 +78,10 @@ def compile_data(data):
                 or not isinstance(p['stars'], int) or p['stars'] < 0):
             raise ValueError(slug)
     for p in papers:
-        if p["url"] != "https://arxiv.org/abs/" + p["arxivId"]:
+        if (p["url"] != "https://arxiv.org/abs/" + p["arxivId"]
+                or not re.fullmatch(r"\d{4}\.\d{4,5}", p["arxivId"])
+                or not p["authors"] or p["category"] not in data["categories"]
+                or ("projectId" in p and p["projectId"] not in project_topics)):
             raise ValueError(p["title"])
     projects.sort(key=lambda p: (-p['stars'], p['id']))
     papers.sort(key=lambda p: p['published'], reverse=True)
@@ -85,18 +100,32 @@ def readme(data, lang):
     lines = [
         '<img src="logo.svg" alt="" width="72">',
         '# AI Research Agent Stack',
-        tr('[Dashboard]', '[在线目录]') + f'({SITE}?lang={lang}) · ' +
+        tr('[Interactive research atlas]', '[交互式科研图谱]') + f'({SITE}?lang={lang}) · ' +
         tr('[中文](README_CN.md)', '[English](README.md)') + ' · ' +
         tr('[Data](data.json)', '[数据](data.json)'),
-        tr('A curated directory of research agents, experiment tools and evaluation papers.',
-           '从检索文献、运行实验到撰写论文，按任务查找科研智能体、工具与评测。'),
+        tr('A bilingual survey of research agents, scientific tools and evaluation. Explore the map, compare evidence and export selected papers to BibTeX.',
+           '科研智能体双语综述。可在图谱中切换研究方向、比较评测依据，并按筛选结果导出 BibTeX。'),
         '**' + stats['lastUpdated'] + ' UTC** · ' +
         tr(f"{stats['totalProjects']} repositories · {stats['totalStars']:,} stars · {stats['totalPapers']} papers",
            f"{stats['totalProjects']} 个仓库 · {stats['totalStars']:,} 个星标 · {stats['totalPapers']} 篇论文"),
         tr(f"Counts include {stats['archived']} archived repositories. Stars measure GitHub popularity, not research quality.",
            f"统计包含 {stats['archived']} 个已归档仓库。星标反映 GitHub 关注度，科研质量需要单独评估。"),
-        tr('## Project directory', '## 项目目录')
+        tr('## Survey guide', '## 综述导读'),
+        tr('This narrative survey covers selected GitHub projects and arXiv records. Inclusion does not imply peer review or independent replication.',
+           '这份叙述性综述选录 GitHub 项目和 arXiv 论文，收录不代表通过同行评审或独立复现。'),
+        tr('[Compare benchmarks]', '[评测对比]') + f'({SITE}?lang={lang}#compare) · ' +
+        tr('[Search papers]', '[检索论文]') + f'({SITE}?lang={lang}#papers)'
     ]
+    papers = {p['arxivId']: p for p in data['papers']}
+    for key, info in data['categories'].items():
+        url = f'{SITE}?lang={lang}&chapter={key}#survey'
+        links = ' · '.join(f"[{papers[aid]['short']}]({papers[aid]['url']})" for aid in info['refs'])
+        lines.append(f"### [{info[lang]}]({url}) · {info['question'][lang]}")
+        lines.append(info['overview'][lang])
+        lines.append(tr('**How to check** ', '**如何验证** ') + info['check'][lang])
+        lines.append(tr('**Open question** ', '**开放问题** ') + info['gap'][lang])
+        lines.append(links)
+    lines.append(tr('## Project directory', '## 项目目录'))
     for key, name in data["categories"].items():
         group = [p for p in data['projects'] if p['category'] == key]
         if not group:
@@ -110,7 +139,19 @@ def readme(data, lang):
             table.append(f"| [{p['owner']}/{p['name']}]({p['url']}){state} | {p['stars']:,} | {p['updated']} | {desc} |")
         lines.append('\n'.join(table))
     lines.append(tr('## Selected papers', '## 精选论文'))
-    lines.append('\n'.join(f"- {p['published']} · [{p['title']}]({p['url']}) — {p['description'][lang]}" for p in data['papers']))
+    repos = {p['id']: p['url'] for p in data['projects']}
+    for key, info in data['categories'].items():
+        lines.append('### ' + info[lang])
+        entries = []
+        for p in data['papers']:
+            if p['category'] != key:
+                continue
+            code = ''
+            if 'projectId' in p:
+                code = tr(' · [Code]', ' · [代码]') + '(' + repos[p['projectId']] + ')'
+            author = p['authors'][0] + (' et al.' if len(p['authors']) > 1 else '')
+            entries.append(f"- {p['published']} · {author} · [{p['title']}]({p['url']}){code} — {p['description'][lang]}")
+        lines.append('\n'.join(entries))
     lines.append(tr('## Research systems', '## 科研系统'))
     lines.append('\n'.join(f"- [{s['name']}]({s['url']}) · {s['company']}" for s in data['media']['systems']))
     lines.append(tr('## Maintenance', '## 维护'))
@@ -143,8 +184,14 @@ def main():
             data['projects'] = list(pool.map(refresh, data['projects']))
         data['metadata']['lastUpdated'] = datetime.now(timezone.utc).isoformat(timespec='seconds')
     if args.check:
+        app = (ROOT / 'docs/js/app.js').read_text()
+        ids = {p['arxivId'] for p in data['papers']}
+        unknown = set(re.findall(r"'(\d{4}\.\d{4,5})'", app)) - ids
+        if unknown:
+            raise SystemExit(f"Unknown benchmark papers: {unknown}")
         css = (ROOT / 'docs/css/style.css').read_text()
-        if not re.search(r'(?m)^#cards\s*\{[^}]*display:\s*grid\b', css) or 'document.getElementById(' in css:
+        if ('#wheel' not in css or 'document.getElementById(' in css
+                or not re.search(r'(?m)^#cards\s*\{[^}]*display:\s*grid\b', css)):
             raise SystemExit('Invalid docs/css/style.css: expected the project grid stylesheet')
     outputs = render(data)
     for name, content in outputs.items():

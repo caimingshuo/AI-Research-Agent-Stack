@@ -3,82 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Research Agent Stack</title>
-  <meta name="description" content="Explore research agents, scientific tools and papers. Search the bilingual directory by research task, project or author.">
+  <title>AI Research Agent Stack · Research Atlas</title>
+  <meta name="description" content="A bilingual survey of research agents, scientific workflows and evaluation. Explore the map, compare benchmarks, search papers and find implementations.">
   <link rel="icon" href="assets/logo.svg">
-  <link rel="stylesheet" href="css/style.css?v=4">
-  <script defer src="js/app.js?v=3"></script>
+  <link rel="stylesheet" href="css/style.css?v=atlas1">
+  <script defer src="js/app.js?v=atlas1"></script>
 </head>
-<body>
-  <header>
-    <nav class="wrap">
-      <a href="#" class="brand"><img src="assets/logo.svg" alt="" width="36" height="36">Research Agent Stack</a>
-      <a class="jump" href="#projects" data-zh="项目" data-en="Projects">Projects</a>
-      <a class="jump" href="#papers" data-zh="论文" data-en="Papers">Papers</a>
-      <a href="https://github.com/caimingshuo/AI-Research-Agent-Stack">GitHub ↗</a>
-      <button id="language">中文</button>
-    </nav>
-  </header>
-  <main class="wrap">
-    <section class="hero">
-      <div>
-        <div class="eyebrow" id="snapshot"></div>
-        <h1>AI Research <span>Agent Stack</span></h1>
-        <p data-en="Find agents for literature reviews, experiments and writing. Follow the papers behind the tools." data-zh="按科研任务查找文献检索、实验和论文写作工具，阅读对应论文。"></p>
+<body id="top">
+<header><nav class="wrap">
+  <a class="brand" href="#top"><img alt="" width="33" height="33" src="assets/logo.svg">AI Research Agent Stack</a>
+  <div class="navlinks">
+    <a href="#atlas" data-zh="图谱" data-en="Atlas">Atlas</a>
+    <a href="#survey" data-zh="综述" data-en="Survey">Survey</a>
+    <a href="#compare" data-zh="评测对比" data-en="Benchmarks">Benchmarks</a>
+    <a href="#projects" data-zh="项目" data-en="Projects">Projects</a>
+    <a href="#papers" data-zh="论文" data-en="Papers">Papers</a>
+  </div>
+  <div class="navtools"><a href="https://github.com/caimingshuo/AI-Research-Agent-Stack">GitHub ↗</a><button id="language">中文</button></div>
+</nav></header>
+<dialog id="detail" aria-labelledby="detail-name">
+  <form method="dialog"><button aria-label="Close" id="close">×</button></form>
+  <div id="detail-body"></div>
+</dialog>
+<main>
+  <div class="field" id="atlas">
+    <section class="wrap hero">
+      <div class="intro">
+        <div class="kicker"><i></i> RESEARCH ATLAS <span>/</span> <span id="edition"></span></div>
+        <h1><span data-en="AI Research" data-zh="AI 科研智能体">AI Research</span><br><em data-en="Agent Stack" data-zh="全景图谱">Agent Stack</em></h1>
+        <p data-en="From the first literature search to an independent replication. Explore research agents, their methods and the evidence behind them." data-zh="从第一篇参考文献，到一次独立复现。沿着科研流程，读懂不同智能体如何工作、怎样验证、还有哪些问题没有解决。"></p>
         <div class="stats">
-          <a href="#projects"><b id="projectCount">—</b><span data-en="Projects" data-zh="项目"></span></a>
-          <a href="#papers"><b id="paperCount">—</b><span data-en="Papers" data-zh="论文"></span></a>
-          <div><b id="starCount">—</b><span data-en="GitHub stars" data-zh="GitHub 星标"></span></div>
+          <a href="#projects"><b id="projectCount">–</b><span data-en="Repositories" data-zh="项目仓库"></span></a>
+          <a href="#papers"><b id="paperCount">–</b><span data-en="Papers" data-zh="研究论文"></span></a>
+          <a href="#survey"><b id="chapterCount">–</b><span data-en="Topics" data-zh="研究方向"></span></a>
         </div>
+        <div class="actions"><a href="#survey" class="primary"><span data-zh="阅读综述" data-en="Read survey"></span> ↓</a><a href="#projects" class="secondary" data-zh="浏览目录" data-en="Explore index"></a></div>
       </div>
-      <aside>
-        <div class="line"><h2 data-en="Recent papers" data-zh="近期论文"></h2><a class="accent" href="#papers" data-zh="查看全部 →" data-en="View all →"></a></div>
-        <div id="recent"></div>
-      </aside>
+      <figure>
+        <svg id="wheel" viewBox="-376 -337 752 674" role="group" aria-label="Research atlas"></svg>
+        <div id="tip" hidden></div>
+        <figcaption><span><i class="dot"></i><span data-zh="项目" data-en="Projects"></span></span><span><i class="diamond"></i><span data-zh="论文" data-en="Papers"></span></span><span data-zh="点扇区读综述，点标记看详情" data-en="Select a sector or a mark"></span></figcaption>
+      </figure>
     </section>
-    <p id="error" role="alert" hidden></p>
-    <noscript><a href="https://github.com/caimingshuo/AI-Research-Agent-Stack#readme">Browse the directory on GitHub</a></noscript>
-    <section id="projects">
-      <div class="line toolbar">
-        <h2><span data-zh="项目目录" data-en="Project directory"></span> <small id="matches" aria-live="polite"></small></h2>
-        <div class="controls">
-          <label class="search">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-            <input id="search" type="search" aria-label="Search projects">
-          </label>
-          <select id="sort" aria-label="Sort projects">
-            <option value="stars" data-zh="星标最多" data-en="Most stars"></option>
-            <option value="updated" data-zh="最近推送" data-en="Last pushed"></option>
-            <option value="created" data-zh="最近创建" data-en="Newest repos"></option>
-            <option value="name" data-zh="按名称" data-en="Name A–Z"></option>
-          </select>
-        </div>
-      </div>
-      <div id="tabs"></div>
-      <div class="line sub">
-        <div class="controls"><select id="domain"></select>
-        <label><input type="checkbox" id="hideArchived"><span data-en="Hide archived" data-zh="隐藏已归档"></span></label></div>
-        <span id="archiveCount"></span>
-      </div>
-      <div id="cards"></div>
-      <div class="center"><button id="more" hidden></button><button id="reset" hidden></button></div>
-    </section>
-    <section id="papers">
-      <div class="line"><h2 data-zh="精选论文" data-en="Selected papers"></h2>
-        <span class="muted" data-zh="按 arXiv 首次提交日期排序" data-en="By first submission to arXiv"></span>
-      </div>
-      <div id="reading"></div>
-    </section>
-    <section class="line" id="systems">
-      <h2 data-en="Research systems" data-zh="科研系统"></h2><div id="links"></div>
-    </section>
-    <footer class="line">
-      <span data-zh="GitHub 公开数据 · 时间为 UTC · 星标统计含已归档项目" data-en="Public GitHub data · Dates in UTC · Star totals include archived projects"></span>
-      <a href="data.json">JSON ↗</a>
-      <a href="https://github.com/caimingshuo/AI-Research-Agent-Stack/commits/main/data.json" data-en="History ↗" data-zh="更新历史 ↗"></a>
-      <a href="https://github.com/caimingshuo/AI-Research-Agent-Stack/blob/main/MAINTAIN.md" data-en="Contribute ↗" data-zh="参与维护 ↗"></a>
-      <a href="#" data-en="Back to top ↑" data-zh="回到顶部 ↑"></a>
-    </footer>
-  </main>
-</body>
-</html>
+    <p hidden id="error" class="wrap" role="alert"><a href="https://github.com/caimingshuo/AI-Research-Agent-Stack#readme">查看 GitHub 目录 · Browse on GitHub ↗</a></p>
+    <noscript><a href="https://github.com/caimingshuo/AI-Research-Agent-Stack#readme">Browse on GitHub ↗</a></noscript>
+  </div>
+  <section id="survey" class="wrap block">
+    <div class="kicker">01 &nbsp; / &nbsp; FIELD SURVEY</div>
+    <div class="line"><h2 data-zh="研究综述" data-en="Research survey"></h2><span id="reviewed" class="note"></span></div>
+    <p class="dek" data-zh="判断一个科研智能体能走多远，可以先看它交付什么，再看谁能独立验证这份结果。选一个研究方向，对照原始论文阅读。" data-en="Start with the artifact an agent produces and ask who can independently verify it. Choose a topic to compare approaches and read the sources."></p>
+    <div class="reader"><div id="chapters"></div><article id="chapter"></article></div>
+  </section>
+  <section id="compare" class="wrap block">
+    <div class="kicker">02 &nbsp; / &nbsp; EVALUATION</div>
+    <h2 data-zh="评测到底在测什么？" data-en="What do benchmarks measure?"></h2>
+    <p class="dek" data-zh="同一个智能体可以擅长找到答案，却很难复现一项研究。按任务、验收证据和结论边界，比较下列代表性评测。" data-en="An agent that finds the right answer can still struggle to replicate a study. Compare tasks, evidence and limits before comparing scores."></p>
+    <div id="matrix"></div>
+  </section>
+  <section id="library" class="wrap block">
+    <div class="kicker">03 &nbsp; / &nbsp; RESOURCE INDEX</div>
+    <div class="line"><h2 data-zh="研究资料库" data-en="Research index"></h2><button id="reset" data-zh="清空筛选 ↺" data-en="Clear filters ↺"></button></div>
+    <div class="modes"><button id="projects"></button><button id="papers"></button></div>
+    <div class="filters">
+      <label class="search"><svg height="19" width="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="Search"></label>
+      <select id="topic" aria-label="Topic"></select>
+      <select id="kind" aria-label="Resource type"></select>
+      <select id="domain" aria-label="Domain"></select>
+      <select id="sort" aria-label="Sort"></select>
+    </div>
+    <div id="timeline" hidden></div>
+    <div class="line sub"><span id="matches" aria-live="polite"></span><label id="archived"><input type="checkbox" id="hideArchived"><span data-zh="隐藏已归档" data-en="Hide archived"></span></label><button id="bib" hidden>↓ BibTeX</button></div>
+    <div id="cards"></div><div id="reading"></div>
+    <div class="center"><button class="secondary" id="more" hidden></button></div>
+  </section>
+  <section class="wrap block" id="systems">
+    <div class="kicker">04 &nbsp; / &nbsp; SCOPE & SOURCES</div>
+    <h2 data-en="Scope and sources" data-zh="收录范围与来源"></h2>
+    <p class="dek" data-zh="这是一份持续维护的叙述性综述。通过 arXiv、GitHub 和项目引用链查找代表性工作，涵盖科研系统、通用工具与评测资源。按主要用途归入一个方向，仓库按 GitHub ID、论文按 arXiv ID 去重。图上每个符号对应一条记录，位置和颜色用于组织主题，不代表质量或引用量。" data-en="A curated narrative survey of research systems, supporting tools and evaluations found through arXiv, GitHub and project references. Each record has one primary topic. Repository and arXiv IDs define unique records. Each mark represents one record. Position and color indicate grouping, not quality or citation impact."></p>
+    <p class="dek" data-zh="文献以 arXiv 版本为索引，日期为首次提交时间，收录不代表通过同行评审。项目与论文经人工选录，摘要用于导航，未逐项复现实验。仅使用其他出版渠道的成果、闭源系统与非英语文献覆盖有限。“方向精选”先列出各方向的代表项目，其余按星标排序。星标仅反映 GitHub 关注度，统计包含归档仓库。" data-en="Dates use the first arXiv submission. Inclusion does not imply peer review. Curated notes guide reading without independent replication. Work outside arXiv, closed systems and non-English literature have limited coverage. Topic highlights place one editorial pick per topic first, followed by star count. GitHub stars indicate popularity and include archived projects."></p>
+    <div id="links"></div><p id="snapshot" class="note"></p>
+  </section>
+</main>
+<footer class="wrap line"><a href="data.json">JSON ↗</a><a href="https://github.com/caimingshuo/AI-Research-Agent-Stack/commits/main/data.json" data-en="History ↗" data-zh="更新历史 ↗"></a><a href="https://github.com/caimingshuo/AI-Research-Agent-Stack/blob/main/MAINTAIN.md" data-en="Contribute ↗" data-zh="参与维护 ↗"></a><a href="#top" data-en="Back to top ↑" data-zh="回到顶部 ↑"></a></footer>
+</body></html>
