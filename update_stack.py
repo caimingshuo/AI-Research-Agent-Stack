@@ -142,6 +142,10 @@ def main():
         with ThreadPoolExecutor(max_workers=4) as pool:
             data['projects'] = list(pool.map(refresh, data['projects']))
         data['metadata']['lastUpdated'] = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    if args.check:
+        css = (ROOT / 'docs/css/style.css').read_text()
+        if not re.search(r'(?m)^#cards\s*\{[^}]*display:\s*grid\b', css) or 'document.getElementById(' in css:
+            raise SystemExit('Invalid docs/css/style.css: expected the project grid stylesheet')
     outputs = render(data)
     for name, content in outputs.items():
         path = ROOT / name

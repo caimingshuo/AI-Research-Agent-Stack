@@ -1,149 +1,177 @@
-'use strict';
-const $ = id => document.getElementById(id);
-const url = new URL(location.href);
-const pageSize = 12;
-let lang = (url.searchParams.get('lang') || navigator.language).startsWith('zh') ? 'zh' : 'en';
-let data, category = 'all', limit = pageSize;
-const tr = (en, zh) => lang === 'zh' ? zh : en;
-const fmt = n => n.toLocaleString('en-US');
-
-function el(type, cls, value) {
-  const node = document.createElement(type);
-  if (cls) node.className = cls;
-  if (value !== undefined) node.textContent = value;
-  return node;
+:root {
+  --ink: #191930;
+  --muted: #62647d;
+  --accent: #5940c9;
+  --border: #e2e2ef;
+  --paper: rgba(255,255,255,.9);
+  --shadow: 0 6px 20px rgba(41,31,87,.045);
+  font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background: #f8f9fd;
+  scroll-padding-top: 88px;
+  accent-color: var(--accent);
 }
-
-function link(item, label, cls) {
-  const a = el('a', cls, label);
-  if (!item.url.startsWith('https://')) throw Error('Invalid link');
-  a.href = item.url;
-  a.target = '_blank';
-  a.rel = 'noopener noreferrer';
-  return a;
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: radial-gradient(ellipse 52% 420px at 84% 70px,#ece4ff,transparent),
+              radial-gradient(ellipse 60% 440px at 12% 40px,#e6ecff,transparent);
 }
-
-function projectCard(p) {
-  const card = el('article', 'card');
-  const top = el('div', 'line');
-  const task = el('span', 'task', data.categories[p.category][lang]);
-  task.dataset.cat = p.category;
-  const stars = el('span', 'stars', fmt(p.stars));
-  stars.title = 'GitHub stars';
-  top.append(task, stars);
-  const name = el('h3');
-  name.append(link(p, p.name, 'project'));
-  const owner = el('div', 'owner', p.owner);
-  if (p.archived) owner.append(el('span', 'archived', tr('Archived', '已归档')));
-  const bottom = el('div', 'line meta');
-  bottom.append(el('span', '', p.tags.slice(0, 2).join(' · ')),
-    el('time', '', tr('Pushed ', '推送于 ') + p.updated));
-  card.append(top, name, owner, el('p', '', p.description[lang]), bottom);
-  return card;
+.wrap { width: min(1160px,92%); margin: auto }
+a { text-decoration: none; color: inherit }
+a:hover, .accent, #error a, noscript a { color: var(--accent) }
+.accent:hover, .project:hover, .paper a:hover { text-decoration: underline; text-underline-offset: 3px }
+button, input, select { font: inherit; color: inherit; min-width: 0 }
+button, select, .search {
+  background: var(--paper);
+  border: 1px solid #d9dbea;
+  border-radius: 10px;
+  padding: 0 14px;
+  height: 40px;
+  font-size: 14px;
 }
-
-function list() {
-  const terms = $('search').value.toLowerCase().trim().split(/\s+/);
-  const matches = data.projects.filter(p => {
-    if (category !== 'all' && p.category !== category) return false;
-    if ($('domain').value && $('domain').value !== p.domain) return false;
-    if ($('hideArchived').checked && p.archived) return false;
-    const domain = data.domains.find(d => d.id === p.domain);
-    const text = [p.owner, p.name, p.owner + '/' + p.name, ...p.tags,
-      ...Object.values(data.categories[p.category]), ...Object.values(p.description),
-      ...Object.values(domain.name)].join(' ').toLowerCase();
-    return terms.every(t => text.includes(t));
-  });
-  const key = $('sort').value;
-  if (key === 'name') matches.sort((a, b) => a.name.localeCompare(b.name));
-  if (key === 'created' || key === 'updated') matches.sort((a, b) => b[key].localeCompare(a[key]));
-  $('matches').textContent = matches.length;
-  $('cards').replaceChildren(...matches.slice(0, limit).map(projectCard));
-  const remaining = matches.length - limit;
-  $('more').hidden = remaining <= 0;
-  $('more').textContent = tr('Show more', '加载更多') + '  (' + Math.max(0, remaining) + ')';
-  $('reset').hidden = matches.length !== 0;
-  $('reset').textContent = tr('No matches · Clear filters', '未找到匹配项目 · 清空筛选');
-  for (const b of $('tabs').children) b.setAttribute('aria-pressed', String(category === b.dataset.cat));
+button, select, input[type=checkbox], .sub label { cursor: pointer }
+button:hover, select:hover { color: var(--accent); border-color: #b7acf1 }
+:focus-visible, .search:focus-within { outline: 3px solid #8c79ed; outline-offset: 2px }
+h1,h2,h3,p { margin: 0 }
+h2 { font-size: 24px; letter-spacing: -.025em; line-height: 1.3 }
+.line, nav, .brand, .controls, .search, .stats, .sub label, .recent, #links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
-
-function render() {
-  document.documentElement.lang = tr('en', 'zh-CN');
-  document.querySelectorAll('[data-en]').forEach(n => n.textContent = n.dataset[lang]);
-  $('language').textContent = tr('中文', 'EN');
-  $('search').placeholder = tr('Search projects, tags or authors', '搜索项目、标签或作者');
-  $('search').setAttribute('aria-label', $('search').placeholder);
-  $('sort').setAttribute('aria-label', tr('Sort projects', '项目排序'));
-  const domain = $('domain').value;
-  const label = tr('All domains', '全部领域');
-  $('domain').setAttribute('aria-label', label);
-  $('domain').replaceChildren(new Option(label, ''), ...data.domains.map(d =>
-    new Option(d.name[lang] + ' (' + d.projects.length + ')', d.id)));
-  $('domain').value = domain;
-  const stats = data.statistics;
-  $('snapshot').textContent = tr('GitHub snapshot', 'GitHub 数据快照') + '   /   ' + stats.lastUpdated;
-  $('snapshot').title = data.metadata.lastUpdated;
-  $('projectCount').textContent = stats.totalProjects;
-  $('paperCount').textContent = stats.totalPapers;
-  $('starCount').textContent = fmt(stats.totalStars);
-  $('archiveCount').textContent = tr(stats.archived + ' archived in catalog', '目录内有 ' + stats.archived + ' 个归档项目');
-  $('tabs').replaceChildren();
-  for (const [key, label] of Object.entries({all:{en:'All',zh:'全部'}, ...data.categories})) {
-    const b = el('button', 'tab', label[lang]);
-    b.dataset.cat = key;
-    b.onclick = () => { category = key; resetPage(); };
-    $('tabs').append(b);
-  }
-  $('recent').replaceChildren(...data.papers.slice(0,3).map(p => {
-    const a = link(p, '', 'recent');
-    a.title = p.title;
-    a.append(el('time', '', p.published), el('strong', '', p.short), el('span', '', '↗'));
-    return a;
-  }));
-  $('reading').replaceChildren(...data.papers.map(p => {
-    const row = el('article', 'paper');
-    const content = el('div');
-    content.append(link(p, p.title), el('p', '', p.description[lang]));
-    row.append(el('time', '', p.published), content);
-    const repo = data.projects.find(r => r.name === p.short);
-    if (repo) row.append(link(repo, tr('Code ↗', '代码 ↗'), 'accent'));
-    return row;
-  }));
-  $('links').replaceChildren(...data.media.systems.map(s => link(s, s.name + ' · ' + s.company + ' ↗', 'accent')));
-  list();
+.line { justify-content: space-between }
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  backdrop-filter: blur(18px);
+  background: rgba(255,255,255,.9);
+  border-bottom: 1px solid var(--border);
 }
-
-function resetPage() { limit = pageSize; list(); }
-async function start() {
-  const res = await fetch('data.json', {cache: 'no-cache'});
-  if (!res.ok) throw Error('Snapshot unavailable');
-  data = await res.json();
-  $('language').onclick = () => {
-    lang = tr('zh', 'en');
-    const next = new URL(location.href);
-    next.searchParams.set('lang', lang);
-    history.replaceState(null, '', next);
-    render();
-  };
-  $('more').onclick = () => { limit += pageSize; list(); };
-  $('search').oninput = $('domain').onchange = $('sort').onchange = $('hideArchived').onchange = resetPage;
-  $('reset').onclick = () => {
-    $('search').value = '';
-    $('hideArchived').checked = false;
-    $('domain').value = '';
-    category = 'all';
-    resetPage();
-  };
-  render();
-  if (['#projects','#papers','#systems'].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+nav { min-height: 66px; gap: 28px; font-weight: 500; font-size: 14px }
+.brand { margin-right: auto; gap: 8px; font-size: 18px; font-weight: 700; letter-spacing: -.035em }
+#language { height: 32px; padding: 0 12px; color: var(--accent); font-weight: 600 }
+.hero {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  align-items: center;
+  gap: 4%;
+  padding: 54px 0;
 }
-start().catch(err => {
-  console.error(err);
-  $('error').hidden = false;
-  $('error').append(link({url:'https://github.com/caimingshuo/AI-Research-Agent-Stack#readme'},
-    tr('Could not load the snapshot. Browse the directory on GitHub ↗', '快照加载失败，前往 GitHub 查看目录 ↗')));
-});
+.eyebrow { color: var(--accent); font-weight: 600; font-size: 13px; white-space: pre-wrap }
+.eyebrow::before { content: ""; display: inline-block; width: 8px; height: 8px; background: #7760ec; border-radius: 50%; margin-right: 9px }
+h1 { font-size: clamp(36px,4.45vw,56px); letter-spacing: -.055em; line-height: 1.12; margin: 14px 0 }
+h1 span { color: var(--accent); background: linear-gradient(110deg,#4848cb,#9639d4); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent }
+.hero p { font-size: 16px; color: #555975; max-width: 57ch }
+.stats { gap: 0; margin-top: 26px; font-variant-numeric: tabular-nums }
+.stats > * { display: grid; gap: 3px; padding: 0 28px; border-left: 1px solid #d7d9ea }
+.stats > :first-child { border: none; padding-left: 0 }
+.stats b { line-height: 1.1; font-size: 27px; letter-spacing: -.03em }
+.stats span, time, .muted, .owner, .sub, .meta, footer { color: var(--muted); font-size: 13px }
+aside, .card, #reading, #systems {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 18px;
+}
+aside { padding: 22px 24px 8px; background: rgba(255,255,255,.76) }
+aside h2 { font-size: 18px }
+aside .line { margin-bottom: 10px }
+.accent { font-weight: 600; font-size: 14px }
+.recent { padding: 13px 0; border-top: 1px solid var(--border); gap: 16px }
+.recent time, .paper time { font-variant-numeric: tabular-nums; white-space: nowrap }
+.recent span { margin-left: auto; color: var(--accent) }
+.recent strong { overflow-wrap: anywhere }
+#matches { font-size: 14px; color: var(--accent); background: #ebe8fd; border-radius: 20px; padding: 3px 9px; vertical-align: middle }
+.search { gap: 8px; color: var(--muted) }
+#search { background: none; color: var(--ink); border: none; outline: none; padding: 0; width: 235px; height: 100% }
+#tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 14px }
+.tab { border-radius: 30px; height: 35px; padding: 0 14px; font-size: 13px; font-weight: 500 }
+.tab[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: white }
+.sub { margin: 0 0 18px }
+.sub label { gap: 5px }
+.sub .controls { flex-wrap: wrap }
+#domain { height: 32px; font-size: 13px; padding: 0 8px; background: transparent; color: var(--ink) }
+#cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px }
+.card { padding: 21px; display: flex; flex-direction: column; overflow-wrap: anywhere }
+.card:hover { border-color: #c3b9f7; box-shadow: 0 6px 22px #45388512 }
+.task, .archived { font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 7px; color: #583bb8; background: #f0ebff }
+.task[data-cat=deep-research], .task[data-cat=tools] { color: #086958; background: #ddf6ef }
+.task[data-cat=literature-research], .task[data-cat=openclaw-ecosystem] { color: #335ca9; background: #e8f0ff }
+.task[data-cat=writing], .task[data-cat=benchmark] { color: #9c3971; background: #ffeaf6 }
+.task[data-cat=experiments], .archived { color: #904509; background: #fff1db }
+.archived { margin-left: 8px }
+.stars { font-size: 14px; font-weight: 600 }
+.stars::before { content: "★"; margin-right: 5px; color: #dc8b0b }
+h3 { margin: 15px 0 2px; font-size: 21px; letter-spacing: -.025em; line-height: 1.25 }
+.card p, .paper p { color: #494c66; font-size: 14px; line-height: 1.65 }
+.card p { margin: 12px 0 20px }
+.meta { margin-top: auto; padding-top: 13px; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 5px 8px }
+.meta, .meta time { font-size: 12px }
+.center { text-align: center; margin: 26px 0 48px }
+.center button { color: var(--accent); font-weight: 600; padding: 0 28px }
+#reading { margin: 20px 0; padding: 0 24px }
+.paper { display: grid; grid-template-columns: 95px 1fr auto; gap: 16px; align-items: baseline; padding: 19px 0; overflow-wrap: anywhere }
+.paper + .paper { border-top: 1px solid var(--border) }
+.paper a { font-weight: 600 }
+.paper p { margin-top: 5px }
+#systems { padding: 24px }
+#systems, #links, footer { flex-wrap: wrap; gap: 16px 24px }
+footer { padding: 32px 0 }
+footer span { margin-right: auto }
 
-#domain {height:32px;font-size:13px;padding:4px 8px;background:transparent}
-.sub .controls {width:auto;flex-wrap:wrap}
-@media(max-width:610px){#archiveCount{display:none}.sub .controls{width:100%;justify-content:space-between}}
+@media (max-width: 970px) {
+  #cards { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .hero { grid-template-columns: 1.2fr 1fr; padding: 38px 0 }
+  aside { padding: 16px 16px 6px }
+  .recent { gap: 10px; font-size: 14px }
+  .stats > * { padding: 0 18px }
+  .stats b { font-size: 23px }
+  nav { gap: 18px }
+}
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; gap: 26px; padding: 30px 0 }
+  .toolbar, #papers .line { flex-direction: column; align-items: flex-start }
+  .toolbar .controls, .search { width: 100%; min-width: 0 }
+  #search { width: 100%; font-size: 16px }
+  .search svg, #sort { flex-shrink: 0 }
+  .paper { grid-template-columns: 1fr auto; gap: 6px }
+  .paper div { grid-column: 1/-1; grid-row: 2 }
+  #reading { padding: 0 16px }
+  .jump { display: none }
+}
+@media (max-width: 640px) {
+  #cards { grid-template-columns: minmax(0,1fr); gap: 14px }
+  .wrap { width: calc(100% - 32px) }
+  nav { gap: 12px; min-height: 56px; font-size: 13px }
+  .brand { font-size: 15px; gap: 5px }
+  .brand img { width: 28px; height: 28px }
+  #language, #sort { padding: 0 8px; font-size: 13px }
+  h1 { font-size: clamp(32px,9.5vw,46px); max-width: 10em; text-wrap: balance }
+  .hero p { font-size: 15px }
+  .stats { margin-top: 20px }
+  .stats > * { padding: 0 15px }
+  .stats > :last-child { padding-right: 0 }
+  .stats b { font-size: 21px }
+  .stats span { font-size: 12px }
+  h2 { font-size: 21px }
+  .recent { padding: 10px 0 }
+  .recent time { font-size: 12px }
+  #tabs { gap: 6px; margin-top: 14px }
+  .tab { padding: 0 10px; font-size: 12px }
+  #archiveCount { display: none }
+  .sub .controls { width: 100%; justify-content: space-between; gap: 6px }
+  .controls { gap: 8px }
+  .search { padding: 0 9px }
+  .card, #systems { padding: 17px }
+  footer span { width: 100% }
+  footer { gap: 10px 16px }
+}
+@media (max-width: 370px) {
+  .brand img { display: none }
+  .brand { font-size: 14px }
+  nav { gap: 8px }
+  .stats > * { padding: 0 10px }
+  .stats b { font-size: 19px }
+}
