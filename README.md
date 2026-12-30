@@ -6,7 +6,7 @@
 
 A bilingual survey of research agents, scientific tools and evaluation. Explore the map, compare evidence and export selected papers to BibTeX.
 
-**2026-12-29 UTC** · 203 repositories · 2,982,224 stars · 137 papers
+**2026-12-30 UTC** · 203 repositories · 2,985,348 stars · 137 papers
 
 Counts include 13 archived repositories. Stars measure GitHub popularity, not research quality.
 
@@ -142,45 +142,45 @@ ReAct feeds observations into reasoning. Reflexion retains feedback between tria
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 88,808 | 2026-12-29 | Extract text, tables and equations from documents |
-| [docling-project/docling](https://github.com/docling-project/docling) | 72,558 | 2026-12-28 | Parse diverse page layouts into structured documents |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41,361 | 2026-12-25 | Combine graph and vector retrieval |
-| [google/langextract](https://github.com/google/langextract) | 40,079 | 2026-12-23 | Map structured extractions to source spans |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 37,567 | 2026-12-28 | Query entity relationships and community summaries |
-| [allenai/olmocr](https://github.com/allenai/olmocr) | 19,890 | 2026-03-25 | Use a vision-language model to read PDFs in sequence |
-| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | 19,440 | 2026-12-28 | Train and evaluate embedding and reranking models |
-| [zotero/zotero](https://github.com/zotero/zotero) | 16,338 | 2026-12-29 | Organize references, annotations and citations |
-| [facebookresearch/nougat](https://github.com/facebookresearch/nougat) | 10,098 | 2025-02-21 | Transcribe academic page images into markup |
-| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 9,843 | 2026-12-14 | Answer questions over scientific documents with supporting citations. |
-| [grobidOrg/grobid](https://github.com/grobidOrg/grobid) | 5,290 | 2026-12-29 | Extract authors, sections and bibliographic references |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 89,211 | 2026-12-30 | Extract text, tables and equations from documents |
+| [docling-project/docling](https://github.com/docling-project/docling) | 72,592 | 2026-12-30 | Parse diverse page layouts into structured documents |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41,377 | 2026-12-29 | Combine graph and vector retrieval |
+| [google/langextract](https://github.com/google/langextract) | 40,128 | 2026-12-23 | Map structured extractions to source spans |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 37,578 | 2026-12-28 | Query entity relationships and community summaries |
+| [allenai/olmocr](https://github.com/allenai/olmocr) | 19,888 | 2026-03-25 | Use a vision-language model to read PDFs in sequence |
+| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | 19,446 | 2026-12-29 | Train and evaluate embedding and reranking models |
+| [zotero/zotero](https://github.com/zotero/zotero) | 16,350 | 2026-12-30 | Organize references, annotations and citations |
+| [facebookresearch/nougat](https://github.com/facebookresearch/nougat) | 10,099 | 2025-02-21 | Transcribe academic page images into markup |
+| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 9,851 | 2026-12-14 | Answer questions over scientific documents with supporting citations. |
+| [grobidOrg/grobid](https://github.com/grobidOrg/grobid) | 5,292 | 2026-12-29 | Extract authors, sections and bibliographic references |
 | [stanford-futuredata/ColBERT](https://github.com/stanford-futuredata/ColBERT) | 3,972 | 2025-10-14 | Rank documents with late interaction between tokens |
 | [juliye2025/evil-read-arxiv](https://github.com/juliye2025/evil-read-arxiv) | 1,850 | 2026-09-15 | Claude Code + Obsidian for papers |
 | [AkariAsai/OpenScholar](https://github.com/AkariAsai/OpenScholar) | 1,705 | 2025-08-13 | Retrieve papers and synthesize cited answers |
 | [allenai/s2orc](https://github.com/allenai/s2orc) | 1,103 | 2024-04-26 | Study scholarly documents and citation links at corpus scale |
 | [ZimoLiao/scholaraio](https://github.com/ZimoLiao/scholaraio) | 594 | 2026-11-16 | AI agent-powered academic research terminal |
-| [allenai/s2orc-doc2json](https://github.com/allenai/s2orc-doc2json) | 479 | 2024-04-11 | Convert scholarly full text into structured JSON |
+| [allenai/s2orc-doc2json](https://github.com/allenai/s2orc-doc2json) | 478 | 2024-04-11 | Convert scholarly full text into structured JSON |
 | [allenai/scholarphi](https://github.com/allenai/scholarphi) | 429 | 2026-10-27 | Inspect symbol definitions while reading a paper |
 | [ymx10086/ResearchClaw](https://github.com/ymx10086/ResearchClaw) | 312 | 2026-04-04 | Personal AI research assistant built on OpenClaw |
 | [allenai/s2-folks](https://github.com/allenai/s2-folks) · Archived | 279 | 2025-01-24 | Explore query examples for Semantic Scholar APIs |
+| [ZakeryZhu/Agent-for-Research](https://github.com/ZakeryZhu/Agent-for-Research) | 157 | 2026-12-29 | Search a Zotero library, ask questions about PDFs and check sources. |
 | [allenai/SPECTER2](https://github.com/allenai/SPECTER2) | 148 | 2026-02-24 | Find related papers using document embeddings |
-| [ZakeryZhu/Agent-for-Research](https://github.com/ZakeryZhu/Agent-for-Research) | 143 | 2026-12-29 | Search a Zotero library, ask questions about PDFs and check sources. |
 | [allenai/aspire](https://github.com/allenai/aspire) | 55 | 2023-08-20 | Retrieve papers by similarity of specific aspects |
 
 ### Web research (15)
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,578 | 2026-12-29 | Cross-platform research aggregation across Reddit, X, YouTube, HN |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 87,310 | 2026-12-29 | Run long research and coding tasks with sandboxed tools and memory. |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,886 | 2026-12-30 | Cross-platform research aggregation across Reddit, X, YouTube, HN |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 87,617 | 2026-12-30 | Run long research and coding tasks with sandboxed tools and memory. |
 | [stanford-oval/storm](https://github.com/stanford-oval/storm) | 32,106 | 2025-09-30 | Research a topic from multiple perspectives and draft a sourced article. |
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,389 | 2026-12-27 | Investigate web or local sources and produce a report with citations. |
-| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,241 | 2026-02-27 | Explore training and inference for Tongyi DeepResearch |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,400 | 2026-12-27 | Investigate web or local sources and produce a report with citations. |
+| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,244 | 2026-02-27 | Explore training and inference for Tongyi DeepResearch |
 | [dzhng/deep-research](https://github.com/dzhng/deep-research) | 20,022 | 2026-12-24 | Explore a question with adjustable search depth and breadth |
-| [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | 18,450 | 2026-06-14 | Connect search and reflection nodes in a research workflow |
-| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · Archived | 12,669 | 2026-08-10 | Open source deep research agent supporting multiple models and MCP servers |
+| [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | 18,451 | 2026-06-14 | Connect search and reflection nodes in a research workflow |
+| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · Archived | 12,671 | 2026-08-10 | Open source deep research agent supporting multiple models and MCP servers |
 | [langchain-ai/local-deep-researcher](https://github.com/langchain-ai/local-deep-researcher) · Archived | 9,445 | 2026-10-15 | Search and refine a report with local models |
 | [nickscamara/open-deep-research](https://github.com/nickscamara/open-deep-research) | 6,316 | 2025-05-07 | Combine web extraction and reasoning for research reports |
-| [OpenBMB/UltraRAG](https://github.com/OpenBMB/UltraRAG) | 5,777 | 2026-12-28 | Configure and compare multi-step retrieval pipelines |
+| [OpenBMB/UltraRAG](https://github.com/OpenBMB/UltraRAG) | 5,779 | 2026-12-30 | Configure and compare multi-step retrieval pipelines |
 | [jina-ai/node-DeepResearch](https://github.com/jina-ai/node-DeepResearch) | 5,268 | 2026-12-25 | Iterate between retrieval and reasoning under a token budget |
 | [stanford-oval/WikiChat](https://github.com/stanford-oval/WikiChat) | 1,639 | 2026-01-31 | Ground a conversation in retrieved Wikipedia passages |
 | [TIGER-AI-Lab/OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher) | 1,306 | 2026-06-10 | Deep research trajectory synthesis |
@@ -191,110 +191,110 @@ ReAct feeds observations into reasoning. Reflexion retains feedback between tria
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
 | [RUC-NLPIR/Arbor](https://github.com/RUC-NLPIR/Arbor) | 1,180 | 2026-11-03 | Refine a tree of hypotheses as experimental evidence accumulates. |
-| [CL-ML/open-collider](https://github.com/CL-ML/open-collider) | 355 | 2026-05-16 | Generate research ideas by transferring mechanisms across fields |
+| [CL-ML/open-collider](https://github.com/CL-ML/open-collider) | 356 | 2026-05-16 | Generate research ideas by transferring mechanisms across fields |
 | [HKUDS/DeepInnovator](https://github.com/HKUDS/DeepInnovator) | 294 | 2026-03-06 | Explore prior work and propose research ideas. |
 | [allenai/autodiscovery-neurips](https://github.com/allenai/autodiscovery-neurips) | 217 | 2026-08-13 | Use Bayesian surprise to prioritize unexpected findings |
 | [jataware/open-coscientist](https://github.com/jataware/open-coscientist) | 75 | 2026-02-25 | An independent implementation inspired by Google's AI co-scientist. |
-| [artificial-scientist-lab/SciMuse](https://github.com/artificial-scientist-lab/SciMuse) | 43 | 2026-12-08 | Generate candidate ideas from a knowledge graph and language models |
+| [artificial-scientist-lab/SciMuse](https://github.com/artificial-scientist-lab/SciMuse) | 43 | 2026-12-29 | Generate candidate ideas from a knowledge graph and language models |
 | [Anikethh/IRIS-Interactive-Research-Ideation-System](https://github.com/Anikethh/IRIS-Interactive-Research-Ideation-System) | 42 | 2026-05-10 | Develop and revise hypotheses interactively |
 
 ### AI scientists (16)
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 103,205 | 2026-03-26 | Run and evaluate changes to nanochat training on a single GPU. |
-| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | 15,985 | 2026-12-10 | Propose R&D tasks and evaluate successive implementations |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,189 | 2026-12-09 | Generate hypotheses, run code and write up the results. |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 103,434 | 2026-03-26 | Run and evaluate changes to nanochat training on a single GPU. |
+| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | 16,004 | 2026-12-10 | Propose R&D tasks and evaluate successive implementations |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,190 | 2026-12-09 | Generate hypotheses, run code and write up the results. |
 | [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,142 | 2026-08-19 | Fully autonomous research from idea to paper |
-| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 7,669 | 2026-12-09 | Explore experiment branches with agentic tree search. |
-| [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 5,981 | 2026-12-29 | Connect paper reading, ideation, implementation and writing |
-| [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | 5,981 | 2025-08-20 | Divide research stages among assistants with human feedback |
+| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 7,672 | 2026-12-09 | Explore experiment branches with agentic tree search. |
+| [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 5,982 | 2026-12-30 | Connect paper reading, ideation, implementation and writing |
+| [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | 5,982 | 2025-08-20 | Divide research stages among assistants with human feedback |
 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | 2026-12-29 | Use previous experiments to guide a team of research agents. |
-| [aipoch/open-science](https://github.com/aipoch/open-science) | 4,262 | 2026-12-29 | Organize sources and agent workflows in a local workbench |
-| [ResearAI/DeepScientist](https://github.com/ResearAI/DeepScientist) | 3,501 | 2026-06-28 | Carry findings across local experimental rounds |
+| [aipoch/open-science](https://github.com/aipoch/open-science) | 4,330 | 2026-12-30 | Organize sources and agent workflows in a local workbench |
+| [ResearAI/DeepScientist](https://github.com/ResearAI/DeepScientist) | 3,502 | 2026-06-28 | Carry findings across local experimental rounds |
 | [OpenNSWM-Lab/FAROS](https://github.com/OpenNSWM-Lab/FAROS) | 3,006 | 2026-10-21 | Plan research workflows around explicit steps and supporting evidence. |
 | [InternScience/SageAgent](https://github.com/InternScience/SageAgent) | 1,487 | 2026-07-29 | Plan and execute long scientific investigations with InternAgent. |
 | [Muuuun/luxas](https://github.com/Muuuun/luxas) | 1,178 | 2026-11-08 | Work from a research question to a compiled manuscript. |
 | [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) | 924 | 2026-12-28 | Coordinate coding agents to run experiments, ablations and draft a paper. |
-| [wanshuiyin/SuperARIS](https://github.com/wanshuiyin/SuperARIS) | 286 | 2026-12-15 | Assign research work to a team of agents using ARIS skills. |
-| [SpectrAI-Initiative/InnoScale](https://github.com/SpectrAI-Initiative/InnoScale) | 10 | 2026-12-28 | Organize scientific research with the agent formerly called InnoClaw. |
+| [wanshuiyin/SuperARIS](https://github.com/wanshuiyin/SuperARIS) | 288 | 2026-12-15 | Assign research work to a team of agents using ARIS skills. |
+| [SpectrAI-Initiative/InnoScale](https://github.com/SpectrAI-Initiative/InnoScale) | 10 | 2026-12-29 | Organize scientific research with the agent formerly called InnoClaw. |
 
 ### Analysis (11)
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,149 | 2026-12-28 | Translate analysis requests into local code execution |
-| [sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | 24,009 | 2025-10-28 | Ask natural language questions over tables and databases |
+| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,158 | 2026-12-28 | Translate analysis requests into local code execution |
+| [sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | 24,008 | 2025-10-28 | Ask natural language questions over tables and databases |
 | [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | 17,856 | 2026-12-29 | Specify transformations and charts with language and a visual interface |
-| [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) | 15,479 | 2026-12-23 | Inspect notebook cells and their outputs interactively |
-| [autogluon/autogluon](https://github.com/autogluon/autogluon) | 10,891 | 2026-12-28 | Build automated baselines for tables and time series |
+| [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) | 15,480 | 2026-12-23 | Inspect notebook cells and their outputs interactively |
+| [autogluon/autogluon](https://github.com/autogluon/autogluon) | 10,895 | 2026-12-30 | Build automated baselines for tables and time series |
 | [EpistasisLab/tpot](https://github.com/EpistasisLab/tpot) | 10,059 | 2025-09-11 | Evolve machine learning pipelines with genetic programming |
-| [automl/auto-sklearn](https://github.com/automl/auto-sklearn) | 8,155 | 2026-12-15 | Select preprocessing and prediction pipelines automatically |
-| [microsoft/TaskWeaver](https://github.com/microsoft/TaskWeaver) · Archived | 6,155 | 2026-03-23 | Plan multi-step analysis with code and plugins |
-| [ruc-datalab/DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) | 4,901 | 2026-11-02 | Explore tabular data and produce analytical reports |
-| [jupyterlab/jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | 4,467 | 2026-12-29 | Bring AI assistance into interactive notebooks |
-| [microsoft/FLAML](https://github.com/microsoft/FLAML) | 4,446 | 2026-12-29 | Search models and hyperparameters under a compute budget |
+| [automl/auto-sklearn](https://github.com/automl/auto-sklearn) | 8,154 | 2026-12-15 | Select preprocessing and prediction pipelines automatically |
+| [microsoft/TaskWeaver](https://github.com/microsoft/TaskWeaver) · Archived | 6,167 | 2026-03-23 | Plan multi-step analysis with code and plugins |
+| [ruc-datalab/DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) | 4,902 | 2026-11-02 | Explore tabular data and produce analytical reports |
+| [jupyterlab/jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | 4,469 | 2026-12-29 | Bring AI assistance into interactive notebooks |
+| [microsoft/FLAML](https://github.com/microsoft/FLAML) | 4,446 | 2026-12-30 | Search models and hyperparameters under a compute budget |
 
 ### Experiments (17)
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,643 | 2026-12-29 | Run and test changes with a coding agent |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,699 | 2026-12-29 | Run and test changes with a coding agent |
 | [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 67,868 | 2026-11-02 | Inspect annotated implementations of deep learning methods |
-| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21,052 | 2026-12-21 | Give an agent a repository issue and inspect its patch |
-| [optuna/optuna](https://github.com/optuna/optuna) | 15,319 | 2026-12-11 | Select hyperparameters and prune unpromising trials |
-| [microsoft/nni](https://github.com/microsoft/nni) · Archived | 14,366 | 2024-07-03 | Run tuning and neural architecture search experiments |
-| [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | 8,605 | 2026-12-04 | Autonomous experiment loop extension for pi |
-| [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | 8,149 | 2026-12-28 | Evolve programs under a user-defined evaluator |
-| [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) | 7,014 | 2026-12-27 | Claude Autoresearch Skill — Autonomous goal-directed iteration |
-| [facebookresearch/nevergrad](https://github.com/facebookresearch/nevergrad) | 4,250 | 2026-12-24 | Optimize black-box objectives without gradients |
+| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21,051 | 2026-12-21 | Give an agent a repository issue and inspect its patch |
+| [optuna/optuna](https://github.com/optuna/optuna) | 15,316 | 2026-12-11 | Select hyperparameters and prune unpromising trials |
+| [microsoft/nni](https://github.com/microsoft/nni) · Archived | 14,365 | 2024-07-03 | Run tuning and neural architecture search experiments |
+| [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | 8,609 | 2026-12-04 | Autonomous experiment loop extension for pi |
+| [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | 8,158 | 2026-12-29 | Evolve programs under a user-defined evaluator |
+| [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) | 7,021 | 2026-12-29 | Claude Autoresearch Skill — Autonomous goal-directed iteration |
+| [facebookresearch/nevergrad](https://github.com/facebookresearch/nevergrad) | 4,251 | 2026-12-24 | Optimize black-box objectives without gradients |
 | [hyperspaceai/agi](https://github.com/hyperspaceai/agi) | 2,105 | 2026-10-17 | Distributed AGI system with autonomous AI agents |
 | [trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) | 1,928 | 2026-07-02 | Apple Silicon (MLX) port of Karpathy's autoresearch |
-| [WecoAI/aideml](https://github.com/WecoAI/aideml) | 1,672 | 2026-11-21 | Search code variants and select branches by validation score |
-| [RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel) · Archived | 1,651 | 2026-12-22 | Autoresearch for GPU kernels optimization |
-| [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) | 1,641 | 2026-12-28 | Maintain a program archive to evolve candidate solutions |
-| [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) | 1,168 | 2024-02-05 | Score and select programs proposed by a language model |
-| [simple-agent-lab/RSIHub](https://github.com/simple-agent-lab/RSIHub) | 424 | 2026-12-25 | Study self-improvement within fixed evaluation and edit boundaries |
-| [google-deepmind/alphaevolve_results](https://github.com/google-deepmind/alphaevolve_results) | 312 | 2026-01-05 | Inspect published examples of algorithm discoveries |
+| [WecoAI/aideml](https://github.com/WecoAI/aideml) | 1,673 | 2026-11-21 | Search code variants and select branches by validation score |
+| [RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel) · Archived | 1,650 | 2026-12-22 | Autoresearch for GPU kernels optimization |
+| [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) | 1,644 | 2026-12-28 | Maintain a program archive to evolve candidate solutions |
+| [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) | 1,169 | 2024-02-05 | Score and select programs proposed by a language model |
+| [simple-agent-lab/RSIHub](https://github.com/simple-agent-lab/RSIHub) | 426 | 2026-12-25 | Study self-improvement within fixed evaluation and edit boundaries |
+| [google-deepmind/alphaevolve_results](https://github.com/google-deepmind/alphaevolve_results) | 311 | 2026-01-05 | Inspect published examples of algorithm discoveries |
 
 ### Replication (21)
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 39,177 | 2026-12-29 | Trace model calls and prompt versions |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | 30,824 | 2026-12-29 | Record run parameters, artifacts, metrics and traces |
-| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | 24,401 | 2026-12-29 | Schedule, retry and observe recurring experiment jobs |
-| [treeverse/dvc](https://github.com/treeverse/dvc) | 16,069 | 2026-12-25 | Version datasets and rerun dependent pipelines |
-| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 12,862 | 2026-12-29 | Inspect retrieval, tool and response traces |
-| [wandb/wandb](https://github.com/wandb/wandb) | 11,409 | 2026-12-28 | Compare training histories and artifacts |
-| [kedro-org/kedro](https://github.com/kedro-org/kedro) | 11,095 | 2026-12-18 | Separate dataset catalogs from pipeline steps |
-| [hydra-ecosystem/hydra](https://github.com/hydra-ecosystem/hydra) | 10,812 | 2026-12-29 | Compose configurations for reproducible parameter sweeps |
-| [Netflix/metaflow](https://github.com/Netflix/metaflow) | 10,433 | 2026-12-25 | Track steps and artifacts in data science workflows |
-| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | 7,608 | 2026-12-29 | Record model calls with OpenTelemetry |
-| [clearml/clearml](https://github.com/clearml/clearml) | 6,998 | 2026-12-22 | Track experiments, models and remote jobs |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 39,214 | 2026-12-30 | Trace model calls and prompt versions |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | 30,899 | 2026-12-30 | Record run parameters, artifacts, metrics and traces |
+| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | 24,406 | 2026-12-30 | Schedule, retry and observe recurring experiment jobs |
+| [treeverse/dvc](https://github.com/treeverse/dvc) | 16,071 | 2026-12-25 | Version datasets and rerun dependent pipelines |
+| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 12,881 | 2026-12-30 | Inspect retrieval, tool and response traces |
+| [wandb/wandb](https://github.com/wandb/wandb) | 11,400 | 2026-12-29 | Compare training histories and artifacts |
+| [kedro-org/kedro](https://github.com/kedro-org/kedro) | 11,098 | 2026-12-18 | Separate dataset catalogs from pipeline steps |
+| [hydra-ecosystem/hydra](https://github.com/hydra-ecosystem/hydra) | 10,813 | 2026-12-30 | Compose configurations for reproducible parameter sweeps |
+| [Netflix/metaflow](https://github.com/Netflix/metaflow) | 10,437 | 2026-12-30 | Track steps and artifacts in data science workflows |
+| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | 7,605 | 2026-12-30 | Record model calls with OpenTelemetry |
+| [clearml/clearml](https://github.com/clearml/clearml) | 6,999 | 2026-12-22 | Track experiments, models and remote jobs |
 | [nteract/papermill](https://github.com/nteract/papermill) | 6,508 | 2026-10-05 | Execute parameterized notebooks and retain outputs |
 | [aimhubio/aim](https://github.com/aimhubio/aim) | 6,314 | 2026-11-07 | Compare metrics and hyperparameters across runs |
-| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5,722 | 2026-12-29 | Support reproducible empirical work in the social sciences. |
+| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5,728 | 2026-12-29 | Support reproducible empirical work in the social sciences. |
 | [sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST) | 3,649 | 2026-09-23 | Compare parallel experiments and trace a solution through successive revisions. |
-| [snakemake/snakemake](https://github.com/snakemake/snakemake) | 2,929 | 2026-12-29 | Declare rerunnable workflows with file dependencies |
+| [snakemake/snakemake](https://github.com/snakemake/snakemake) | 2,931 | 2026-12-29 | Declare rerunnable workflows with file dependencies |
 | [wandb/weave](https://github.com/wandb/weave) | 1,161 | 2026-12-29 | Capture model interactions and compare evaluations |
-| [allenai/tango](https://github.com/allenai/tango) | 572 | 2024-05-30 | Cache experiment steps and reuse intermediate results |
+| [allenai/tango](https://github.com/allenai/tango) | 571 | 2024-05-30 | Cache experiment steps and reuse intermediate results |
 | [chutingyean/Agent-Cockpit](https://github.com/chutingyean/Agent-Cockpit) | 528 | 2026-11-06 | Trace a research claim to its source on a shared evidence board. |
-| [fcakyon/labrat](https://github.com/fcakyon/labrat) | 515 | 2026-12-28 | Use reproduction and comparison skills to inspect experiments |
-| [OpenSAE/EverResearch](https://github.com/OpenSAE/EverResearch) | 399 | 2026-11-30 | Organize, inspect and reproduce research projects |
+| [fcakyon/labrat](https://github.com/fcakyon/labrat) | 515 | 2026-12-29 | Use reproduction and comparison skills to inspect experiments |
+| [OpenSAE/EverResearch](https://github.com/OpenSAE/EverResearch) | 407 | 2026-11-30 | Organize, inspect and reproduce research projects |
 
 ### Writing (10)
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 62,090 | 2026-12-28 | Take a manuscript through drafting, review and revision in Claude Code. |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,439 | 2026-12-29 | Convert documents and citations between formats |
-| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 16,240 | 2026-12-28 | Run research and manuscript workflows with human review in Codex. |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 62,190 | 2026-12-30 | Take a manuscript through drafting, review and revision in Claude Code. |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,448 | 2026-12-30 | Convert documents and citations between formats |
+| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 16,275 | 2026-12-29 | Run research and manuscript workflows with human review in Codex. |
 | [James-Yu/LaTeX-Workshop](https://github.com/James-Yu/LaTeX-Workshop) | 12,460 | 2026-12-29 | Edit, build and preview LaTeX manuscripts |
-| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 8,469 | 2026-12-21 | Coordinate agents to turn research materials into a paper draft. |
-| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 8,190 | 2026-12-24 | Automating Academic Illustration For AI Scientists |
-| [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli) | 6,315 | 2026-12-28 | Publish code, analysis results and prose together |
-| [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,077 | 2026-04-20 | Create plotting code for common research figure types |
+| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 8,506 | 2026-12-21 | Coordinate agents to turn research materials into a paper draft. |
+| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 8,198 | 2026-12-24 | Automating Academic Illustration For AI Scientists |
+| [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli) | 6,318 | 2026-12-28 | Publish code, analysis results and prose together |
+| [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,082 | 2026-04-20 | Create plotting code for common research figure types |
 | [AutoSurveys/AutoSurvey](https://github.com/AutoSurveys/AutoSurvey) | 483 | 2025-02-07 | Turn retrieved evidence into an outlined survey |
 | [TIGER-AI-Lab/ScholarCopilot](https://github.com/TIGER-AI-Lab/ScholarCopilot) | 253 | 2026-12-09 | Suggest citations and continue academic prose |
 
@@ -308,7 +308,7 @@ ReAct feeds observations into reasoning. Reflexion retains feedback between tria
 | [allenai/PeerRead](https://github.com/allenai/PeerRead) | 434 | 2025-12-09 | Analyze paired manuscripts and peer reviews |
 | [prometheus-eval/prometheus](https://github.com/prometheus-eval/prometheus) | 327 | 2023-11-11 | Give feedback using an explicit scoring rubric |
 | [allenai/scifact](https://github.com/allenai/scifact) | 289 | 2023-10-15 | Locate abstract evidence for or against scientific claims |
-| [openreview/openreview-py](https://github.com/openreview/openreview-py) | 280 | 2026-12-28 | Analyze public submissions and reviews through the API |
+| [openreview/openreview-py](https://github.com/openreview/openreview-py) | 280 | 2026-12-29 | Analyze public submissions and reviews through the API |
 | [allenai/scicite](https://github.com/allenai/scicite) | 134 | 2019-12-01 | Classify the intent of a citation in context |
 | [allenai/aries](https://github.com/allenai/aries) | 58 | 2023-07-05 | Match peer feedback to manuscript revisions |
 
@@ -316,29 +316,29 @@ ReAct feeds observations into reasoning. Reflexion retains feedback between tria
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [openai/evals](https://github.com/openai/evals) | 20,028 | 2026-12-22 | Build and run model evaluation suites |
-| [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 16,720 | 2026-11-14 | Assess retrieved context and answer faithfulness |
-| [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | 14,776 | 2026-12-21 | Run language model benchmarks in a common harness |
-| [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7,731 | 2026-12-28 | Run and compare general language model baselines |
-| [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench) | 6,379 | 2026-09-18 | Use repository tests to score patches for real issues |
-| [THUDM/AgentBench](https://github.com/THUDM/AgentBench) | 3,869 | 2026-02-08 | Evaluate general agents in multiple environments |
-| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 3,704 | 2026-12-29 | Compose evaluation tasks, solvers and scorers |
-| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | 3,562 | 2026-12-28 | Compare text embedding models across tasks |
+| [openai/evals](https://github.com/openai/evals) | 20,035 | 2026-12-22 | Build and run model evaluation suites |
+| [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 16,729 | 2026-11-14 | Assess retrieved context and answer faithfulness |
+| [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | 14,783 | 2026-12-21 | Run language model benchmarks in a common harness |
+| [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7,733 | 2026-12-29 | Run and compare general language model baselines |
+| [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench) | 6,380 | 2026-09-18 | Use repository tests to score patches for real issues |
+| [THUDM/AgentBench](https://github.com/THUDM/AgentBench) | 3,871 | 2026-02-08 | Evaluate general agents in multiple environments |
+| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 3,715 | 2026-12-30 | Compose evaluation tasks, solvers and scorers |
+| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | 3,565 | 2026-12-30 | Compare text embedding models across tasks |
 | [openai/human-eval](https://github.com/openai/human-eval) | 3,450 | 2026-10-16 | Score generated functions using unit tests |
-| [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) | 3,346 | 2026-12-27 | Evaluate open-ended tasks across desktop applications |
-| [stanford-crfm/helm](https://github.com/stanford-crfm/helm) | 3,002 | 2026-09-01 | Compare models across scenarios and metrics |
-| [huggingface/lighteval](https://github.com/huggingface/lighteval) | 2,623 | 2026-11-18 | Compare models on shared task configurations |
+| [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) | 3,347 | 2026-12-27 | Evaluate open-ended tasks across desktop applications |
+| [stanford-crfm/helm](https://github.com/stanford-crfm/helm) | 3,004 | 2026-09-01 | Compare models across scenarios and metrics |
+| [huggingface/lighteval](https://github.com/huggingface/lighteval) | 2,624 | 2026-11-18 | Compare models on shared task configurations |
 | [beir-cellar/beir](https://github.com/beir-cellar/beir) | 2,351 | 2025-10-16 | Compare retrieval generalization across datasets |
 | [openai/mle-bench](https://github.com/openai/mle-bench) | 1,832 | 2026-12-22 | Test ML engineering on competition datasets |
 | [web-arena-x/webarena](https://github.com/web-arena-x/webarena) | 1,658 | 2025-11-26 | Test multi-step browsing in reproducible websites |
-| [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench) | 1,544 | 2026-03-18 | Test consistency in multi-turn tool use |
+| [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench) | 1,545 | 2026-03-18 | Test consistency in multi-turn tool use |
 | [ServiceNow/BrowserGym](https://github.com/ServiceNow/BrowserGym) | 1,470 | 2026-12-18 | Run browser agents through a shared evaluation interface |
 | [openai/frontier-evals](https://github.com/openai/frontier-evals) | 1,360 | 2026-10-12 | Run frontier capability evaluations including PaperBench |
 | [bigcode-project/bigcode-evaluation-harness](https://github.com/bigcode-project/bigcode-evaluation-harness) | 1,064 | 2025-07-22 | Evaluate code generation on multiple task suites |
 | [Ayanami0730/deep_research_bench](https://github.com/Ayanami0730/deep_research_bench) | 865 | 2026-09-29 | Assess long-form research reports and references |
 | [facebookresearch/MLGym](https://github.com/facebookresearch/MLGym) · Archived | 625 | 2025-08-10 | A New Framework and Benchmark for Advancing AI Research Agents |
 | [snap-stanford/MLAgentBench](https://github.com/snap-stanford/MLAgentBench) | 363 | 2024-06-19 | Evaluate agent performance on ML experimentation tasks |
-| [OSU-NLP-Group/ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | 196 | 2026-11-16 | Evaluate programs on data-driven science tasks |
+| [OSU-NLP-Group/ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | 197 | 2026-11-16 | Evaluate programs on data-driven science tasks |
 | [METR/RE-Bench](https://github.com/METR/RE-Bench) · Archived | 171 | 2026-10-20 | Compare R&D performance across time budgets |
 | [facebookresearch/Mini-Frontier-Lab](https://github.com/facebookresearch/Mini-Frontier-Lab) | 160 | 2026-12-06 | Test agents on language model training tasks from pretraining to serving. |
 | [facebookresearch/airs-bench](https://github.com/facebookresearch/airs-bench) | 129 | 2026-10-10 | Meta's AI Research Science benchmark |
@@ -351,55 +351,55 @@ ReAct feeds observations into reasoning. Reflexion retains feedback between tria
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) | 4,940 | 2026-12-29 | Reuse formal definitions and lemmas in Lean |
+| [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) | 4,947 | 2026-12-30 | Reuse formal definitions and lemmas in Lean |
 | [google-deepmind/alphageometry](https://github.com/google-deepmind/alphageometry) | 4,922 | 2026-01-13 | Combine learned proposals with symbolic geometry reasoning |
-| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4,539 | 2026-12-27 | Build and validate physics simulation surrogates |
+| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4,554 | 2026-12-27 | Build and validate physics simulation surrogates |
 | [google-deepmind/alphatensor](https://github.com/google-deepmind/alphatensor) | 2,875 | 2024-04-22 | Study discovered matrix multiplication algorithms |
 | [openai/prm800k](https://github.com/openai/prm800k) · Archived | 2,151 | 2023-06-01 | Study step-level feedback for mathematical reasoning |
-| [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1,585 | 2026-12-29 | Test proof tools on formalized conjectures |
+| [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1,590 | 2026-12-30 | Test proof tools on formalized conjectures |
 | [deepseek-ai/DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2) | 1,345 | 2025-07-18 | Explore subgoal decomposition in formal theorem proving |
 | [microsoft/aurora](https://github.com/microsoft/aurora) | 1,060 | 2026-12-21 | Build baselines for Earth system forecasting |
 | [lean-dojo/LeanDojo](https://github.com/lean-dojo/LeanDojo) | 867 | 2026-12-20 | Extract Lean data and check proofs interactively |
 | [google-deepmind/alphadev](https://github.com/google-deepmind/alphadev) · Archived | 740 | 2023-06-20 | Inspect discovered sorting algorithms |
 | [microsoft/mattersim](https://github.com/microsoft/mattersim) | 620 | 2026-12-22 | Evaluate atomistic models for materials simulations |
-| [deepseek-ai/DeepSeek-Prover-V1.5](https://github.com/deepseek-ai/DeepSeek-Prover-V1.5) | 599 | 2024-08-16 | Study search guided by proof assistant feedback |
+| [deepseek-ai/DeepSeek-Prover-V1.5](https://github.com/deepseek-ai/DeepSeek-Prover-V1.5) | 600 | 2024-08-16 | Study search guided by proof assistant feedback |
 | [Goedel-LM/Goedel-Prover](https://github.com/Goedel-LM/Goedel-Prover) | 247 | 2025-04-04 | Explore formal statements and machine-generated proofs |
-| [lisresearchgroup/math-rsi](https://github.com/lisresearchgroup/math-rsi) | 87 | 2026-12-25 | Iterate on mathematical ideas with workspace memory and verifiable proofs. |
+| [lisresearchgroup/math-rsi](https://github.com/lisresearchgroup/math-rsi) | 87 | 2026-12-30 | Iterate on mathematical ideas with workspace memory and verifiable proofs. |
 
 ### Agent stack (30)
 
 | Repository | Stars | Last push | Use case |
 | --- | ---: | --- | --- |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,087 | 2026-12-29 | A personal agent that learns reusable skills across sessions. |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 93,279 | 2026-12-26 | Explore reference servers for standardized tool integration |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,370 | 2026-12-28 | Compose agent teams around roles and tasks |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,094 | 2026-12-28 | A collection of reusable skills for scientific analysis and computing. |
-| [microsoft/autogen](https://github.com/microsoft/autogen) · Archived | 62,049 | 2026-11-12 | Coordinate multiple agents through conversation |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,425 | 2026-12-22 | Connect document collections to model queries |
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 51,063 | 2026-12-29 | Lightweight personal agent with chat and tool integrations. |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,956 | 2026-12-29 | Compose resumable tasks as stateful graphs |
-| [ray-project/ray](https://github.com/ray-project/ray) | 44,669 | 2026-12-29 | Schedule parallel training and experiment jobs |
-| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,725 | 2026-12-28 | Optimize language model programs against development metrics |
-| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,937 | 2026-12-29 | Fast autonomous AI assistant in Rust |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,659 | 2026-12-29 | Define agent tools, handoffs and traces |
-| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,605 | 2026-03-24 | Community collection of OpenClaw use cases |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 31,031 | 2026-12-24 | Express tool calls and actions in code |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27,347 | 2026-12-28 | Build modular retrieval and generation pipelines |
-| [google/adk-python](https://github.com/google/adk-python) | 22,877 | 2026-12-29 | Develop and evaluate multi-agent applications |
-| [openai/swarm](https://github.com/openai/swarm) | 22,403 | 2026-04-15 | Study lightweight examples of agent handoffs |
-| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,449 | 2026-12-29 | Use ARIS skills for idea discovery, experiments and cross-model review. |
-| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19,376 | 2026-12-18 | Train agents using execution traces |
-| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) · Archived | 18,292 | 2026-12-22 | Open-source Agent Operating System |
-| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,174 | 2026-12-21 | Simulate role-based collaboration |
-| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17,358 | 2026-03-04 | Combine language models with tools and retrieval |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,795 | 2026-12-30 | A personal agent that learns reusable skills across sessions. |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 93,298 | 2026-12-26 | Explore reference servers for standardized tool integration |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,398 | 2026-12-30 | Compose agent teams around roles and tasks |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,204 | 2026-12-28 | A collection of reusable skills for scientific analysis and computing. |
+| [microsoft/autogen](https://github.com/microsoft/autogen) · Archived | 62,037 | 2026-11-12 | Coordinate multiple agents through conversation |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,413 | 2026-12-30 | Connect document collections to model queries |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 51,085 | 2026-12-30 | Lightweight personal agent with chat and tool integrations. |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 47,006 | 2026-12-30 | Compose resumable tasks as stateful graphs |
+| [ray-project/ray](https://github.com/ray-project/ray) | 44,660 | 2026-12-30 | Schedule parallel training and experiment jobs |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,742 | 2026-12-28 | Optimize language model programs against development metrics |
+| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,946 | 2026-12-30 | Fast autonomous AI assistant in Rust |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,677 | 2026-12-30 | Define agent tools, handoffs and traces |
+| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,606 | 2026-03-24 | Community collection of OpenClaw use cases |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 31,048 | 2026-12-29 | Express tool calls and actions in code |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27,348 | 2026-12-29 | Build modular retrieval and generation pipelines |
+| [google/adk-python](https://github.com/google/adk-python) | 22,886 | 2026-12-30 | Develop and evaluate multi-agent applications |
+| [openai/swarm](https://github.com/openai/swarm) | 22,409 | 2026-04-15 | Study lightweight examples of agent handoffs |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,498 | 2026-12-30 | Use ARIS skills for idea discovery, experiments and cross-model review. |
+| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19,384 | 2026-12-18 | Train agents using execution traces |
+| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) · Archived | 18,290 | 2026-12-22 | Open-source Agent Operating System |
+| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,177 | 2026-12-21 | Simulate role-based collaboration |
+| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17,360 | 2026-03-04 | Combine language models with tools and retrieval |
 | [cft0808/edict](https://github.com/cft0808/edict) | 17,175 | 2026-09-28 | Multi-Agent Orchestration |
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,516 | 2026-10-11 | Reusable skills for machine learning research and engineering. |
-| [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12,722 | 2026-11-09 | A Rust agent runtime with isolated tools and private credentials. |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,538 | 2026-10-11 | Reusable skills for machine learning research and engineering. |
+| [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12,723 | 2026-11-09 | A Rust agent runtime with isolated tools and private credentials. |
 | [OpenBMB/AgentVerse](https://github.com/OpenBMB/AgentVerse) | 5,185 | 2024-09-09 | Build multi-agent teams and simulation environments |
-| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | 1,978 | 2026-12-29 | Connect agents to a searchable collection of scientific tools. |
+| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | 1,985 | 2026-12-29 | Connect agents to a searchable collection of scientific tools. |
 | [OpenBMB/AgentCPM](https://github.com/OpenBMB/AgentCPM) | 839 | 2026-10-22 | Explore agent model training and deployment |
-| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | 542 | 2026-12-29 | Compose agents and long-running workflows |
-| [K-Dense-AI/science-superpowers](https://github.com/K-Dense-AI/science-superpowers) | 394 | 2026-09-13 | Build computational research workflows from reusable methodology skills. |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | 553 | 2026-12-30 | Compose agents and long-running workflows |
+| [K-Dense-AI/science-superpowers](https://github.com/K-Dense-AI/science-superpowers) | 395 | 2026-09-13 | Build computational research workflows from reusable methodology skills. |
 
 ## Selected papers
 

@@ -6,7 +6,7 @@
 
 科研智能体双语综述。可在图谱中切换研究方向、比较评测依据，并按筛选结果导出 BibTeX。
 
-**2026-12-29 UTC** · 203 个仓库 · 2,982,224 个星标 · 137 篇论文
+**2026-12-30 UTC** · 203 个仓库 · 2,985,348 个星标 · 137 篇论文
 
 统计包含 13 个已归档仓库。星标反映 GitHub 关注度，科研质量需要单独评估。
 
@@ -142,45 +142,45 @@ ReAct 让行动结果进入后续推理，Reflexion 复用上轮反馈，AutoGen
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 88,808 | 2026-12-29 | 从文档中分离文本、表格和公式 |
-| [docling-project/docling](https://github.com/docling-project/docling) | 72,558 | 2026-12-28 | 将不同版式的文档解析为统一结构 |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41,361 | 2026-12-25 | 联合使用图结构与向量进行检索 |
-| [google/langextract](https://github.com/google/langextract) | 40,079 | 2026-12-23 | 将抽取结果定位回源文本片段 |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 37,567 | 2026-12-28 | 围绕实体关系和社区摘要查询语料 |
-| [allenai/olmocr](https://github.com/allenai/olmocr) | 19,890 | 2026-03-25 | 用视觉语言模型将 PDF 转为可检索文本 |
-| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | 19,440 | 2026-12-28 | 训练和评测嵌入及重排序模型 |
-| [zotero/zotero](https://github.com/zotero/zotero) | 16,338 | 2026-12-29 | 整理文献、批注与参考文献条目 |
-| [facebookresearch/nougat](https://github.com/facebookresearch/nougat) | 10,098 | 2025-02-21 | 将学术文档页面转写为标记文本 |
-| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 9,843 | 2026-12-14 | 基于科学文献问答，并给出支持答案的引用。 |
-| [grobidOrg/grobid](https://github.com/grobidOrg/grobid) | 5,290 | 2026-12-29 | 识别论文作者、章节和参考文献 |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 89,211 | 2026-12-30 | 从文档中分离文本、表格和公式 |
+| [docling-project/docling](https://github.com/docling-project/docling) | 72,592 | 2026-12-30 | 将不同版式的文档解析为统一结构 |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41,377 | 2026-12-29 | 联合使用图结构与向量进行检索 |
+| [google/langextract](https://github.com/google/langextract) | 40,128 | 2026-12-23 | 将抽取结果定位回源文本片段 |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 37,578 | 2026-12-28 | 围绕实体关系和社区摘要查询语料 |
+| [allenai/olmocr](https://github.com/allenai/olmocr) | 19,888 | 2026-03-25 | 用视觉语言模型将 PDF 转为可检索文本 |
+| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) | 19,446 | 2026-12-29 | 训练和评测嵌入及重排序模型 |
+| [zotero/zotero](https://github.com/zotero/zotero) | 16,350 | 2026-12-30 | 整理文献、批注与参考文献条目 |
+| [facebookresearch/nougat](https://github.com/facebookresearch/nougat) | 10,099 | 2025-02-21 | 将学术文档页面转写为标记文本 |
+| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 9,851 | 2026-12-14 | 基于科学文献问答，并给出支持答案的引用。 |
+| [grobidOrg/grobid](https://github.com/grobidOrg/grobid) | 5,292 | 2026-12-29 | 识别论文作者、章节和参考文献 |
 | [stanford-futuredata/ColBERT](https://github.com/stanford-futuredata/ColBERT) | 3,972 | 2025-10-14 | 使用词元级后期交互为文档排序 |
 | [juliye2025/evil-read-arxiv](https://github.com/juliye2025/evil-read-arxiv) | 1,850 | 2026-09-15 | Claude Code + Obsidian 论文阅读 |
 | [AkariAsai/OpenScholar](https://github.com/AkariAsai/OpenScholar) | 1,705 | 2025-08-13 | 文献检索与带出处的长文综合 |
 | [allenai/s2orc](https://github.com/allenai/s2orc) | 1,103 | 2024-04-26 | 利用论文语料和引文关联做语料研究 |
 | [ZimoLiao/scholaraio](https://github.com/ZimoLiao/scholaraio) | 594 | 2026-11-16 | AI驱动的学术研究终端 |
-| [allenai/s2orc-doc2json](https://github.com/allenai/s2orc-doc2json) | 479 | 2024-04-11 | 把论文全文转换为结构化 JSON |
+| [allenai/s2orc-doc2json](https://github.com/allenai/s2orc-doc2json) | 478 | 2024-04-11 | 把论文全文转换为结构化 JSON |
 | [allenai/scholarphi](https://github.com/allenai/scholarphi) | 429 | 2026-10-27 | 在阅读论文时就地查看符号释义 |
 | [ymx10086/ResearchClaw](https://github.com/ymx10086/ResearchClaw) | 312 | 2026-04-04 | 基于OpenClaw的个人研究助手 |
 | [allenai/s2-folks](https://github.com/allenai/s2-folks) · 已归档 | 279 | 2025-01-24 | 查阅 Semantic Scholar API 查询示例 |
+| [ZakeryZhu/Agent-for-Research](https://github.com/ZakeryZhu/Agent-for-Research) | 157 | 2026-12-29 | 检索 Zotero 文献库，阅读 PDF 并核查来源。 |
 | [allenai/SPECTER2](https://github.com/allenai/SPECTER2) | 148 | 2026-02-24 | 按论文级向量检索相似工作 |
-| [ZakeryZhu/Agent-for-Research](https://github.com/ZakeryZhu/Agent-for-Research) | 143 | 2026-12-29 | 检索 Zotero 文献库，阅读 PDF 并核查来源。 |
 | [allenai/aspire](https://github.com/allenai/aspire) | 55 | 2023-08-20 | 对论文局部内容做细粒度相似检索 |
 
 ### 多步调研 (15)
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,578 | 2026-12-29 | 跨平台研究聚合，覆盖Reddit/X/YouTube/HN |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 87,310 | 2026-12-29 | 通过沙盒工具和记忆管理长时间的检索与编程任务。 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 88,886 | 2026-12-30 | 跨平台研究聚合，覆盖Reddit/X/YouTube/HN |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 87,617 | 2026-12-30 | 通过沙盒工具和记忆管理长时间的检索与编程任务。 |
 | [stanford-oval/storm](https://github.com/stanford-oval/storm) | 32,106 | 2025-09-30 | 从多个视角调查主题，撰写带出处的文章。 |
-| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,389 | 2026-12-27 | 检索网页或本地材料，形成带引用的报告。 |
-| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,241 | 2026-02-27 | 研究通义深度搜索智能体的训练和推理 |
+| [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) | 31,400 | 2026-12-27 | 检索网页或本地材料，形成带引用的报告。 |
+| [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | 20,244 | 2026-02-27 | 研究通义深度搜索智能体的训练和推理 |
 | [dzhng/deep-research](https://github.com/dzhng/deep-research) | 20,022 | 2026-12-24 | 以可控深度和广度递归搜索主题 |
-| [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | 18,450 | 2026-06-14 | 用搜索和反思节点搭建多轮调研流程 |
-| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · 已归档 | 12,669 | 2026-08-10 | 开源深度研究Agent，支持多模型和MCP服务器 |
+| [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) | 18,451 | 2026-06-14 | 用搜索和反思节点搭建多轮调研流程 |
+| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) · 已归档 | 12,671 | 2026-08-10 | 开源深度研究Agent，支持多模型和MCP服务器 |
 | [langchain-ai/local-deep-researcher](https://github.com/langchain-ai/local-deep-researcher) · 已归档 | 9,445 | 2026-10-15 | 使用本地模型多轮检索并修订报告 |
 | [nickscamara/open-deep-research](https://github.com/nickscamara/open-deep-research) | 6,316 | 2025-05-07 | 结合网页抽取与推理生成调研结果 |
-| [OpenBMB/UltraRAG](https://github.com/OpenBMB/UltraRAG) | 5,777 | 2026-12-28 | 配置和比较多步检索增强流程 |
+| [OpenBMB/UltraRAG](https://github.com/OpenBMB/UltraRAG) | 5,779 | 2026-12-30 | 配置和比较多步检索增强流程 |
 | [jina-ai/node-DeepResearch](https://github.com/jina-ai/node-DeepResearch) | 5,268 | 2026-12-25 | 根据中间答案继续检索，直到用完预算或找到答案 |
 | [stanford-oval/WikiChat](https://github.com/stanford-oval/WikiChat) | 1,639 | 2026-01-31 | 通过检索维基语料核查对话事实 |
 | [TIGER-AI-Lab/OpenResearcher](https://github.com/TIGER-AI-Lab/OpenResearcher) | 1,306 | 2026-06-10 | 深度研究轨迹合成 |
@@ -191,110 +191,110 @@ ReAct 让行动结果进入后续推理，Reflexion 复用上轮反馈，AutoGen
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
 | [RUC-NLPIR/Arbor](https://github.com/RUC-NLPIR/Arbor) | 1,180 | 2026-11-03 | 用实验结果逐步修正假设树。 |
-| [CL-ML/open-collider](https://github.com/CL-ML/open-collider) | 355 | 2026-05-16 | 借用其他领域的机制探索新问题 |
+| [CL-ML/open-collider](https://github.com/CL-ML/open-collider) | 356 | 2026-05-16 | 借用其他领域的机制探索新问题 |
 | [HKUDS/DeepInnovator](https://github.com/HKUDS/DeepInnovator) | 294 | 2026-03-06 | 辅助探索文献线索并提出研究想法。 |
 | [allenai/autodiscovery-neurips](https://github.com/allenai/autodiscovery-neurips) | 217 | 2026-08-13 | 基于贝叶斯惊异度寻找值得解释的规律 |
 | [jataware/open-coscientist](https://github.com/jataware/open-coscientist) | 75 | 2026-02-25 | 受 Google AI co-scientist 启发的独立开源实现。 |
-| [artificial-scientist-lab/SciMuse](https://github.com/artificial-scientist-lab/SciMuse) | 43 | 2026-12-08 | 用知识图谱和语言模型提出候选选题 |
+| [artificial-scientist-lab/SciMuse](https://github.com/artificial-scientist-lab/SciMuse) | 43 | 2026-12-29 | 用知识图谱和语言模型提出候选选题 |
 | [Anikethh/IRIS-Interactive-Research-Ideation-System](https://github.com/Anikethh/IRIS-Interactive-Research-Ideation-System) | 42 | 2026-05-10 | 交互式提出、修改和比较研究假设 |
 
 ### 科研系统 (16)
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 103,205 | 2026-03-26 | 在单张 GPU 上修改 nanochat 训练代码，用实验结果筛选改进。 |
-| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | 15,985 | 2026-12-10 | 迭代提出研发任务并验证实现 |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,189 | 2026-12-09 | 提出假设、运行代码并整理研究结果。 |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 103,434 | 2026-03-26 | 在单张 GPU 上修改 nanochat 训练代码，用实验结果筛选改进。 |
+| [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent) | 16,004 | 2026-12-10 | 迭代提出研发任务并验证实现 |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | 15,190 | 2026-12-09 | 提出假设、运行代码并整理研究结果。 |
 | [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | 15,142 | 2026-08-19 | 从想法到论文的全自动研究 |
-| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 7,669 | 2026-12-09 | 通过树搜索探索不同的实验方案。 |
-| [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 5,981 | 2026-12-29 | 串联论文阅读、方案构思、实现和论文写作 |
-| [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | 5,981 | 2025-08-20 | 按研究阶段分配助手角色并允许人工反馈 |
+| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | 7,672 | 2026-12-09 | 通过树搜索探索不同的实验方案。 |
+| [HKUDS/AI-Researcher](https://github.com/HKUDS/AI-Researcher) | 5,982 | 2026-12-30 | 串联论文阅读、方案构思、实现和论文写作 |
+| [SamuelSchmidgall/AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) | 5,982 | 2025-08-20 | 按研究阶段分配助手角色并允许人工反馈 |
 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | 5,080 | 2026-12-29 | 用历史实验记录指导多个智能体开展后续研究。 |
-| [aipoch/open-science](https://github.com/aipoch/open-science) | 4,262 | 2026-12-29 | 在本地工作台组织文献与智能体工作流 |
-| [ResearAI/DeepScientist](https://github.com/ResearAI/DeepScientist) | 3,501 | 2026-06-28 | 保留实验记忆并在本地迭代下一轮方案 |
+| [aipoch/open-science](https://github.com/aipoch/open-science) | 4,330 | 2026-12-30 | 在本地工作台组织文献与智能体工作流 |
+| [ResearAI/DeepScientist](https://github.com/ResearAI/DeepScientist) | 3,502 | 2026-06-28 | 保留实验记忆并在本地迭代下一轮方案 |
 | [OpenNSWM-Lab/FAROS](https://github.com/OpenNSWM-Lab/FAROS) | 3,006 | 2026-10-21 | 按研究计划组织任务步骤与证据。 |
 | [InternScience/SageAgent](https://github.com/InternScience/SageAgent) | 1,487 | 2026-07-29 | 使用 InternAgent 规划并执行长周期科研任务。 |
 | [Muuuun/luxas](https://github.com/Muuuun/luxas) | 1,178 | 2026-11-08 | 从研究问题出发，组织材料并编译论文。 |
 | [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) | 924 | 2026-12-28 | 协调编程智能体运行实验、做消融并起草论文。 |
-| [wanshuiyin/SuperARIS](https://github.com/wanshuiyin/SuperARIS) | 286 | 2026-12-15 | 用 ARIS 技能协调多个智能体分工完成科研任务。 |
-| [SpectrAI-Initiative/InnoScale](https://github.com/SpectrAI-Initiative/InnoScale) | 10 | 2026-12-28 | 原名 InnoClaw，提供科研任务组织与协作工具。 |
+| [wanshuiyin/SuperARIS](https://github.com/wanshuiyin/SuperARIS) | 288 | 2026-12-15 | 用 ARIS 技能协调多个智能体分工完成科研任务。 |
+| [SpectrAI-Initiative/InnoScale](https://github.com/SpectrAI-Initiative/InnoScale) | 10 | 2026-12-29 | 原名 InnoClaw，提供科研任务组织与协作工具。 |
 
 ### 数据分析 (11)
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,149 | 2026-12-28 | 将自然语言分析任务交给本地代码解释器 |
-| [sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | 24,009 | 2025-10-28 | 用自然语言查询数据表与数据库 |
+| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69,158 | 2026-12-28 | 将自然语言分析任务交给本地代码解释器 |
+| [sinaptik-ai/pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | 24,008 | 2025-10-28 | 用自然语言查询数据表与数据库 |
 | [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | 17,856 | 2026-12-29 | 用自然语言和图形界面共同定义转换与图表 |
-| [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) | 15,479 | 2026-12-23 | 交互检查代码单元、变量和输出 |
-| [autogluon/autogluon](https://github.com/autogluon/autogluon) | 10,891 | 2026-12-28 | 为表格与时间序列构建自动建模基线 |
+| [jupyterlab/jupyterlab](https://github.com/jupyterlab/jupyterlab) | 15,480 | 2026-12-23 | 交互检查代码单元、变量和输出 |
+| [autogluon/autogluon](https://github.com/autogluon/autogluon) | 10,895 | 2026-12-30 | 为表格与时间序列构建自动建模基线 |
 | [EpistasisLab/tpot](https://github.com/EpistasisLab/tpot) | 10,059 | 2025-09-11 | 以遗传编程搜索机器学习流水线 |
-| [automl/auto-sklearn](https://github.com/automl/auto-sklearn) | 8,155 | 2026-12-15 | 自动选择预处理流程和分类或回归模型 |
-| [microsoft/TaskWeaver](https://github.com/microsoft/TaskWeaver) · 已归档 | 6,155 | 2026-03-23 | 用代码和插件执行多步数据分析 |
-| [ruc-datalab/DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) | 4,901 | 2026-11-02 | 自主探索表格数据并撰写分析报告 |
-| [jupyterlab/jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | 4,467 | 2026-12-29 | 在交互式笔记本环境里使用 AI 助手 |
-| [microsoft/FLAML](https://github.com/microsoft/FLAML) | 4,446 | 2026-12-29 | 在给定计算预算下搜索模型与参数 |
+| [automl/auto-sklearn](https://github.com/automl/auto-sklearn) | 8,154 | 2026-12-15 | 自动选择预处理流程和分类或回归模型 |
+| [microsoft/TaskWeaver](https://github.com/microsoft/TaskWeaver) · 已归档 | 6,167 | 2026-03-23 | 用代码和插件执行多步数据分析 |
+| [ruc-datalab/DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) | 4,902 | 2026-11-02 | 自主探索表格数据并撰写分析报告 |
+| [jupyterlab/jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | 4,469 | 2026-12-29 | 在交互式笔记本环境里使用 AI 助手 |
+| [microsoft/FLAML](https://github.com/microsoft/FLAML) | 4,446 | 2026-12-30 | 在给定计算预算下搜索模型与参数 |
 
 ### 实验优化 (17)
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,643 | 2026-12-29 | 让编码智能体执行和测试代码修改 |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,699 | 2026-12-29 | 让编码智能体执行和测试代码修改 |
 | [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 67,868 | 2026-11-02 | 对照带注释的论文实现检查实验代码 |
-| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21,052 | 2026-12-21 | 让智能体在代码仓库中解决具体问题 |
-| [optuna/optuna](https://github.com/optuna/optuna) | 15,319 | 2026-12-11 | 按试验结果选择参数并提前停止低潜力实验 |
-| [microsoft/nni](https://github.com/microsoft/nni) · 已归档 | 14,366 | 2024-07-03 | 组织自动调参与神经网络架构搜索 |
-| [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | 8,605 | 2026-12-04 | pi的自主实验循环扩展 |
-| [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | 8,149 | 2026-12-28 | 用评估器引导程序进化的开源实现 |
-| [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) | 7,014 | 2026-12-27 | Claude自动研究技能 - 自主目标迭代 |
-| [facebookresearch/nevergrad](https://github.com/facebookresearch/nevergrad) | 4,250 | 2026-12-24 | 为缺少梯度的目标搜索参数 |
+| [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent) | 21,051 | 2026-12-21 | 让智能体在代码仓库中解决具体问题 |
+| [optuna/optuna](https://github.com/optuna/optuna) | 15,316 | 2026-12-11 | 按试验结果选择参数并提前停止低潜力实验 |
+| [microsoft/nni](https://github.com/microsoft/nni) · 已归档 | 14,365 | 2024-07-03 | 组织自动调参与神经网络架构搜索 |
+| [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | 8,609 | 2026-12-04 | pi的自主实验循环扩展 |
+| [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | 8,158 | 2026-12-29 | 用评估器引导程序进化的开源实现 |
+| [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) | 7,021 | 2026-12-29 | Claude自动研究技能 - 自主目标迭代 |
+| [facebookresearch/nevergrad](https://github.com/facebookresearch/nevergrad) | 4,251 | 2026-12-24 | 为缺少梯度的目标搜索参数 |
 | [hyperspaceai/agi](https://github.com/hyperspaceai/agi) | 2,105 | 2026-10-17 | 分布式AGI系统，自主AI Agent协作 |
 | [trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) | 1,928 | 2026-07-02 | Karpathy autoresearch的Apple Silicon移植版 |
-| [WecoAI/aideml](https://github.com/WecoAI/aideml) | 1,672 | 2026-11-21 | 搜索代码修改树并以验证集分数选择分支 |
-| [RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel) · 已归档 | 1,651 | 2026-12-22 | GPU内核优化的自动研究 |
-| [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) | 1,641 | 2026-12-28 | 保留程序档案并迭代进化候选解 |
-| [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) | 1,168 | 2024-02-05 | 根据评分筛选语言模型生成的程序 |
-| [simple-agent-lab/RSIHub](https://github.com/simple-agent-lab/RSIHub) | 424 | 2026-12-25 | 固定评估器与可修改范围研究自改进 |
-| [google-deepmind/alphaevolve_results](https://github.com/google-deepmind/alphaevolve_results) | 312 | 2026-01-05 | 查阅发布的算法发现结果和示例 |
+| [WecoAI/aideml](https://github.com/WecoAI/aideml) | 1,673 | 2026-11-21 | 搜索代码修改树并以验证集分数选择分支 |
+| [RightNow-AI/autokernel](https://github.com/RightNow-AI/autokernel) · 已归档 | 1,650 | 2026-12-22 | GPU内核优化的自动研究 |
+| [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) | 1,644 | 2026-12-28 | 保留程序档案并迭代进化候选解 |
+| [google-deepmind/funsearch](https://github.com/google-deepmind/funsearch) | 1,169 | 2024-02-05 | 根据评分筛选语言模型生成的程序 |
+| [simple-agent-lab/RSIHub](https://github.com/simple-agent-lab/RSIHub) | 426 | 2026-12-25 | 固定评估器与可修改范围研究自改进 |
+| [google-deepmind/alphaevolve_results](https://github.com/google-deepmind/alphaevolve_results) | 311 | 2026-01-05 | 查阅发布的算法发现结果和示例 |
 
 ### 研究复现 (21)
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 39,177 | 2026-12-29 | 追踪多步模型调用和提示版本 |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | 30,824 | 2026-12-29 | 记录参数、产物、指标和执行轨迹 |
-| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | 24,401 | 2026-12-29 | 调度、重试并监控重复运行的实验任务 |
-| [treeverse/dvc](https://github.com/treeverse/dvc) | 16,069 | 2026-12-25 | 版本化数据并复跑依赖数据的流水线 |
-| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 12,862 | 2026-12-29 | 检查检索、工具调用与响应轨迹 |
-| [wandb/wandb](https://github.com/wandb/wandb) | 11,409 | 2026-12-28 | 比较模型训练日志和实验产物 |
-| [kedro-org/kedro](https://github.com/kedro-org/kedro) | 11,095 | 2026-12-18 | 将数据集目录与分析步骤分开管理 |
-| [hydra-ecosystem/hydra](https://github.com/hydra-ecosystem/hydra) | 10,812 | 2026-12-29 | 组合配置并保存多组试验的参数 |
-| [Netflix/metaflow](https://github.com/Netflix/metaflow) | 10,433 | 2026-12-25 | 管理数据科学流程及步骤产物 |
-| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | 7,608 | 2026-12-29 | 用开放遥测标准记录模型调用 |
-| [clearml/clearml](https://github.com/clearml/clearml) | 6,998 | 2026-12-22 | 追踪实验、模型和远程任务 |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 39,214 | 2026-12-30 | 追踪多步模型调用和提示版本 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | 30,899 | 2026-12-30 | 记录参数、产物、指标和执行轨迹 |
+| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | 24,406 | 2026-12-30 | 调度、重试并监控重复运行的实验任务 |
+| [treeverse/dvc](https://github.com/treeverse/dvc) | 16,071 | 2026-12-25 | 版本化数据并复跑依赖数据的流水线 |
+| [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | 12,881 | 2026-12-30 | 检查检索、工具调用与响应轨迹 |
+| [wandb/wandb](https://github.com/wandb/wandb) | 11,400 | 2026-12-29 | 比较模型训练日志和实验产物 |
+| [kedro-org/kedro](https://github.com/kedro-org/kedro) | 11,098 | 2026-12-18 | 将数据集目录与分析步骤分开管理 |
+| [hydra-ecosystem/hydra](https://github.com/hydra-ecosystem/hydra) | 10,813 | 2026-12-30 | 组合配置并保存多组试验的参数 |
+| [Netflix/metaflow](https://github.com/Netflix/metaflow) | 10,437 | 2026-12-30 | 管理数据科学流程及步骤产物 |
+| [traceloop/openllmetry](https://github.com/traceloop/openllmetry) | 7,605 | 2026-12-30 | 用开放遥测标准记录模型调用 |
+| [clearml/clearml](https://github.com/clearml/clearml) | 6,999 | 2026-12-22 | 追踪实验、模型和远程任务 |
 | [nteract/papermill](https://github.com/nteract/papermill) | 6,508 | 2026-10-05 | 用参数批量执行笔记本并保存输出 |
 | [aimhubio/aim](https://github.com/aimhubio/aim) | 6,314 | 2026-11-07 | 对比不同训练任务的指标与超参数 |
-| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5,722 | 2026-12-29 | 为社会科学实证研究提供可复现的分析流程。 |
+| [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | 5,728 | 2026-12-29 | 为社会科学实证研究提供可复现的分析流程。 |
 | [sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST) | 3,649 | 2026-09-23 | 并行比较实验，追踪方案的历次改进及其证据。 |
-| [snakemake/snakemake](https://github.com/snakemake/snakemake) | 2,929 | 2026-12-29 | 用文件依赖关系声明可重跑工作流 |
+| [snakemake/snakemake](https://github.com/snakemake/snakemake) | 2,931 | 2026-12-29 | 用文件依赖关系声明可重跑工作流 |
 | [wandb/weave](https://github.com/wandb/weave) | 1,161 | 2026-12-29 | 记录模型交互并比较评估结果 |
-| [allenai/tango](https://github.com/allenai/tango) | 572 | 2024-05-30 | 缓存实验步骤并复用中间产物 |
+| [allenai/tango](https://github.com/allenai/tango) | 571 | 2024-05-30 | 缓存实验步骤并复用中间产物 |
 | [chutingyean/Agent-Cockpit](https://github.com/chutingyean/Agent-Cockpit) | 528 | 2026-11-06 | 用证据白板追溯科研论断的来源。 |
-| [fcakyon/labrat](https://github.com/fcakyon/labrat) | 515 | 2026-12-28 | 用复现和结果比较技能核对实验 |
-| [OpenSAE/EverResearch](https://github.com/OpenSAE/EverResearch) | 399 | 2026-11-30 | 组织、检查和复现研究项目 |
+| [fcakyon/labrat](https://github.com/fcakyon/labrat) | 515 | 2026-12-29 | 用复现和结果比较技能核对实验 |
+| [OpenSAE/EverResearch](https://github.com/OpenSAE/EverResearch) | 407 | 2026-11-30 | 组织、检查和复现研究项目 |
 
 ### 写作配图 (10)
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 62,090 | 2026-12-28 | 在 Claude Code 中组织论文起草、审阅与修改。 |
-| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,439 | 2026-12-29 | 在多种文档格式间转换正文和引用 |
-| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 16,240 | 2026-12-28 | 在 Codex 中完成研究和写作任务，保留人工审阅环节。 |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 62,190 | 2026-12-30 | 在 Claude Code 中组织论文起草、审阅与修改。 |
+| [jgm/pandoc](https://github.com/jgm/pandoc) | 47,448 | 2026-12-30 | 在多种文档格式间转换正文和引用 |
+| [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 16,275 | 2026-12-29 | 在 Codex 中完成研究和写作任务，保留人工审阅环节。 |
 | [James-Yu/LaTeX-Workshop](https://github.com/James-Yu/LaTeX-Workshop) | 12,460 | 2026-12-29 | 编辑、编译和预览 LaTeX 文档 |
-| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 8,469 | 2026-12-21 | 协调多个智能体，将研究材料整理成论文初稿。 |
-| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 8,190 | 2026-12-24 | AI科学家学术图表自动化 |
-| [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli) | 6,315 | 2026-12-28 | 将代码、分析结果和正文一起发布 |
-| [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,077 | 2026-04-20 | 按论文图形范式生成科研绘图代码 |
+| [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | 8,506 | 2026-12-21 | 协调多个智能体，将研究材料整理成论文初稿。 |
+| [dwzhu-pku/PaperBanana](https://github.com/dwzhu-pku/PaperBanana) | 8,198 | 2026-12-24 | AI科学家学术图表自动化 |
+| [quarto-dev/quarto-cli](https://github.com/quarto-dev/quarto-cli) | 6,318 | 2026-12-28 | 将代码、分析结果和正文一起发布 |
+| [Trae1ounG/paper-plot-skills](https://github.com/Trae1ounG/paper-plot-skills) | 1,082 | 2026-04-20 | 按论文图形范式生成科研绘图代码 |
 | [AutoSurveys/AutoSurvey](https://github.com/AutoSurveys/AutoSurvey) | 483 | 2025-02-07 | 按大纲组织检索证据并生成综述章节 |
 | [TIGER-AI-Lab/ScholarCopilot](https://github.com/TIGER-AI-Lab/ScholarCopilot) | 253 | 2026-12-09 | 在学术写作过程中推荐引文并续写 |
 
@@ -308,7 +308,7 @@ ReAct 让行动结果进入后续推理，Reflexion 复用上轮反馈，AutoGen
 | [allenai/PeerRead](https://github.com/allenai/PeerRead) | 434 | 2025-12-09 | 研究论文与评审意见配对语料 |
 | [prometheus-eval/prometheus](https://github.com/prometheus-eval/prometheus) | 327 | 2023-11-11 | 用明确评分细则生成文本反馈 |
 | [allenai/scifact](https://github.com/allenai/scifact) | 289 | 2023-10-15 | 定位支持或反驳科学主张的摘要证据 |
-| [openreview/openreview-py](https://github.com/openreview/openreview-py) | 280 | 2026-12-28 | 通过 API 分析公开投稿与评审记录 |
+| [openreview/openreview-py](https://github.com/openreview/openreview-py) | 280 | 2026-12-29 | 通过 API 分析公开投稿与评审记录 |
 | [allenai/scicite](https://github.com/allenai/scicite) | 134 | 2019-12-01 | 识别引文在上下文中的用途 |
 | [allenai/aries](https://github.com/allenai/aries) | 58 | 2023-07-05 | 将评审建议与作者实际修改段落配对 |
 
@@ -316,29 +316,29 @@ ReAct 让行动结果进入后续推理，Reflexion 复用上轮反馈，AutoGen
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [openai/evals](https://github.com/openai/evals) | 20,028 | 2026-12-22 | 构建并运行模型评测集 |
-| [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 16,720 | 2026-11-14 | 评估检索上下文和答案忠实度 |
-| [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | 14,776 | 2026-12-21 | 统一运行和报告语言模型基准 |
-| [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7,731 | 2026-12-28 | 批量运行并比较通用模型基线 |
-| [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench) | 6,379 | 2026-09-18 | 用仓库测试评估真实问题的修复补丁 |
-| [THUDM/AgentBench](https://github.com/THUDM/AgentBench) | 3,869 | 2026-02-08 | 在多种交互环境中评估通用智能体 |
-| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 3,704 | 2026-12-29 | 组织任务、求解器和评分器开展评测 |
-| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | 3,562 | 2026-12-28 | 多任务比较文本嵌入模型 |
+| [openai/evals](https://github.com/openai/evals) | 20,035 | 2026-12-22 | 构建并运行模型评测集 |
+| [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) | 16,729 | 2026-11-14 | 评估检索上下文和答案忠实度 |
+| [EleutherAI/lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | 14,783 | 2026-12-21 | 统一运行和报告语言模型基准 |
+| [open-compass/opencompass](https://github.com/open-compass/opencompass) | 7,733 | 2026-12-29 | 批量运行并比较通用模型基线 |
+| [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench) | 6,380 | 2026-09-18 | 用仓库测试评估真实问题的修复补丁 |
+| [THUDM/AgentBench](https://github.com/THUDM/AgentBench) | 3,871 | 2026-02-08 | 在多种交互环境中评估通用智能体 |
+| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | 3,715 | 2026-12-30 | 组织任务、求解器和评分器开展评测 |
+| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | 3,565 | 2026-12-30 | 多任务比较文本嵌入模型 |
 | [openai/human-eval](https://github.com/openai/human-eval) | 3,450 | 2026-10-16 | 用单元测试判断生成函数的正确性 |
-| [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) | 3,346 | 2026-12-27 | 评估跨桌面应用的开放任务 |
-| [stanford-crfm/helm](https://github.com/stanford-crfm/helm) | 3,002 | 2026-09-01 | 多场景多指标比较基础模型 |
-| [huggingface/lighteval](https://github.com/huggingface/lighteval) | 2,623 | 2026-11-18 | 对比模型在统一任务配置下的评测结果 |
+| [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld) | 3,347 | 2026-12-27 | 评估跨桌面应用的开放任务 |
+| [stanford-crfm/helm](https://github.com/stanford-crfm/helm) | 3,004 | 2026-09-01 | 多场景多指标比较基础模型 |
+| [huggingface/lighteval](https://github.com/huggingface/lighteval) | 2,624 | 2026-11-18 | 对比模型在统一任务配置下的评测结果 |
 | [beir-cellar/beir](https://github.com/beir-cellar/beir) | 2,351 | 2025-10-16 | 比较跨数据集的信息检索泛化能力 |
 | [openai/mle-bench](https://github.com/openai/mle-bench) | 1,832 | 2026-12-22 | 在竞赛数据集上测试机器学习工程 |
 | [web-arena-x/webarena](https://github.com/web-arena-x/webarena) | 1,658 | 2025-11-26 | 在可复现网站中测试多步浏览任务 |
-| [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench) | 1,544 | 2026-03-18 | 评估多轮交互中工具调用的一致性 |
+| [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench) | 1,545 | 2026-03-18 | 评估多轮交互中工具调用的一致性 |
 | [ServiceNow/BrowserGym](https://github.com/ServiceNow/BrowserGym) | 1,470 | 2026-12-18 | 为网页智能体提供统一测试环境 |
 | [openai/frontier-evals](https://github.com/openai/frontier-evals) | 1,360 | 2026-10-12 | 包含 PaperBench 的前沿能力评测集合 |
 | [bigcode-project/bigcode-evaluation-harness](https://github.com/bigcode-project/bigcode-evaluation-harness) | 1,064 | 2025-07-22 | 对多种编程基准统一执行模型评测 |
 | [Ayanami0730/deep_research_bench](https://github.com/Ayanami0730/deep_research_bench) | 865 | 2026-09-29 | 评估长篇调研报告及其引证 |
 | [facebookresearch/MLGym](https://github.com/facebookresearch/MLGym) · 已归档 | 625 | 2025-08-10 | AI研究Agent新框架和基准 |
 | [snap-stanford/MLAgentBench](https://github.com/snap-stanford/MLAgentBench) | 363 | 2024-06-19 | 检查智能体能否完成机器学习实验 |
-| [OSU-NLP-Group/ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | 196 | 2026-11-16 | 从研究任务描述生成数据分析程序 |
+| [OSU-NLP-Group/ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | 197 | 2026-11-16 | 从研究任务描述生成数据分析程序 |
 | [METR/RE-Bench](https://github.com/METR/RE-Bench) · 已归档 | 171 | 2026-10-20 | 在多档时间预算下比较研发任务表现 |
 | [facebookresearch/Mini-Frontier-Lab](https://github.com/facebookresearch/Mini-Frontier-Lab) | 160 | 2026-12-06 | 评测智能体完成从预训练到模型服务各环节任务的能力。 |
 | [facebookresearch/airs-bench](https://github.com/facebookresearch/airs-bench) | 129 | 2026-10-10 | Meta的AI研究科学基准测试 |
@@ -351,55 +351,55 @@ ReAct 让行动结果进入后续推理，Reflexion 复用上轮反馈，AutoGen
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) | 4,940 | 2026-12-29 | 为形式化证明提供数学定义与引理 |
+| [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) | 4,947 | 2026-12-30 | 为形式化证明提供数学定义与引理 |
 | [google-deepmind/alphageometry](https://github.com/google-deepmind/alphageometry) | 4,922 | 2026-01-13 | 结合神经模型与符号推理求解几何题 |
-| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4,539 | 2026-12-27 | 构建与验证物理仿真代理模型 |
+| [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4,554 | 2026-12-27 | 构建与验证物理仿真代理模型 |
 | [google-deepmind/alphatensor](https://github.com/google-deepmind/alphatensor) | 2,875 | 2024-04-22 | 研究自动发现的矩阵乘法算法 |
 | [openai/prm800k](https://github.com/openai/prm800k) · 已归档 | 2,151 | 2023-06-01 | 分析数学推理的逐步反馈标签 |
-| [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1,585 | 2026-12-29 | 在形式化猜想集合上测试证明工具 |
+| [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures) | 1,590 | 2026-12-30 | 在形式化猜想集合上测试证明工具 |
 | [deepseek-ai/DeepSeek-Prover-V2](https://github.com/deepseek-ai/DeepSeek-Prover-V2) | 1,345 | 2025-07-18 | 探索形式化证明中的子目标分解 |
 | [microsoft/aurora](https://github.com/microsoft/aurora) | 1,060 | 2026-12-21 | 用地球系统预报模型构造预测基线 |
 | [lean-dojo/LeanDojo](https://github.com/lean-dojo/LeanDojo) | 867 | 2026-12-20 | 从 Lean 提取训练数据并交互验证证明 |
 | [google-deepmind/alphadev](https://github.com/google-deepmind/alphadev) · 已归档 | 740 | 2023-06-20 | 检查自动发现的排序算法实现 |
 | [microsoft/mattersim](https://github.com/microsoft/mattersim) | 620 | 2026-12-22 | 评估材料原子尺度模拟模型 |
-| [deepseek-ai/DeepSeek-Prover-V1.5](https://github.com/deepseek-ai/DeepSeek-Prover-V1.5) | 599 | 2024-08-16 | 研究结合证明助手反馈的搜索 |
+| [deepseek-ai/DeepSeek-Prover-V1.5](https://github.com/deepseek-ai/DeepSeek-Prover-V1.5) | 600 | 2024-08-16 | 研究结合证明助手反馈的搜索 |
 | [Goedel-LM/Goedel-Prover](https://github.com/Goedel-LM/Goedel-Prover) | 247 | 2025-04-04 | 研究形式化语句与证明生成 |
-| [lisresearchgroup/math-rsi](https://github.com/lisresearchgroup/math-rsi) | 87 | 2026-12-25 | 记录数学探索过程，迭代验证证明。 |
+| [lisresearchgroup/math-rsi](https://github.com/lisresearchgroup/math-rsi) | 87 | 2026-12-30 | 记录数学探索过程，迭代验证证明。 |
 
 ### 工具框架 (30)
 
 | 仓库 | 星标 | 最近推送 | 用途 |
 | --- | ---: | --- | --- |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,087 | 2026-12-29 | 从多次任务中提炼可复用技能的个人智能体。 |
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 93,279 | 2026-12-26 | 查阅标准化工具接入的服务器示例 |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,370 | 2026-12-28 | 用角色与任务定义协作团队 |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,094 | 2026-12-28 | 科学分析与计算任务的可复用技能集合。 |
-| [microsoft/autogen](https://github.com/microsoft/autogen) · 已归档 | 62,049 | 2026-11-12 | 通过对话组织多个智能体 |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,425 | 2026-12-22 | 把文档数据接入模型查询流程 |
-| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 51,063 | 2026-12-29 | 轻量个人助手，可连接聊天平台与外部工具。 |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 46,956 | 2026-12-29 | 用有状态图编排可中断的任务 |
-| [ray-project/ray](https://github.com/ray-project/ray) | 44,669 | 2026-12-29 | 在集群上并发调度实验与训练任务 |
-| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,725 | 2026-12-28 | 根据开发集上的指标优化语言模型程序 |
-| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,937 | 2026-12-29 | Rust实现的高速自主AI助手 |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,659 | 2026-12-29 | 定义工具、交接流程与运行轨迹 |
-| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,605 | 2026-03-24 | OpenClaw用例社区合集 |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 31,031 | 2026-12-24 | 用代码表达工具调用和执行过程 |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27,347 | 2026-12-28 | 搭建可组合的文档检索和生成链路 |
-| [google/adk-python](https://github.com/google/adk-python) | 22,877 | 2026-12-29 | 搭建和评估多智能体应用 |
-| [openai/swarm](https://github.com/openai/swarm) | 22,403 | 2026-04-15 | 学习轻量的智能体交接与协作示例 |
-| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,449 | 2026-12-29 | 用 ARIS 技能探索选题、开展实验并交叉审阅。 |
-| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19,376 | 2026-12-18 | 从智能体任务轨迹中学习 |
-| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) · 已归档 | 18,292 | 2026-12-22 | 开源Agent操作系统 |
-| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,174 | 2026-12-21 | 模拟分工协作的角色对话 |
-| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17,358 | 2026-03-04 | 组合模型、工具调用和检索增强组件 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,795 | 2026-12-30 | 从多次任务中提炼可复用技能的个人智能体。 |
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | 93,298 | 2026-12-26 | 查阅标准化工具接入的服务器示例 |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,398 | 2026-12-30 | 用角色与任务定义协作团队 |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,204 | 2026-12-28 | 科学分析与计算任务的可复用技能集合。 |
+| [microsoft/autogen](https://github.com/microsoft/autogen) · 已归档 | 62,037 | 2026-11-12 | 通过对话组织多个智能体 |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,413 | 2026-12-30 | 把文档数据接入模型查询流程 |
+| [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 51,085 | 2026-12-30 | 轻量个人助手，可连接聊天平台与外部工具。 |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 47,006 | 2026-12-30 | 用有状态图编排可中断的任务 |
+| [ray-project/ray](https://github.com/ray-project/ray) | 44,660 | 2026-12-30 | 在集群上并发调度实验与训练任务 |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39,742 | 2026-12-28 | 根据开发集上的指标优化语言模型程序 |
+| [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 33,946 | 2026-12-30 | Rust实现的高速自主AI助手 |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | 31,677 | 2026-12-30 | 定义工具、交接流程与运行轨迹 |
+| [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | 31,606 | 2026-03-24 | OpenClaw用例社区合集 |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | 31,048 | 2026-12-29 | 用代码表达工具调用和执行过程 |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27,348 | 2026-12-29 | 搭建可组合的文档检索和生成链路 |
+| [google/adk-python](https://github.com/google/adk-python) | 22,886 | 2026-12-30 | 搭建和评估多智能体应用 |
+| [openai/swarm](https://github.com/openai/swarm) | 22,409 | 2026-04-15 | 学习轻量的智能体交接与协作示例 |
+| [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 21,498 | 2026-12-30 | 用 ARIS 技能探索选题、开展实验并交叉审阅。 |
+| [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | 19,384 | 2026-12-18 | 从智能体任务轨迹中学习 |
+| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) · 已归档 | 18,290 | 2026-12-22 | 开源Agent操作系统 |
+| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,177 | 2026-12-21 | 模拟分工协作的角色对话 |
+| [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | 17,360 | 2026-03-04 | 组合模型、工具调用和检索增强组件 |
 | [cft0808/edict](https://github.com/cft0808/edict) | 17,175 | 2026-09-28 | 多Agent编排框架 |
-| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,516 | 2026-10-11 | 覆盖机器学习实验与工程任务的技能库。 |
-| [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12,722 | 2026-11-09 | 用 Rust 构建的智能体运行环境，提供工具隔离和凭据管理。 |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 15,538 | 2026-10-11 | 覆盖机器学习实验与工程任务的技能库。 |
+| [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12,723 | 2026-11-09 | 用 Rust 构建的智能体运行环境，提供工具隔离和凭据管理。 |
 | [OpenBMB/AgentVerse](https://github.com/OpenBMB/AgentVerse) | 5,185 | 2024-09-09 | 组建多智能体团队与模拟环境 |
-| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | 1,978 | 2026-12-29 | 让智能体检索和调用科学计算与查询工具。 |
+| [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | 1,985 | 2026-12-29 | 让智能体检索和调用科学计算与查询工具。 |
 | [OpenBMB/AgentCPM](https://github.com/OpenBMB/AgentCPM) | 839 | 2026-10-22 | 研究智能体模型训练与部署流程 |
-| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | 542 | 2026-12-29 | 组合智能体与长流程工作流 |
-| [K-Dense-AI/science-superpowers](https://github.com/K-Dense-AI/science-superpowers) | 394 | 2026-09-13 | 用可组合的方法技能组织计算研究流程。 |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | 553 | 2026-12-30 | 组合智能体与长流程工作流 |
+| [K-Dense-AI/science-superpowers](https://github.com/K-Dense-AI/science-superpowers) | 395 | 2026-09-13 | 用可组合的方法技能组织计算研究流程。 |
 
 ## 精选论文
 
