@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "4.0.0",
-    "lastUpdated": "2026-12-31T09:28:09+00:00",
+    "lastUpdated": "2027-01-01T09:48:08+00:00",
     "slogan": {
       "en": "Looking Forward to the True Realization of AI Research Automation",
       "zh": "期待 AI 科研自动化的真正实现"
@@ -340,7 +340,7 @@
       "name": "hermes-agent",
       "owner": "NousResearch",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278440,
+      "stars": 278647,
       "category": "infrastructure",
       "description": {
         "en": "A personal agent that learns reusable skills across sessions.",
@@ -352,7 +352,7 @@
         "Learning"
       ],
       "domain": "infrastructure",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2025-07-22",
       "archived": false,
       "kind": "system"
@@ -363,7 +363,7 @@
       "name": "autoresearch",
       "owner": "karpathy",
       "url": "https://github.com/karpathy/autoresearch",
-      "stars": 103612,
+      "stars": 103729,
       "category": "full-stack-research",
       "description": {
         "en": "Run and evaluate changes to nanochat training on a single GPU.",
@@ -385,7 +385,7 @@
       "name": "OpenHands",
       "owner": "OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 96753,
+      "stars": 96806,
       "category": "experiments",
       "description": {
         "zh": "让编码智能体执行和测试代码修改",
@@ -397,7 +397,7 @@
         "claude-ai"
       ],
       "domain": "computer-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2024-03-13",
       "archived": false,
       "kind": "system"
@@ -408,7 +408,7 @@
       "name": "servers",
       "owner": "modelcontextprotocol",
       "url": "https://github.com/modelcontextprotocol/servers",
-      "stars": 93336,
+      "stars": 93350,
       "category": "infrastructure",
       "description": {
         "zh": "查阅标准化工具接入的服务器示例",
@@ -429,7 +429,7 @@
       "name": "MinerU",
       "owner": "opendatalab",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 90122,
+      "stars": 90830,
       "category": "literature-research",
       "description": {
         "zh": "从文档中分离文本、表格和公式",
@@ -441,7 +441,7 @@
         "docx"
       ],
       "domain": "literature-review",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2024-02-29",
       "archived": false,
       "kind": "tool"
@@ -452,7 +452,7 @@
       "name": "last30days-skill",
       "owner": "mvanhorn",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 89094,
+      "stars": 89240,
       "category": "deep-research",
       "description": {
         "en": "Cross-platform research aggregation across Reddit, X, YouTube, HN",
@@ -463,7 +463,7 @@
         "RAG"
       ],
       "domain": "literature-review",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2026-01-23",
       "archived": false,
       "kind": "tool"
@@ -474,7 +474,7 @@
       "name": "deer-flow",
       "owner": "bytedance",
       "url": "https://github.com/bytedance/deer-flow",
-      "stars": 87970,
+      "stars": 88464,
       "category": "deep-research",
       "description": {
         "en": "Run long research and coding tasks with sandboxed tools and memory.",
@@ -486,7 +486,7 @@
         "Sandbox"
       ],
       "domain": "general-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2025-05-07",
       "archived": false,
       "kind": "system"
@@ -497,7 +497,7 @@
       "name": "docling",
       "owner": "docling-project",
       "url": "https://github.com/docling-project/docling",
-      "stars": 72621,
+      "stars": 72681,
       "category": "literature-research",
       "description": {
         "zh": "将不同版式的文档解析为统一结构",
@@ -509,7 +509,7 @@
         "document-parser"
       ],
       "domain": "literature-review",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2024-07-09",
       "archived": false,
       "kind": "tool"
@@ -520,7 +520,7 @@
       "name": "openinterpreter",
       "owner": "openinterpreter",
       "url": "https://github.com/openinterpreter/openinterpreter",
-      "stars": 69167,
+      "stars": 69177,
       "category": "analysis",
       "description": {
         "zh": "将自然语言分析任务交给本地代码解释器",
@@ -566,7 +566,7 @@
       "name": "crewAI",
       "owner": "crewAIInc",
       "url": "https://github.com/crewAIInc/crewAI",
-      "stars": 62433,
+      "stars": 62455,
       "category": "infrastructure",
       "description": {
         "zh": "用角色与任务定义协作团队",
@@ -589,7 +589,7 @@
       "name": "scientific-agent-skills",
       "owner": "K-Dense-AI",
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "stars": 62279,
+      "stars": 62332,
       "category": "infrastructure",
       "description": {
         "en": "A collection of reusable skills for scientific analysis and computing.",
@@ -611,7 +611,7 @@
       "name": "academic-research-skills",
       "owner": "Imbad0202",
       "url": "https://github.com/Imbad0202/academic-research-skills",
-      "stars": 62264,
+      "stars": 62320,
       "category": "writing",
       "description": {
         "en": "Take a manuscript through drafting, review and revision in Claude Code.",
@@ -622,7 +622,7 @@
         "Review"
       ],
       "domain": "literature-review",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2026-02-26",
       "archived": false,
       "kind": "tool"
@@ -633,7 +633,7 @@
       "name": "autogen",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/autogen",
-      "stars": 62032,
+      "stars": 62031,
       "category": "infrastructure",
       "description": {
         "zh": "通过对话组织多个智能体",
@@ -656,7 +656,7 @@
       "name": "llama_index",
       "owner": "run-llama",
       "url": "https://github.com/run-llama/llama_index",
-      "stars": 53420,
+      "stars": 53425,
       "category": "infrastructure",
       "description": {
         "zh": "把文档数据接入模型查询流程",
@@ -679,7 +679,7 @@
       "name": "nanobot",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/nanobot",
-      "stars": 51129,
+      "stars": 51166,
       "category": "infrastructure",
       "description": {
         "en": "Lightweight personal agent with chat and tool integrations.",
@@ -690,7 +690,7 @@
         "OpenClaw"
       ],
       "domain": "infrastructure",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2026-02-01",
       "archived": false,
       "kind": "system"
@@ -701,7 +701,7 @@
       "name": "pandoc",
       "owner": "jgm",
       "url": "https://github.com/jgm/pandoc",
-      "stars": 47456,
+      "stars": 47467,
       "category": "writing",
       "description": {
         "zh": "在多种文档格式间转换正文和引用",
@@ -713,7 +713,7 @@
         "document"
       ],
       "domain": "tools",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2010-03-20",
       "archived": false,
       "kind": "tool"
@@ -724,7 +724,7 @@
       "name": "langgraph",
       "owner": "langchain-ai",
       "url": "https://github.com/langchain-ai/langgraph",
-      "stars": 47058,
+      "stars": 47078,
       "category": "infrastructure",
       "description": {
         "zh": "用有状态图编排可中断的任务",
@@ -736,7 +736,7 @@
         "ai-agents"
       ],
       "domain": "infrastructure",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2023-08-09",
       "archived": false,
       "kind": "tool"
@@ -747,7 +747,7 @@
       "name": "ray",
       "owner": "ray-project",
       "url": "https://github.com/ray-project/ray",
-      "stars": 44663,
+      "stars": 44670,
       "category": "infrastructure",
       "description": {
         "zh": "在集群上并发调度实验与训练任务",
@@ -770,7 +770,7 @@
       "name": "LightRAG",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/LightRAG",
-      "stars": 41399,
+      "stars": 41412,
       "category": "literature-research",
       "description": {
         "zh": "联合使用图结构与向量进行检索",
@@ -782,7 +782,7 @@
         "gpt"
       ],
       "domain": "literature-review",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "created": "2024-10-02",
       "archived": false,
       "kind": "tool"
@@ -793,7 +793,7 @@
       "name": "langextract",
       "owner": "google",
       "url": "https://github.com/google/langextract",
-      "stars": 40158,
+      "stars": 40170,
       "category": "literature-research",
       "description": {
         "zh": "将抽取结果定位回源文本片段",
@@ -816,7 +816,7 @@
       "name": "dspy",
       "owner": "stanfordnlp",
       "url": "https://github.com/stanfordnlp/dspy",
-      "stars": 39867,
+      "stars": 39900,
       "category": "infrastructure",
       "description": {
         "zh": "根据开发集上的指标优化语言模型程序",
@@ -837,7 +837,7 @@
       "name": "langfuse",
       "owner": "langfuse",
       "url": "https://github.com/langfuse/langfuse",
-      "stars": 39253,
+      "stars": 39274,
       "category": "reproduction",
       "description": {
         "zh": "追踪多步模型调用和提示版本",
@@ -849,7 +849,7 @@
         "evaluation"
       ],
       "domain": "tools",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2023-05-18",
       "archived": false,
       "kind": "tool"
@@ -860,7 +860,7 @@
       "name": "graphrag",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/graphrag",
-      "stars": 37583,
+      "stars": 37590,
       "category": "literature-research",
       "description": {
         "zh": "围绕实体关系和社区摘要查询语料",
@@ -883,7 +883,7 @@
       "name": "zeroclaw",
       "owner": "zeroclaw-labs",
       "url": "https://github.com/zeroclaw-labs/zeroclaw",
-      "stars": 33958,
+      "stars": 33973,
       "category": "infrastructure",
       "description": {
         "en": "Fast autonomous AI assistant in Rust",
@@ -894,7 +894,7 @@
         "Autonomous"
       ],
       "domain": "infrastructure",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2026-02-13",
       "archived": false,
       "kind": "system"
@@ -905,7 +905,7 @@
       "name": "storm",
       "owner": "stanford-oval",
       "url": "https://github.com/stanford-oval/storm",
-      "stars": 32110,
+      "stars": 32114,
       "category": "deep-research",
       "description": {
         "en": "Research a topic from multiple perspectives and draft a sourced article.",
@@ -927,7 +927,7 @@
       "name": "openai-agents-python",
       "owner": "openai",
       "url": "https://github.com/openai/openai-agents-python",
-      "stars": 31707,
+      "stars": 31729,
       "category": "infrastructure",
       "description": {
         "zh": "定义工具、交接流程与运行轨迹",
@@ -939,7 +939,7 @@
         "framework"
       ],
       "domain": "infrastructure",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2025-03-11",
       "archived": false,
       "kind": "tool"
@@ -950,7 +950,7 @@
       "name": "awesome-openclaw-usecases",
       "owner": "hesamsheikh",
       "url": "https://github.com/hesamsheikh/awesome-openclaw-usecases",
-      "stars": 31604,
+      "stars": 31603,
       "category": "infrastructure",
       "description": {
         "en": "Community collection of OpenClaw use cases",
@@ -972,7 +972,7 @@
       "name": "gpt-researcher",
       "owner": "assafelovic",
       "url": "https://github.com/assafelovic/gpt-researcher",
-      "stars": 31422,
+      "stars": 31433,
       "category": "deep-research",
       "description": {
         "en": "Investigate web or local sources and produce a report with citations.",
@@ -984,7 +984,7 @@
         "RAG"
       ],
       "domain": "general-science",
-      "updated": "2026-12-27",
+      "updated": "2026-12-31",
       "created": "2023-05-12",
       "archived": false,
       "kind": "system"
@@ -995,7 +995,7 @@
       "name": "smolagents",
       "owner": "huggingface",
       "url": "https://github.com/huggingface/smolagents",
-      "stars": 31064,
+      "stars": 31074,
       "category": "infrastructure",
       "description": {
         "zh": "用代码表达工具调用和执行过程",
@@ -1016,7 +1016,7 @@
       "name": "mlflow",
       "owner": "mlflow",
       "url": "https://github.com/mlflow/mlflow",
-      "stars": 30918,
+      "stars": 30928,
       "category": "reproduction",
       "description": {
         "zh": "记录参数、产物、指标和执行轨迹",
@@ -1028,7 +1028,7 @@
         "ai"
       ],
       "domain": "tools",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2018-06-05",
       "archived": false,
       "kind": "tool"
@@ -1039,7 +1039,7 @@
       "name": "haystack",
       "owner": "deepset-ai",
       "url": "https://github.com/deepset-ai/haystack",
-      "stars": 27352,
+      "stars": 27359,
       "category": "infrastructure",
       "description": {
         "zh": "搭建可组合的文档检索和生成链路",
@@ -1051,7 +1051,7 @@
         "agentic-rag"
       ],
       "domain": "infrastructure",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "created": "2019-11-14",
       "archived": false,
       "kind": "tool"
@@ -1062,7 +1062,7 @@
       "name": "prefect",
       "owner": "PrefectHQ",
       "url": "https://github.com/PrefectHQ/prefect",
-      "stars": 24412,
+      "stars": 24414,
       "category": "reproduction",
       "description": {
         "zh": "调度、重试并监控重复运行的实验任务",
@@ -1074,7 +1074,7 @@
         "data-engineering"
       ],
       "domain": "tools",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2018-06-29",
       "archived": false,
       "kind": "tool"
@@ -1108,7 +1108,7 @@
       "name": "adk-python",
       "owner": "google",
       "url": "https://github.com/google/adk-python",
-      "stars": 22904,
+      "stars": 22901,
       "category": "infrastructure",
       "description": {
         "zh": "搭建和评估多智能体应用",
@@ -1120,7 +1120,7 @@
         "agentic-ai"
       ],
       "domain": "infrastructure",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "created": "2025-04-01",
       "archived": false,
       "kind": "tool"
@@ -1152,7 +1152,7 @@
       "name": "Auto-claude-code-research-in-sleep",
       "owner": "wanshuiyin",
       "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-      "stars": 21566,
+      "stars": 21601,
       "category": "infrastructure",
       "description": {
         "en": "Use ARIS skills for idea discovery, experiments and cross-model review.",
@@ -1175,7 +1175,7 @@
       "name": "SWE-agent",
       "owner": "SWE-agent",
       "url": "https://github.com/SWE-agent/SWE-agent",
-      "stars": 21056,
+      "stars": 21063,
       "category": "experiments",
       "description": {
         "zh": "让智能体在代码仓库中解决具体问题",
@@ -1198,7 +1198,7 @@
       "name": "DeepResearch",
       "owner": "Alibaba-NLP",
       "url": "https://github.com/Alibaba-NLP/DeepResearch",
-      "stars": 20245,
+      "stars": 20244,
       "category": "deep-research",
       "description": {
         "zh": "研究通义深度搜索智能体的训练和推理",
@@ -1221,7 +1221,7 @@
       "name": "evals",
       "owner": "openai",
       "url": "https://github.com/openai/evals",
-      "stars": 20043,
+      "stars": 20049,
       "category": "benchmark",
       "description": {
         "zh": "构建并运行模型评测集",
@@ -1286,7 +1286,7 @@
       "name": "sentence-transformers",
       "owner": "huggingface",
       "url": "https://github.com/huggingface/sentence-transformers",
-      "stars": 19447,
+      "stars": 19450,
       "category": "literature-research",
       "description": {
         "zh": "训练和评测嵌入及重排序模型",
@@ -1296,7 +1296,7 @@
         "Literature"
       ],
       "domain": "literature-review",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "created": "2019-07-24",
       "archived": false,
       "kind": "tool"
@@ -1307,7 +1307,7 @@
       "name": "agent-lightning",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/agent-lightning",
-      "stars": 19390,
+      "stars": 19392,
       "category": "infrastructure",
       "description": {
         "zh": "从智能体任务轨迹中学习",
@@ -1330,7 +1330,7 @@
       "name": "gemini-fullstack-langgraph-quickstart",
       "owner": "google-gemini",
       "url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
-      "stars": 18453,
+      "stars": 18458,
       "category": "deep-research",
       "description": {
         "zh": "用搜索和反思节点搭建多轮调研流程",
@@ -1352,7 +1352,7 @@
       "name": "openfang",
       "owner": "RightNow-AI",
       "url": "https://github.com/RightNow-AI/openfang",
-      "stars": 18287,
+      "stars": 18286,
       "category": "infrastructure",
       "description": {
         "en": "Open-source Agent Operating System",
@@ -1374,7 +1374,7 @@
       "name": "camel",
       "owner": "camel-ai",
       "url": "https://github.com/camel-ai/camel",
-      "stars": 18174,
+      "stars": 18178,
       "category": "infrastructure",
       "description": {
         "zh": "模拟分工协作的角色对话",
@@ -1397,7 +1397,7 @@
       "name": "data-formulator",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/data-formulator",
-      "stars": 17865,
+      "stars": 17876,
       "category": "analysis",
       "description": {
         "zh": "用自然语言和图形界面共同定义转换与图表",
@@ -1407,7 +1407,7 @@
         "Data analysis"
       ],
       "domain": "data-science",
-      "updated": "2026-12-29",
+      "updated": "2026-12-31",
       "created": "2024-06-07",
       "archived": false,
       "kind": "tool"
@@ -1418,7 +1418,7 @@
       "name": "Qwen-Agent",
       "owner": "QwenLM",
       "url": "https://github.com/QwenLM/Qwen-Agent",
-      "stars": 17362,
+      "stars": 17361,
       "category": "infrastructure",
       "description": {
         "zh": "组合模型、工具调用和检索增强组件",
@@ -1439,7 +1439,7 @@
       "name": "edict",
       "owner": "cft0808",
       "url": "https://github.com/cft0808/edict",
-      "stars": 17178,
+      "stars": 17181,
       "category": "infrastructure",
       "description": {
         "en": "Multi-Agent Orchestration",
@@ -1461,7 +1461,7 @@
       "name": "ragas",
       "owner": "vibrantlabsai",
       "url": "https://github.com/vibrantlabsai/ragas",
-      "stars": 16737,
+      "stars": 16738,
       "category": "benchmark",
       "description": {
         "zh": "评估检索上下文和答案忠实度",
@@ -1484,7 +1484,7 @@
       "name": "zotero",
       "owner": "zotero",
       "url": "https://github.com/zotero/zotero",
-      "stars": 16357,
+      "stars": 16375,
       "category": "literature-research",
       "description": {
         "zh": "整理文献、批注与参考文献条目",
@@ -1505,7 +1505,7 @@
       "name": "academic-research-skills-codex",
       "owner": "Imbad0202",
       "url": "https://github.com/Imbad0202/academic-research-skills-codex",
-      "stars": 16293,
+      "stars": 16304,
       "category": "writing",
       "description": {
         "en": "Run research and manuscript workflows with human review in Codex.",
@@ -1527,7 +1527,7 @@
       "name": "dvc",
       "owner": "treeverse",
       "url": "https://github.com/treeverse/dvc",
-      "stars": 16076,
+      "stars": 16080,
       "category": "reproduction",
       "description": {
         "zh": "版本化数据并复跑依赖数据的流水线",
@@ -1550,7 +1550,7 @@
       "name": "RD-Agent",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/RD-Agent",
-      "stars": 16034,
+      "stars": 16052,
       "category": "full-stack-research",
       "description": {
         "zh": "迭代提出研发任务并验证实现",
@@ -1573,7 +1573,7 @@
       "name": "AI-Research-SKILLs",
       "owner": "Orchestra-Research",
       "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-      "stars": 15558,
+      "stars": 15569,
       "category": "infrastructure",
       "description": {
         "en": "Reusable skills for machine learning research and engineering.",
@@ -1617,7 +1617,7 @@
       "name": "optuna",
       "owner": "optuna",
       "url": "https://github.com/optuna/optuna",
-      "stars": 15320,
+      "stars": 15322,
       "category": "experiments",
       "description": {
         "zh": "按试验结果选择参数并提前停止低潜力实验",
@@ -1640,7 +1640,7 @@
       "name": "AI-Scientist",
       "owner": "SakanaAI",
       "url": "https://github.com/SakanaAI/AI-Scientist",
-      "stars": 15196,
+      "stars": 15199,
       "category": "full-stack-research",
       "description": {
         "en": "Generate hypotheses, run code and write up the results.",
@@ -1684,7 +1684,7 @@
       "name": "lm-evaluation-harness",
       "owner": "EleutherAI",
       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
-      "stars": 14792,
+      "stars": 14796,
       "category": "benchmark",
       "description": {
         "zh": "统一运行和报告语言模型基准",
@@ -1707,7 +1707,7 @@
       "name": "nni",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/nni",
-      "stars": 14364,
+      "stars": 14365,
       "category": "experiments",
       "description": {
         "zh": "组织自动调参与神经网络架构搜索",
@@ -1730,7 +1730,7 @@
       "name": "phoenix",
       "owner": "Arize-ai",
       "url": "https://github.com/Arize-ai/phoenix",
-      "stars": 12901,
+      "stars": 12900,
       "category": "reproduction",
       "description": {
         "zh": "检查检索、工具调用与响应轨迹",
@@ -1753,7 +1753,7 @@
       "name": "ironclaw",
       "owner": "nearai",
       "url": "https://github.com/nearai/ironclaw",
-      "stars": 12723,
+      "stars": 12724,
       "category": "infrastructure",
       "description": {
         "en": "A Rust agent runtime with isolated tools and private credentials.",
@@ -1775,7 +1775,7 @@
       "name": "open_deep_research",
       "owner": "langchain-ai",
       "url": "https://github.com/langchain-ai/open_deep_research",
-      "stars": 12671,
+      "stars": 12670,
       "category": "deep-research",
       "description": {
         "en": "Open source deep research agent supporting multiple models and MCP servers",
@@ -1819,7 +1819,7 @@
       "name": "wandb",
       "owner": "wandb",
       "url": "https://github.com/wandb/wandb",
-      "stars": 11398,
+      "stars": 11400,
       "category": "reproduction",
       "description": {
         "zh": "比较模型训练日志和实验产物",
@@ -1842,7 +1842,7 @@
       "name": "kedro",
       "owner": "kedro-org",
       "url": "https://github.com/kedro-org/kedro",
-      "stars": 11100,
+      "stars": 11101,
       "category": "reproduction",
       "description": {
         "zh": "将数据集目录与分析步骤分开管理",
@@ -1865,7 +1865,7 @@
       "name": "autogluon",
       "owner": "autogluon",
       "url": "https://github.com/autogluon/autogluon",
-      "stars": 10913,
+      "stars": 10914,
       "category": "analysis",
       "description": {
         "zh": "为表格与时间序列构建自动建模基线",
@@ -1877,7 +1877,7 @@
         "computer-vision"
       ],
       "domain": "data-science",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "created": "2019-07-29",
       "archived": false,
       "kind": "tool"
@@ -1898,7 +1898,7 @@
         "Reproduction"
       ],
       "domain": "tools",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2019-06-12",
       "archived": false,
       "kind": "tool"
@@ -1932,7 +1932,7 @@
       "name": "nougat",
       "owner": "facebookresearch",
       "url": "https://github.com/facebookresearch/nougat",
-      "stars": 10099,
+      "stars": 10100,
       "category": "literature-research",
       "description": {
         "zh": "将学术文档页面转写为标记文本",
@@ -1953,7 +1953,7 @@
       "name": "tpot",
       "owner": "EpistasisLab",
       "url": "https://github.com/EpistasisLab/tpot",
-      "stars": 10058,
+      "stars": 10059,
       "category": "analysis",
       "description": {
         "zh": "以遗传编程搜索机器学习流水线",
@@ -1976,7 +1976,7 @@
       "name": "paper-qa",
       "owner": "Future-House",
       "url": "https://github.com/Future-House/paper-qa",
-      "stars": 9853,
+      "stars": 9858,
       "category": "literature-research",
       "description": {
         "en": "Answer questions over scientific documents with supporting citations.",
@@ -2019,7 +2019,7 @@
       "name": "pi-autoresearch",
       "owner": "davebcn87",
       "url": "https://github.com/davebcn87/pi-autoresearch",
-      "stars": 8612,
+      "stars": 8615,
       "category": "experiments",
       "description": {
         "en": "Autonomous experiment loop extension for pi",
@@ -2040,7 +2040,7 @@
       "name": "paper-orchestra",
       "owner": "google-research",
       "url": "https://github.com/google-research/paper-orchestra",
-      "stars": 8525,
+      "stars": 8546,
       "category": "writing",
       "description": {
         "en": "Coordinate agents to turn research materials into a paper draft.",
@@ -2062,7 +2062,7 @@
       "name": "PaperBanana",
       "owner": "dwzhu-pku",
       "url": "https://github.com/dwzhu-pku/PaperBanana",
-      "stars": 8206,
+      "stars": 8209,
       "category": "writing",
       "description": {
         "en": "Automating Academic Illustration For AI Scientists",
@@ -2084,7 +2084,7 @@
       "name": "openevolve",
       "owner": "algorithmicsuperintelligence",
       "url": "https://github.com/algorithmicsuperintelligence/openevolve",
-      "stars": 8170,
+      "stars": 8175,
       "category": "experiments",
       "description": {
         "zh": "用评估器引导程序进化的开源实现",
@@ -2096,7 +2096,7 @@
         "alphaevolve"
       ],
       "domain": "computer-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2025-05-15",
       "archived": false,
       "kind": "system"
@@ -2107,7 +2107,7 @@
       "name": "auto-sklearn",
       "owner": "automl",
       "url": "https://github.com/automl/auto-sklearn",
-      "stars": 8154,
+      "stars": 8155,
       "category": "analysis",
       "description": {
         "zh": "自动选择预处理流程和分类或回归模型",
@@ -2130,7 +2130,7 @@
       "name": "opencompass",
       "owner": "open-compass",
       "url": "https://github.com/open-compass/opencompass",
-      "stars": 7735,
+      "stars": 7738,
       "category": "benchmark",
       "description": {
         "zh": "批量运行并比较通用模型基线",
@@ -2153,7 +2153,7 @@
       "name": "AI-Scientist-v2",
       "owner": "SakanaAI",
       "url": "https://github.com/SakanaAI/AI-Scientist-v2",
-      "stars": 7682,
+      "stars": 7684,
       "category": "full-stack-research",
       "description": {
         "en": "Explore experiment branches with agentic tree search.",
@@ -2175,7 +2175,7 @@
       "name": "openllmetry",
       "owner": "traceloop",
       "url": "https://github.com/traceloop/openllmetry",
-      "stars": 7606,
+      "stars": 7610,
       "category": "reproduction",
       "description": {
         "zh": "用开放遥测标准记录模型调用",
@@ -2198,7 +2198,7 @@
       "name": "autoresearch",
       "owner": "uditgoenka",
       "url": "https://github.com/uditgoenka/autoresearch",
-      "stars": 7022,
+      "stars": 7029,
       "category": "experiments",
       "description": {
         "en": "Claude Autoresearch Skill — Autonomous goal-directed iteration",
@@ -2242,7 +2242,7 @@
       "name": "papermill",
       "owner": "nteract",
       "url": "https://github.com/nteract/papermill",
-      "stars": 6508,
+      "stars": 6509,
       "category": "reproduction",
       "description": {
         "zh": "用参数批量执行笔记本并保存输出",
@@ -2265,7 +2265,7 @@
       "name": "SWE-bench",
       "owner": "SWE-bench",
       "url": "https://github.com/SWE-bench/SWE-bench",
-      "stars": 6386,
+      "stars": 6393,
       "category": "benchmark",
       "description": {
         "zh": "用仓库测试评估真实问题的修复补丁",
@@ -2288,7 +2288,7 @@
       "name": "quarto-cli",
       "owner": "quarto-dev",
       "url": "https://github.com/quarto-dev/quarto-cli",
-      "stars": 6323,
+      "stars": 6326,
       "category": "writing",
       "description": {
         "zh": "将代码、分析结果和正文一起发布",
@@ -2298,7 +2298,7 @@
         "Writing"
       ],
       "domain": "tools",
-      "updated": "2026-12-28",
+      "updated": "2026-12-31",
       "created": "2020-09-25",
       "archived": false,
       "kind": "tool"
@@ -2309,7 +2309,7 @@
       "name": "open-deep-research",
       "owner": "nickscamara",
       "url": "https://github.com/nickscamara/open-deep-research",
-      "stars": 6316,
+      "stars": 6317,
       "category": "deep-research",
       "description": {
         "zh": "结合网页抽取与推理生成调研结果",
@@ -2330,7 +2330,7 @@
       "name": "aim",
       "owner": "aimhubio",
       "url": "https://github.com/aimhubio/aim",
-      "stars": 6314,
+      "stars": 6316,
       "category": "reproduction",
       "description": {
         "zh": "对比不同训练任务的指标与超参数",
@@ -2376,7 +2376,7 @@
       "name": "AI-Researcher",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/AI-Researcher",
-      "stars": 5982,
+      "stars": 5984,
       "category": "full-stack-research",
       "description": {
         "zh": "串联论文阅读、方案构思、实现和论文写作",
@@ -2386,7 +2386,7 @@
         "ai-researcher"
       ],
       "domain": "general-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2025-03-11",
       "archived": false,
       "kind": "system"
@@ -2397,7 +2397,7 @@
       "name": "AgentLaboratory",
       "owner": "SamuelSchmidgall",
       "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
-      "stars": 5982,
+      "stars": 5984,
       "category": "full-stack-research",
       "description": {
         "zh": "按研究阶段分配助手角色并允许人工反馈",
@@ -2418,7 +2418,7 @@
       "name": "UltraRAG",
       "owner": "OpenBMB",
       "url": "https://github.com/OpenBMB/UltraRAG",
-      "stars": 5780,
+      "stars": 5781,
       "category": "deep-research",
       "description": {
         "zh": "配置和比较多步检索增强流程",
@@ -2441,7 +2441,7 @@
       "name": "Auto-Empirical-Research-Skills",
       "owner": "brycewang-stanford",
       "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
-      "stars": 5742,
+      "stars": 5744,
       "category": "reproduction",
       "description": {
         "en": "Support reproducible empirical work in the social sciences.",
@@ -2463,7 +2463,7 @@
       "name": "grobid",
       "owner": "grobidOrg",
       "url": "https://github.com/grobidOrg/grobid",
-      "stars": 5294,
+      "stars": 5298,
       "category": "literature-research",
       "description": {
         "zh": "识别论文作者、章节和参考文献",
@@ -2475,7 +2475,7 @@
         "fulltext"
       ],
       "domain": "literature-review",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "created": "2012-09-13",
       "archived": false,
       "kind": "tool"
@@ -2508,7 +2508,7 @@
       "name": "AgentVerse",
       "owner": "OpenBMB",
       "url": "https://github.com/OpenBMB/AgentVerse",
-      "stars": 5186,
+      "stars": 5187,
       "category": "infrastructure",
       "description": {
         "zh": "组建多智能体团队与模拟环境",
@@ -2531,7 +2531,7 @@
       "name": "EvoScientist",
       "owner": "EvoScientist",
       "url": "https://github.com/EvoScientist/EvoScientist",
-      "stars": 5080,
+      "stars": 5078,
       "category": "full-stack-research",
       "description": {
         "en": "Use previous experiments to guide a team of research agents.",
@@ -2553,7 +2553,7 @@
       "name": "mathlib4",
       "owner": "leanprover-community",
       "url": "https://github.com/leanprover-community/mathlib4",
-      "stars": 4962,
+      "stars": 4970,
       "category": "domain-science",
       "description": {
         "zh": "为形式化证明提供数学定义与引理",
@@ -2563,7 +2563,7 @@
         "lean4"
       ],
       "domain": "formal-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2021-05-09",
       "archived": false,
       "kind": "tool"
@@ -2595,7 +2595,7 @@
       "name": "DeepAnalyze",
       "owner": "ruc-datalab",
       "url": "https://github.com/ruc-datalab/DeepAnalyze",
-      "stars": 4901,
+      "stars": 4899,
       "category": "analysis",
       "description": {
         "zh": "自主探索表格数据并撰写分析报告",
@@ -2618,7 +2618,7 @@
       "name": "physicsnemo",
       "owner": "NVIDIA",
       "url": "https://github.com/NVIDIA/physicsnemo",
-      "stars": 4563,
+      "stars": 4572,
       "category": "domain-science",
       "description": {
         "zh": "构建与验证物理仿真代理模型",
@@ -2636,12 +2636,35 @@
       "kind": "tool"
     },
     {
+      "id": "aipoch-open-science",
+      "githubId": 1287804060,
+      "name": "open-science",
+      "owner": "aipoch",
+      "url": "https://github.com/aipoch/open-science",
+      "stars": 4567,
+      "category": "full-stack-research",
+      "description": {
+        "zh": "在本地工作台组织文献与智能体工作流",
+        "en": "Organize sources and agent workflows in a local workbench"
+      },
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "ai-for-science"
+      ],
+      "domain": "general-science",
+      "updated": "2026-12-31",
+      "created": "2026-07-03",
+      "archived": false,
+      "kind": "system"
+    },
+    {
       "id": "jupyterlab-jupyter-ai",
       "githubId": 599781179,
       "name": "jupyter-ai",
       "owner": "jupyterlab",
       "url": "https://github.com/jupyterlab/jupyter-ai",
-      "stars": 4468,
+      "stars": 4469,
       "category": "analysis",
       "description": {
         "zh": "在交互式笔记本环境里使用 AI 助手",
@@ -2659,35 +2682,12 @@
       "kind": "tool"
     },
     {
-      "id": "aipoch-open-science",
-      "githubId": 1287804060,
-      "name": "open-science",
-      "owner": "aipoch",
-      "url": "https://github.com/aipoch/open-science",
-      "stars": 4448,
-      "category": "full-stack-research",
-      "description": {
-        "zh": "在本地工作台组织文献与智能体工作流",
-        "en": "Organize sources and agent workflows in a local workbench"
-      },
-      "tags": [
-        "agent-skills",
-        "ai-agent",
-        "ai-for-science"
-      ],
-      "domain": "general-science",
-      "updated": "2026-12-30",
-      "created": "2026-07-03",
-      "archived": false,
-      "kind": "system"
-    },
-    {
       "id": "microsoft-flaml",
       "githubId": 289107293,
       "name": "FLAML",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/FLAML",
-      "stars": 4446,
+      "stars": 4448,
       "category": "analysis",
       "description": {
         "zh": "在给定计算预算下搜索模型与参数",
@@ -2699,7 +2699,7 @@
         "data-science"
       ],
       "domain": "data-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2020-08-20",
       "archived": false,
       "kind": "tool"
@@ -2731,7 +2731,7 @@
       "name": "ColBERT",
       "owner": "stanford-futuredata",
       "url": "https://github.com/stanford-futuredata/ColBERT",
-      "stars": 3971,
+      "stars": 3974,
       "category": "literature-research",
       "description": {
         "zh": "使用词元级后期交互为文档排序",
@@ -2775,7 +2775,7 @@
       "name": "inspect_ai",
       "owner": "UKGovernmentBEIS",
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
-      "stars": 3727,
+      "stars": 3735,
       "category": "benchmark",
       "description": {
         "zh": "组织任务、求解器和评分器开展评测",
@@ -2785,7 +2785,7 @@
         "Benchmarks"
       ],
       "domain": "computer-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2023-11-14",
       "archived": false,
       "kind": "eval"
@@ -2796,7 +2796,7 @@
       "name": "PRAXIST",
       "owner": "sapientinc",
       "url": "https://github.com/sapientinc/PRAXIST",
-      "stars": 3648,
+      "stars": 3646,
       "category": "reproduction",
       "description": {
         "en": "Compare parallel experiments and trace a solution through successive revisions.",
@@ -2818,7 +2818,7 @@
       "name": "mteb",
       "owner": "embeddings-benchmark",
       "url": "https://github.com/embeddings-benchmark/mteb",
-      "stars": 3569,
+      "stars": 3571,
       "category": "benchmark",
       "description": {
         "zh": "多任务比较文本嵌入模型",
@@ -2830,7 +2830,7 @@
         "clustering"
       ],
       "domain": "computer-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2022-04-05",
       "archived": false,
       "kind": "eval"
@@ -2862,7 +2862,7 @@
       "name": "human-eval",
       "owner": "openai",
       "url": "https://github.com/openai/human-eval",
-      "stars": 3451,
+      "stars": 3452,
       "category": "benchmark",
       "description": {
         "zh": "用单元测试判断生成函数的正确性",
@@ -2883,7 +2883,7 @@
       "name": "OSWorld",
       "owner": "xlang-ai",
       "url": "https://github.com/xlang-ai/OSWorld",
-      "stars": 3348,
+      "stars": 3349,
       "category": "benchmark",
       "description": {
         "zh": "评估跨桌面应用的开放任务",
@@ -2928,7 +2928,7 @@
       "name": "helm",
       "owner": "stanford-crfm",
       "url": "https://github.com/stanford-crfm/helm",
-      "stars": 3004,
+      "stars": 3005,
       "category": "benchmark",
       "description": {
         "zh": "多场景多指标比较基础模型",
@@ -2949,7 +2949,7 @@
       "name": "snakemake",
       "owner": "snakemake",
       "url": "https://github.com/snakemake/snakemake",
-      "stars": 2931,
+      "stars": 2930,
       "category": "reproduction",
       "description": {
         "zh": "用文件依赖关系声明可重跑工作流",
@@ -2993,7 +2993,7 @@
       "name": "lighteval",
       "owner": "huggingface",
       "url": "https://github.com/huggingface/lighteval",
-      "stars": 2626,
+      "stars": 2627,
       "category": "benchmark",
       "description": {
         "zh": "对比模型在统一任务配置下的评测结果",
@@ -3016,7 +3016,7 @@
       "name": "beir",
       "owner": "beir-cellar",
       "url": "https://github.com/beir-cellar/beir",
-      "stars": 2353,
+      "stars": 2352,
       "category": "benchmark",
       "description": {
         "zh": "比较跨数据集的信息检索泛化能力",
@@ -3060,7 +3060,7 @@
       "name": "agi",
       "owner": "hyperspaceai",
       "url": "https://github.com/hyperspaceai/agi",
-      "stars": 2103,
+      "stars": 2104,
       "category": "experiments",
       "description": {
         "en": "Distributed AGI system with autonomous AI agents",
@@ -3081,7 +3081,7 @@
       "name": "ToolUniverse",
       "owner": "mims-harvard",
       "url": "https://github.com/mims-harvard/ToolUniverse",
-      "stars": 1990,
+      "stars": 1992,
       "category": "infrastructure",
       "description": {
         "en": "Connect agents to a searchable collection of scientific tools.",
@@ -3124,7 +3124,7 @@
       "name": "evil-read-arxiv",
       "owner": "juliye2025",
       "url": "https://github.com/juliye2025/evil-read-arxiv",
-      "stars": 1850,
+      "stars": 1851,
       "category": "literature-research",
       "description": {
         "en": "Claude Code + Obsidian for papers",
@@ -3167,7 +3167,7 @@
       "name": "OpenScholar",
       "owner": "AkariAsai",
       "url": "https://github.com/AkariAsai/OpenScholar",
-      "stars": 1705,
+      "stars": 1704,
       "category": "literature-research",
       "description": {
         "zh": "文献检索与带出处的长文综合",
@@ -3228,33 +3228,12 @@
       "kind": "eval"
     },
     {
-      "id": "rightnow-ai-autokernel",
-      "githubId": 1178353904,
-      "name": "autokernel",
-      "owner": "RightNow-AI",
-      "url": "https://github.com/RightNow-AI/autokernel",
-      "stars": 1650,
-      "category": "experiments",
-      "description": {
-        "en": "Autoresearch for GPU kernels optimization",
-        "zh": "GPU内核优化的自动研究"
-      },
-      "tags": [
-        "AutoResearch"
-      ],
-      "domain": "computer-science",
-      "updated": "2026-12-22",
-      "created": "2026-03-11",
-      "archived": true,
-      "kind": "system"
-    },
-    {
       "id": "sakanaai-shinkaevolve",
       "githubId": 1058901043,
       "name": "ShinkaEvolve",
       "owner": "SakanaAI",
       "url": "https://github.com/SakanaAI/ShinkaEvolve",
-      "stars": 1649,
+      "stars": 1652,
       "category": "experiments",
       "description": {
         "zh": "保留程序档案并迭代进化候选解",
@@ -3267,6 +3246,27 @@
       "updated": "2026-12-28",
       "created": "2025-09-17",
       "archived": false,
+      "kind": "system"
+    },
+    {
+      "id": "rightnow-ai-autokernel",
+      "githubId": 1178353904,
+      "name": "autokernel",
+      "owner": "RightNow-AI",
+      "url": "https://github.com/RightNow-AI/autokernel",
+      "stars": 1649,
+      "category": "experiments",
+      "description": {
+        "en": "Autoresearch for GPU kernels optimization",
+        "zh": "GPU内核优化的自动研究"
+      },
+      "tags": [
+        "AutoResearch"
+      ],
+      "domain": "computer-science",
+      "updated": "2026-12-22",
+      "created": "2026-03-11",
+      "archived": true,
       "kind": "system"
     },
     {
@@ -3298,7 +3298,7 @@
       "name": "formal-conjectures",
       "owner": "google-deepmind",
       "url": "https://github.com/google-deepmind/formal-conjectures",
-      "stars": 1594,
+      "stars": 1600,
       "category": "domain-science",
       "description": {
         "zh": "在形式化猜想集合上测试证明工具",
@@ -3309,7 +3309,7 @@
         "lean4"
       ],
       "domain": "formal-science",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "created": "2025-05-12",
       "archived": false,
       "kind": "eval"
@@ -3341,7 +3341,7 @@
       "name": "SageAgent",
       "owner": "InternScience",
       "url": "https://github.com/InternScience/SageAgent",
-      "stars": 1487,
+      "stars": 1488,
       "category": "full-stack-research",
       "description": {
         "en": "Plan and execute long scientific investigations with InternAgent.",
@@ -3580,7 +3580,7 @@
       "name": "bigcode-evaluation-harness",
       "owner": "bigcode-project",
       "url": "https://github.com/bigcode-project/bigcode-evaluation-harness",
-      "stars": 1064,
+      "stars": 1065,
       "category": "benchmark",
       "description": {
         "zh": "对多种编程基准统一执行模型评测",
@@ -3757,7 +3757,7 @@
       "name": "mattersim",
       "owner": "microsoft",
       "url": "https://github.com/microsoft/mattersim",
-      "stars": 620,
+      "stars": 621,
       "category": "domain-science",
       "description": {
         "zh": "评估材料原子尺度模拟模型",
@@ -3818,6 +3818,29 @@
       "kind": "tool"
     },
     {
+      "id": "microsoft-agent-framework",
+      "githubId": 974445592,
+      "name": "agent-framework",
+      "owner": "microsoft",
+      "url": "https://github.com/microsoft/agent-framework",
+      "stars": 575,
+      "category": "infrastructure",
+      "description": {
+        "zh": "组合智能体与长流程工作流",
+        "en": "Compose agents and long-running workflows"
+      },
+      "tags": [
+        "agent-framework",
+        "agentic-ai",
+        "agents"
+      ],
+      "domain": "infrastructure",
+      "updated": "2027-01-01",
+      "created": "2025-04-28",
+      "archived": false,
+      "kind": "tool"
+    },
+    {
       "id": "allenai-tango",
       "githubId": 409415680,
       "name": "tango",
@@ -3837,29 +3860,6 @@
       "domain": "tools",
       "updated": "2024-05-30",
       "created": "2021-09-23",
-      "archived": false,
-      "kind": "tool"
-    },
-    {
-      "id": "microsoft-agent-framework",
-      "githubId": 974445592,
-      "name": "agent-framework",
-      "owner": "microsoft",
-      "url": "https://github.com/microsoft/agent-framework",
-      "stars": 565,
-      "category": "infrastructure",
-      "description": {
-        "zh": "组合智能体与长流程工作流",
-        "en": "Compose agents and long-running workflows"
-      },
-      "tags": [
-        "agent-framework",
-        "agentic-ai",
-        "agents"
-      ],
-      "domain": "infrastructure",
-      "updated": "2026-12-31",
-      "created": "2025-04-28",
       "archived": false,
       "kind": "tool"
     },
@@ -3924,7 +3924,7 @@
         "ai"
       ],
       "domain": "tools",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "created": "2026-03-11",
       "archived": false,
       "kind": "tool"
@@ -3935,7 +3935,7 @@
       "name": "AutoSurvey",
       "owner": "AutoSurveys",
       "url": "https://github.com/AutoSurveys/AutoSurvey",
-      "stars": 483,
+      "stars": 482,
       "category": "writing",
       "description": {
         "zh": "按大纲组织检索证据并生成综述章节",
@@ -4065,7 +4065,7 @@
       "name": "RSIHub",
       "owner": "simple-agent-lab",
       "url": "https://github.com/simple-agent-lab/RSIHub",
-      "stars": 427,
+      "stars": 428,
       "category": "experiments",
       "description": {
         "zh": "固定评估器与可修改范围研究自改进",
@@ -4088,7 +4088,7 @@
       "name": "EverResearch",
       "owner": "OpenSAE",
       "url": "https://github.com/OpenSAE/EverResearch",
-      "stars": 414,
+      "stars": 422,
       "category": "reproduction",
       "description": {
         "zh": "组织、检查和复现研究项目",
@@ -4098,7 +4098,7 @@
         "Reproduction"
       ],
       "domain": "tools",
-      "updated": "2026-11-30",
+      "updated": "2027-01-01",
       "created": "2026-11-19",
       "archived": false,
       "kind": "tool"
@@ -4109,7 +4109,7 @@
       "name": "science-superpowers",
       "owner": "K-Dense-AI",
       "url": "https://github.com/K-Dense-AI/science-superpowers",
-      "stars": 397,
+      "stars": 398,
       "category": "infrastructure",
       "description": {
         "en": "Build computational research workflows from reusable methodology skills.",
@@ -4280,7 +4280,7 @@
       "name": "SuperARIS",
       "owner": "wanshuiyin",
       "url": "https://github.com/wanshuiyin/SuperARIS",
-      "stars": 288,
+      "stars": 289,
       "category": "full-stack-research",
       "description": {
         "en": "Assign research work to a team of agents using ARIS skills.",
@@ -4314,7 +4314,7 @@
         "openreview"
       ],
       "domain": "general-science",
-      "updated": "2026-12-29",
+      "updated": "2027-01-01",
       "created": "2016-08-03",
       "archived": false,
       "kind": "tool"
@@ -4429,6 +4429,28 @@
       "kind": "eval"
     },
     {
+      "id": "ZakeryZhu-Agent-for-Research",
+      "githubId": 1476852922,
+      "name": "Agent-for-Research",
+      "owner": "ZakeryZhu",
+      "url": "https://github.com/ZakeryZhu/Agent-for-Research",
+      "stars": 174,
+      "category": "literature-research",
+      "description": {
+        "en": "Search a Zotero library, ask questions about PDFs and check sources.",
+        "zh": "检索 Zotero 文献库，阅读 PDF 并核查来源。"
+      },
+      "tags": [
+        "Zotero",
+        "PDF"
+      ],
+      "domain": "literature-review",
+      "updated": "2026-12-31",
+      "created": "2026-11-29",
+      "archived": false,
+      "kind": "system"
+    },
+    {
       "id": "metr-re-bench",
       "githubId": 815625533,
       "name": "RE-Bench",
@@ -4450,34 +4472,12 @@
       "kind": "eval"
     },
     {
-      "id": "ZakeryZhu-Agent-for-Research",
-      "githubId": 1476852922,
-      "name": "Agent-for-Research",
-      "owner": "ZakeryZhu",
-      "url": "https://github.com/ZakeryZhu/Agent-for-Research",
-      "stars": 166,
-      "category": "literature-research",
-      "description": {
-        "en": "Search a Zotero library, ask questions about PDFs and check sources.",
-        "zh": "检索 Zotero 文献库，阅读 PDF 并核查来源。"
-      },
-      "tags": [
-        "Zotero",
-        "PDF"
-      ],
-      "domain": "literature-review",
-      "updated": "2026-12-31",
-      "created": "2026-11-29",
-      "archived": false,
-      "kind": "system"
-    },
-    {
       "id": "facebookresearch-Mini-Frontier-Lab",
       "githubId": 1485339881,
       "name": "Mini-Frontier-Lab",
       "owner": "facebookresearch",
       "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
-      "stars": 159,
+      "stars": 160,
       "category": "benchmark",
       "description": {
         "en": "Test agents on language model training tasks from pretraining to serving.",
@@ -4628,7 +4628,7 @@
       "name": "math-rsi",
       "owner": "lisresearchgroup",
       "url": "https://github.com/lisresearchgroup/math-rsi",
-      "stars": 87,
+      "stars": 88,
       "category": "domain-science",
       "description": {
         "en": "Iterate on mathematical ideas with workspace memory and verifiable proofs.",
@@ -4815,7 +4815,7 @@
         "OpenClaw"
       ],
       "domain": "general-science",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "created": "2026-03-09",
       "archived": false,
       "kind": "system"
@@ -4858,8 +4858,8 @@
         "openai-mle-bench",
         "wecoai-aideml",
         "web-arena-x-webarena",
-        "rightnow-ai-autokernel",
         "sakanaai-shinkaevolve",
+        "rightnow-ai-autokernel",
         "sierra-research-tau-bench",
         "servicenow-browsergym",
         "openai-frontier-evals",
@@ -9008,8 +9008,8 @@
   "statistics": {
     "totalProjects": 203,
     "totalPapers": 137,
-    "totalStars": 2988985,
+    "totalStars": 2991590,
     "archived": 13,
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2027-01-01"
   }
 }
